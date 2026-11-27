@@ -1,0 +1,3 @@
+# Article
+
+Pour des entreprises dont les recommandations engagent des choix d'investissement et de conception très supérieurs à leur empreinte propre, l'effet environnemental se mesure d'abord à l'extérieur. Deux (2) leviers en relèvent : la responsabilité de prescription, exercée par les missions et les livrables auprès des clients, qui constitue le positionnement le plus différenciant de la branche ; l'orientation de l'épargne salariale, qui adosse les flux financiers issus de l'intéressement et des plans collectifs au financement de la transition environnementale. L'un et l'autre dépassent le périmètre opérationnel interne sans s'y substituer, et démultiplient la portée des engagements pris dans les autres parties de l'accord.

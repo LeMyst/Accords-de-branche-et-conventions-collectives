@@ -1,0 +1,3 @@
+# Article
+
+Déplacements, usages numériques, organisation du travail, gestion des ressources et des déchets, prévention des risques climatiques : ces leviers sont actionnables sans délai, à coût souvent maîtrisé, et produisent des effets mesurables tant sur l'empreinte environnementale de l'entreprise que sur sa résilience face aux aléas. Ils relèvent d'une double logique : atténuation, par la réduction des consommations et des émissions, adaptation, par la prévention des risques pesant sur les salariés et la continuité de l'activité. Plusieurs des orientations qui suivent traduisent en pratique des obligations légales s'imposant à toutes les entreprises sans condition de seuil.

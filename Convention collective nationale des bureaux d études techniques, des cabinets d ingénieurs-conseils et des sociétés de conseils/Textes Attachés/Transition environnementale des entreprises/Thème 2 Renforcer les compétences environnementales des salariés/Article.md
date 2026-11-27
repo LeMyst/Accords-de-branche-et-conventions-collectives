@@ -1,0 +1,3 @@
+# Article
+
+Les compétences exercées dans les entreprises de la branche se transforment plus rapidement que dans la plupart des autres secteurs sous l'effet de la transition environnementale. Cette transformation procède d'une caractéristique structurelle : ces entreprises sont fortement prescriptrices, de sorte que les compétences environnementales de leurs consultants, ingénieurs et chefs de projet conditionnent non seulement leur performance interne, mais aussi celle de leurs clients. Identifier ces compétences, les développer par la formation et les valoriser auprès des salariés et des donneurs d'ordre constitue un investissement de long terme pour les entreprises comme pour la branche.

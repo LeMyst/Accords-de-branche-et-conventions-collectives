@@ -1,0 +1,3 @@
+# Article
+
+La transition environnementale nécessite une organisation interne adaptée et l'implication pérenne des salariés. Elle repose sur des échanges réguliers, des indicateurs communs et la définition d'une trajectoire revue périodiquement. Les entreprises de la branche disposent pour cela d'un cadre conventionnel et légal éprouvé dans lequel les enjeux environnementaux trouvent désormais leur place. Pour les TPE-PME, où les instances représentatives du personnel sont souvent absentes ou réduites, des modalités proportionnées d'échange avec les salariés produisent les mêmes effets structurants.
