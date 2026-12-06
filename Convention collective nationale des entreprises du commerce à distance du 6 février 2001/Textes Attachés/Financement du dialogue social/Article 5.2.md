@@ -1,5 +1,7 @@
 # Article 5.2
 
+## Acteurs du dialogue social
+
 60 % maximum du montant total de la collecte sera réparti, à hauteur de :
 
 - 50 % attribués à l'organisation patronale reconnue représentative dans la branche, selon le dernier arrêté de représentativité (arrêté du 23 novembre 2021, JO 19 décembre 2021) ;

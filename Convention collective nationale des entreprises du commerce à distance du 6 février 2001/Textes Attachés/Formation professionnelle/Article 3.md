@@ -1,5 +1,7 @@
 # Article 3
 
+## Contrat de professionnalisation
+
 Les parties signataires entendent encourager le développement du contrat de professionnalisation, afin de favoriser l'insertion professionnelle des jeunes et des demandeurs d'emploi dans la branche.
 
 Elles rappellent que ce dispositif a pour objectif de favoriser l'insertion ou la réinsertion des jeunes de 16 à 25 ans révolus, des demandeurs d'emploi de plus de 26 ans et des bénéficiaires de certaines allocations ou contrats aidés précisés ci-après, en leur permettant d'accéder à une qualification professionnelle grâce à une action dite de professionnalisation qui allie des enseignements théoriques et une pratique professionnelle en entreprise.

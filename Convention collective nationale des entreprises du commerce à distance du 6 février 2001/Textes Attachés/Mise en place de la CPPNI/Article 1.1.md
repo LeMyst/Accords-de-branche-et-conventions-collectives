@@ -1,5 +1,7 @@
 # Article 1.1
 
+## Missions d'intérêt général
+
 La commission paritaire exerce les missions d'intérêt général suivantes :
 
 1. Elle représente la branche, notamment dans l'appui aux entreprises et vis-à-vis des pouvoirs publics ;

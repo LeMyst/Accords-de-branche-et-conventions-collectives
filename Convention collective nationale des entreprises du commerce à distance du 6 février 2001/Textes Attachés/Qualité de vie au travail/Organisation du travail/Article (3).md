@@ -1,5 +1,7 @@
 # Article
 
+## Organisations du travail adaptées aux TIC et nouveaux modes de consommation des clients
+
 Les innovations dans les technologies de l'information et de la communication (internet, réseaux sociaux, nouveaux modes de paiement, outils de la relation client…) sont à l'origine d'une révolution commerciale et ont généré un nouveau modèle économique.\
 Ces évolutions induisent des changements stratégiques d'organisation et des adaptations pour apporter les réponses attendues par le consommateur. Le choix des adaptations doit intégrer la qualité de vie et le bien-être du salarié au travail.\
 Les signataires du présent accord insistent par ailleurs sur l'importance de la mise en place d'organisations apprenantes dont les signataires ont fait la promotion au travers de l'accord de branche sur le contrat de génération.\

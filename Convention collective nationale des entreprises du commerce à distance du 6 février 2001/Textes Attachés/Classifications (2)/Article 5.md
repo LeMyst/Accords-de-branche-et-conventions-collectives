@@ -1,5 +1,7 @@
 # Article 5
 
+## Mise en œuvre de l'accord
+
 5.1. Délai de mise en œuvre
 
 Les entreprises disposent d'un délai de 18 mois au plus à compter de la date de publication de l'arrêté d'extension pour mettre en œuvre le présent accord.

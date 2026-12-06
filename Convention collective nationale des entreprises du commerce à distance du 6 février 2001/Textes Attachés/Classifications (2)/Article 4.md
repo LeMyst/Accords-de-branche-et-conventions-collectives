@@ -1,5 +1,7 @@
 # Article 4
 
+## Evolution professionnelle
+
 Par l'accord du 24 mars 2005 relatif à la formation professionnelle dans la vente à distance, les parties signataires ont souhaité répondre à l'aspiration des salariés à une plus grande maîtrise de leur évolution professionnelle.
 
 Par l'introduction de niveaux dans la classification, le présent accord ouvre une voie nouvelle, dans le but de reconnaître aux salariés de la branche, la maîtrise des savoir-faire qu'ils démontrent dans leur emploi.

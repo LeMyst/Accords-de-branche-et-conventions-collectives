@@ -1,5 +1,7 @@
 # Article
 
+## Egalité professionnelle entre les hommes et les femmes
+
 Un accord sur l'égalité professionnelle a été signé le 29 septembre 2009 dans la VAD. Les dispositions du présent accord complètent les dispositions de l'accord ci-dessus mentionné.\
 Les indicateurs mis en place dans le cadre de cet accord ont permis de suivre l'évolution de la situation comparée entre les hommes et les femmes depuis lors et de tirer les conclusions suivantes :
 

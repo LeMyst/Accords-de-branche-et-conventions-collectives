@@ -1,5 +1,7 @@
 # Article 2
 
+## Principe général
+
 Les parties signataires du présent accord rappellent qu'un emploi-repère n'est pas un poste de travail.
 
 L'emploi-repère est défini pour l'ensemble de la branche indépendamment des particularismes inhérents à chaque entreprise.

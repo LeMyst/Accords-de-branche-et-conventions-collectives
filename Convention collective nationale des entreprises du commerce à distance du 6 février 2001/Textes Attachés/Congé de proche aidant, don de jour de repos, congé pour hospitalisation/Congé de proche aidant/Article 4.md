@@ -1,5 +1,7 @@
 # Article 4
 
+## Demande de congé
+
 Le congé est pris à l'initiative du salarié.
 
 Le salarié adresse sa demande à l'employeur par lettre recommandée avec accusé réception ou lettre remise en main propre contre décharge, et ce afin de justifier de la date de la demande.

@@ -1,5 +1,7 @@
 # Article 4
 
+## Le classement des emplois-repères par catégorie
+
 La classification conventionnelle comprend huit catégories allant de la catégorie À à H.
 
 Les catégories A, B et C concernent les ouvriers-employés.

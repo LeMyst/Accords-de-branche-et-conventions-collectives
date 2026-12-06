@@ -1,5 +1,7 @@
 # Article 1er
 
+## Modification de l'article 30 de la convention collective
+
 L'article 30 de la convention collective nationale du commerce à distance (IDCC 2198) est modifiée afin de rajouter à l'alinéa 5 les termes « maladie professionnelle ».
 
 Il sera donc dorénavant rédigé comme suit :

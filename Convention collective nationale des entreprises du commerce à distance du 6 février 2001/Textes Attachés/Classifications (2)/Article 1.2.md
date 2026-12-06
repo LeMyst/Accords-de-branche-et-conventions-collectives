@@ -1,5 +1,7 @@
 # Article 1.2.
 
+## Attribution du niveau
+
 Le niveau traduit la maîtrise des savoir-faire que démontre le salarié dans l'emploi qu'il occupe.
 
 Chaque catégorie comporte 3 niveaux reconnaissant l'évolution du salarié dans son emploi :

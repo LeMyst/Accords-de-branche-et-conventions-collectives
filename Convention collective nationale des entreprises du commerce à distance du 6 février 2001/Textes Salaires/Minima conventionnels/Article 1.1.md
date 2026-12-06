@@ -1,5 +1,7 @@
 # Article 1.1
 
+## Modalités d'application
+
 Le salaire mensuel conventionnel (niveau débutant) de la catégorie A est augmenté de 1,2 % pour s'établir à 1 769 €.
 
 Le salaire mensuel conventionnel (niveau débutant) de la catégorie B est augmenté de 1,2 % pour s'établir à 1 805 €.

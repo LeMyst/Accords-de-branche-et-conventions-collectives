@@ -1,5 +1,7 @@
 # Article 2.3.
 
+## Classification cadres
+
 Les cadres contribuent à la mise en œuvre de la stratégie de l'entreprise. Ils peuvent assurer la gestion d'un ou de plusieurs secteurs d'activité ou projets de l'entreprise dans le cadre d'objectifs généraux.
 
 Ces activités demandent aux titulaires :

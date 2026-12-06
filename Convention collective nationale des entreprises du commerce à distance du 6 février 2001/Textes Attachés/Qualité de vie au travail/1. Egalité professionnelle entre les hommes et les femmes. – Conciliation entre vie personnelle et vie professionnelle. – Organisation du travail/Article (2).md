@@ -1,5 +1,7 @@
 # Article
 
+## Conciliation entre vie personnelle et vie professionnelle
+
 Lors de l'entretien professionnel, ou à la demande du salarié, pourront être examinées les possibilités d'aménagement d'horaires compatibles avec ses missions, qui lui permettraient une meilleure articulation vie professionnelle - vie personnelle, en tenant compte des mandats détenus par les salariés.\
 Par ailleurs, les parties signataires incitent particulièrement les entreprises à suivre les exemples de mesures ci-après :
 

@@ -1,5 +1,7 @@
 # Article
 
+## Technologies de l'information et de la communication
+
 Elles sont aujourd'hui largement utilisées dans les entreprises et sont devenues indispensables à leur fonctionnement.\
 Pour qu'elles participent au bien-être des salariés et qu'elles soient positivement acceptées dans l'entreprise, trois axes de travail pourront être envisagés :
 

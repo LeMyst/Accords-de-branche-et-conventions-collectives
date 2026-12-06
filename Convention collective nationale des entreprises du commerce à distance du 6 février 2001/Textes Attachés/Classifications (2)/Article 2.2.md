@@ -1,5 +1,7 @@
 # Article 2.2.
 
+## Classification agents de maîtrise et techniciens
+
 Les agents de maîtrise et les techniciens exercent leur mission dans le cadre d'une délégation et d'objectifs définis le plus souvent dans un cadre annuel.
 
 Les techniciens sont reconnus pour leur maîtrise d'une ou plusieurs technologies et/ ou leur aptitude à la conduite de projets, groupes de travail dans le cadre de leur domaine d'action.

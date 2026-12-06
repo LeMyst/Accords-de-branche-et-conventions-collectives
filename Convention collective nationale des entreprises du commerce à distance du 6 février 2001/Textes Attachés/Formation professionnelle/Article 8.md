@@ -1,5 +1,7 @@
 # Article 8
 
+## Tutorat
+
 Les signataires considèrent :\
 8.1. Que tout salarié est susceptible, à divers moments de sa carrière professionnelle, d'accueillir, d'aider, d'informer, de contribuer à l'acquisition de savoir-faire professionnels :
 

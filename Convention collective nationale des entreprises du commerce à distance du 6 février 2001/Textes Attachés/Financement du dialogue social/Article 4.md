@@ -1,5 +1,7 @@
 # Article 4
 
+## Recouvrement de la contribution
+
 *La contribution prévue à l'article 2 du présent accord est recouvrée par des organismes collecteurs choisis par les partenaires sociaux et fait l'objet d'une convention de gestion dédiée.* (1)
 
 Le bordereau est adressé au plus tard au 1er décembre de chaque année pour un recouvrement au 31 janvier au plus tard.

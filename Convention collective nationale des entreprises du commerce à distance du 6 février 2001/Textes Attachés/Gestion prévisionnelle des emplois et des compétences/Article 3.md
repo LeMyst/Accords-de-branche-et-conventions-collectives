@@ -1,5 +1,7 @@
 # Article 3
 
+## Sécurisation des parcours et formation professionnelle
+
 Introduite par l'accord national interprofessionnel du 11 janvier 2008 sur la modernisation du marché du travail, la problématique de la sécurisation des parcours professionnels constitue une dimension importante de la GPEC dont les parties signataires souhaitent identifier tous les enjeux pour le salarié et l'entreprise afin de ne laisser aucune situation individuelle sans réponse, dans l'entreprise ou au niveau de la branche.
 
 La continuité professionnelle est l'objectif visé par les dispositions qui suivent. Elle s'inscrit dans la capacité donnée au salarié d'adopter des trajectoires professionnelles diversifiées et sécurisées, motivées par la réalisation d'un projet professionnel ou résultant de sa volonté d'anticiper des évolutions mises en évidence dans le cadre d'une gestion prévisionnelle des emplois et des compétences. Par les actions qui seront mises en oeuvre au sein de la branche, les parties signataires souhaitent apporter des solutions par l'emploi ou répondant au choix du salarié de s'orienter vers une nouvelle activité. Elles entendent dissocier ces actions des réponses qui doivent être apportées dans le contexte spécifique de tout licenciement économique.

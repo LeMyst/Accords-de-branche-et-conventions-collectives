@@ -1,5 +1,7 @@
 # Article 9
 
+## Validation des acquis de l'expérience
+
 Les parties signataires :
 
 - s'accordent sur l'importance de la validation des acquis de l'expérience ;

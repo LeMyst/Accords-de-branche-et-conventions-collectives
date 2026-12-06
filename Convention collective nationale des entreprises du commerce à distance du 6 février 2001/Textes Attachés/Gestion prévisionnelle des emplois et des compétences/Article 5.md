@@ -1,5 +1,7 @@
 # Article 5
 
+## Dialogue social et GPEC
+
 5.1. Dialogue social au niveau de l'entreprise
 
 Les parties signataires soulignent le rôle essentiel du dialogue social au niveau des entreprises pour construire une démarche de GPEC et emporter l'adhésion ainsi que le concours de tous les acteurs de l'entreprise dans sa mise en oeuvre.

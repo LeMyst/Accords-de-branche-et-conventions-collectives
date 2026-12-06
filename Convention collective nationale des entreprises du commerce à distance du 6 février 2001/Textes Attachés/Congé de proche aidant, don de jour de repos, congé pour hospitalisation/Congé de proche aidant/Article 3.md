@@ -1,5 +1,7 @@
 # Article 3
 
+## Durée du congé
+
 Le congé de proche aidant ne peut pas dépasser une durée maximale, fixée à :
 
 - 3 mois pour les entreprises ayant un effectif inférieur ou égal à 50 salariés ;

@@ -1,5 +1,7 @@
 # Article 8
 
+## Conditions d'ouverture
+
 Tout salarié peut bénéficier de ce don de jours de repos s'il remplit les conditions suivantes :
 
 - le salarié assume la charge d'un enfant âgé de moins de 20 ans et l'enfant est atteint d'une maladie, d'un handicap ou victime d'un accident grave, qui rendent indispensables une présence soutenue et des soins contraignants.

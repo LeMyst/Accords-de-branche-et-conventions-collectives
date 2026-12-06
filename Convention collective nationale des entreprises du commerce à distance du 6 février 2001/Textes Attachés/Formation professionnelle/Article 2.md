@@ -1,5 +1,7 @@
 # Article 2
 
+## Observatoire prospectif des métiers, des qualifications et des compétences
+
 2.1. Missions
 
 L'observatoire prospectif des métiers, des qualifications et des compétences (OPMQC) constitue un outil technique paritaire d'information, de connaissance et d'analyse permettant à la branche de conduire une politique d'emploi, de qualification et de formation professionnelle.\

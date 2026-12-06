@@ -1,5 +1,7 @@
 # Article 4
 
+## La GPEC dans les PME et les TPE
+
 La branche de la VAD est composée majoritairement de PME et TPE, pour autant les emplois sont majoritairement concentrés dans de grandes entreprises.
 
 Les parties signataires considèrent que :\

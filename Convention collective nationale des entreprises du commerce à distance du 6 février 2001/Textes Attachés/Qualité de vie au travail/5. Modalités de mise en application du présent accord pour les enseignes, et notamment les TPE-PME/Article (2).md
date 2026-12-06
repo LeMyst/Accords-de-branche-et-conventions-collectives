@@ -1,5 +1,7 @@
 # Article
 
+## Capitalisation des expérimentations
+
 Afin de favoriser le déploiement des actions en matière de QVT, un volet capitalisation est prévu dans le cadre de l'ADEC. Il a pour objet de diffuser au plus grand nombre les bonnes pratiques recensées dans les diverses enseignes ayant souhaité se lancer dans une expérimentation.\
 Récapitulatif des dispositions de l'article 5 :
 

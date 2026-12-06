@@ -1,5 +1,7 @@
 # Article 1er
 
+## Barème des rémunérations mensuelles brutes minimales issu de l'accord du 24 juin 2011
+
 Ce barème fixe, pour chaque catégorie et niveau les rémunérations mensuelles brutes minimales, base 151,67 heures.\
 Pour son application, il est tenu compte de l'ensemble des éléments bruts de salaire quelles qu'en soient la nature (contractuelle ou conventionnelle) et la périodicité, supportant des cotisations en vertu de la législation de la sécurité sociale, à l'exception des éléments suivants :
 

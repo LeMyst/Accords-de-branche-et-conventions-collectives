@@ -1,5 +1,7 @@
 # Article 3
 
+## Création d'une association paritaire de gestion
+
 Les organisations représentatives signataires du présent accord s'entendent pour créer une association paritaire de gestion pour le financement du dialogue social sous l'égide de la loi de 1901.
 
 Cette association paritaire de gestion est composée des organisations représentatives tel qu'issues des arrêtés de représentativité du ministère et signataire du présent accord.

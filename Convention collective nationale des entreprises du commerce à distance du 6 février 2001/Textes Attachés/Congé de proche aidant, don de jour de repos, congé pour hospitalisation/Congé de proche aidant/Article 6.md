@@ -1,5 +1,7 @@
 # Article 6
 
+## Fin du congé
+
 Demande de renouvellement
 
 Le salarié peut demander le renouvellement de son congé. Pour ce faire, le salarié devra adresser sa demande de renouvellement par lettre recommandée avec avis réception ou lettre remise en main propre contre décharge au moins 15 jours (date de réception) avant la date de fin du congé initialement prévu.

@@ -1,5 +1,7 @@
 # Article 5
 
+## Prise en charge financière
+
 Les frais pouvant être pris en charge sont les suivants :
 
 - frais pédagogiques (couvrant notamment les enseignements généraux, professionnels et technologiques dispensés lors des actions de formation) ;

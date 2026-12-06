@@ -1,5 +1,7 @@
 # Article 4
 
+## Professionnalisation
+
 4.1. Développement des certificats de qualification professionnelle interbranches (CQPI)
 
 Les parties signataires conviennent de poursuivre la mise en œuvre des CQPI en réponse aux besoins spécifiques des entreprises, en complément d'autres certifications existantes, en particulier les diplômes ou les titres.\

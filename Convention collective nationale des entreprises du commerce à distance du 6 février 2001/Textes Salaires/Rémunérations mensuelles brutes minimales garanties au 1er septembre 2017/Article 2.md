@@ -1,5 +1,7 @@
 # Article 2
 
+## Modalités d'application
+
 Le minimum conventionnel de la catégorie A débutants est porté à 1 480,27 €.
 
 L'ensemble des minima conventionnels (catégories débutants) issus de l'accord du 6 juillet 2015 sont revalorisés de 0,8 %.

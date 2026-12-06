@@ -1,5 +1,7 @@
 # Article 2
 
+## Objet de l'accord
+
 Le présent accord vise à prévenir les conséquences dues aux mutations technologiques et économiques et permettre la promotion de salariés par l'obtention de nouvelles compétences, conformément aux dispositions de l'article L. 6324-1 du code du travail.
 
 Les formations suivies devront permettre d'acquérir :

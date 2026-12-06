@@ -1,5 +1,7 @@
 # Article 2.1.
 
+## Classification ouvriers-employés
+
 Les ouvriers et employés exercent leur activité sous contrôle de la hiérarchie, à partir de modes opératoires et procédures définis. De façon générale, ils reçoivent ou recourent à des instructions leur permettant d'atteindre le résultat attendu.
 
 En atteignant une parfaite connaissance de leurs métiers et en s'adaptant à leur évolution notamment par la formation professionnelle, ils contribuent directement au service de qualité que l'entreprise doit apporter pour répondre aux attentes de ses clients avec lesquels certains emplois ont vocation à être en relation.

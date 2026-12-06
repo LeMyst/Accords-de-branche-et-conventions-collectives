@@ -1,5 +1,7 @@
 # Article 5
 
+## Descriptifs des emplois-repères
+
 Chacun des emplois-repères fait l'objet d'un descriptif articulé comme suit :
 
 - mission ;

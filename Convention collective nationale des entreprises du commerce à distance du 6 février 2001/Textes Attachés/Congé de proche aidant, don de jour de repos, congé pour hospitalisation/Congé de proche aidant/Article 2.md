@@ -1,5 +1,7 @@
 # Article 2
 
+## Conditions d'ouverture
+
 Le congé de proche aidant est ouvert à tout salarié justifiant d'une ancienneté minimale d'au moins 1 an dans l'entreprise.
 
 La personne accompagnée par le salarié, qui présente un handicap ou une perte d'autonomie d'une particulière gravité, peut-être :

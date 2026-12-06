@@ -1,5 +1,7 @@
 # Article 5.1
 
+## Association paritaire de gestion
+
 40 % minimum du montant total de la collecte sera affecté à l'association paritaire de gestion.
 
 Le budget de l'association paritaire de gestion devra être élaboré afin notamment de permettre la prise en charge des frais suivant :

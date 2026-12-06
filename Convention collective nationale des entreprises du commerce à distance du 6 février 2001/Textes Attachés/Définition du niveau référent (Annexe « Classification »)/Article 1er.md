@@ -1,5 +1,7 @@
 # Article 1er
 
+## Définition du niveau référent de la catégorie « Techniciens et agents de maîtrise »
+
 L'article 2.2.1 « Définition des niveaux – Niveau référent » de la Classification « Agents de maîtrise et techniciens », tel qu'il est rédigé dans l'avenant du 24 juin 2011 portant modification de l'annexe « Classifications », est modifié comme suit :
 
 « Niveau référent

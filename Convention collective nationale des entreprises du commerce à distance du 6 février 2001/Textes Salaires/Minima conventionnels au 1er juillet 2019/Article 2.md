@@ -1,5 +1,7 @@
 # Article 2
 
+## Modalités d'application
+
 Le minimum conventionnel de la catégorie A débutants est porté à 1 521,22 €.
 
 L'ensemble des minima conventionnels (catégories débutants) issus de la recommandation patronale du 17 septembre 2018 sont revalorisés de 1,3 %.

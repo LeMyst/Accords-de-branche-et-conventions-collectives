@@ -1,5 +1,7 @@
 # Article 2
 
+## Modalités d'application
+
 L'ensemble des minima conventionnels (niveau débutant) de la catégorie A à D sont augmentés de 75,83 €, ce qui correspond, en pourcentage aux augmentations suivantes :
 
 - catégorie A : + 4,73 % ;

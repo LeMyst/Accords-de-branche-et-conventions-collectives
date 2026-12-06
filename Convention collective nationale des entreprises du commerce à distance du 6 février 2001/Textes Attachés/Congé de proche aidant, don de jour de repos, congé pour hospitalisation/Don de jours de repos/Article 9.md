@@ -1,5 +1,7 @@
 # Article 9
 
+## Jours concernés
+
 Le don peut porter sur tous les jours de repos non pris, à l'exception des 4 premières semaines de congés payés. Il peut donc concerner :
 
 - les jours correspondant à la 5e semaine de congés payés ;

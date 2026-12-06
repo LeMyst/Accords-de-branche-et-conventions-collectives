@@ -1,5 +1,7 @@
 # Article 2
 
+## Contribution exceptionnelle conventionnelle
+
 Il est instauré une contribution conventionnelle exceptionnelle appelée sur l'ensemble des entreprises relevant du champ professionnel de la convention collective.
 
 Modalités de calcul

@@ -1,5 +1,7 @@
 # Article 9.2
 
+## Incidences des arrivées et des départs en cours de période de référence sur la rémunération
+
 Lorsqu'un salarié n'a pas travaillé pendant la totalité de la période de référence du fait de son embauche ou de son départ au cours de ladite période, une régularisation de sa rémunération sera opérée au terme de la période de référence ou de la date de son départ, sur la base du temps réel accompli selon les modalités suivantes :
 
 • En cas de solde créditeur :

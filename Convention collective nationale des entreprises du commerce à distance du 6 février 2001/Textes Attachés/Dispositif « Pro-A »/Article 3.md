@@ -1,5 +1,7 @@
 # Article 3
 
+## Certifications visées
+
 Dans le cadre du présent accord, les parties signataires dressent la liste suivante des certifications professionnelles éligibles à la « Pro-A ».
 
 | Métiers | Sanction | Libellé | Fiche RNCP | Niveau |

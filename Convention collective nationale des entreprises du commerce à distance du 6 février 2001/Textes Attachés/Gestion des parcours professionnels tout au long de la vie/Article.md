@@ -1,5 +1,7 @@
 # Article
 
+## Gestion des parcours professionnels tout au long de la vie
+
 Le présent accord a pour objectif d'engager les entreprises de la branche dans une gestion de l'emploi et des compétences axée sur l'aménagement de l'ensemble du cycle de vie professionnelle.
 
 D'une manière générale, pour l'ensemble du déroulement de la vie professionnelle, les parties signataires affirment :

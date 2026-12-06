@@ -1,5 +1,7 @@
 # Article 5
 
+## Compte personnel de formation
+
 Afin de favoriser son accès à la formation professionnelle tout au long de la vie, chaque personne dispose dès son entrée sur le marché du travail, dès 16 ans (voire 15 ans si elle signe un contrat d'apprentissage), et jusqu'à la retraite indépendamment de son statut, d'un compte personnel de formation qui contribue à l'acquisition d'un premier niveau de qualification ou au développement de ses compétences et de ses qualifications en lui permettant, à son initiative, de bénéficier de formations.\
 Les autres dispositifs de formation auxquels son titulaire peut prétendre peuvent être mobilisés en complément du compte.\
 Le compte personnel de formation est mis en place à compter du 1er janvier 2015.\

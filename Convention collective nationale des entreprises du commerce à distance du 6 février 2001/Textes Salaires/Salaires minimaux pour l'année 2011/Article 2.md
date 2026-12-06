@@ -1,5 +1,7 @@
 # Article 2
 
+## Modalités d'application
+
 2.1. Clause d'actualisation
 
 Les entreprises disposent en application de l'article 5.1 « Délai de mise en œuvre » de l'accord du 24 juin 2011, de 18 mois pour mettre en œuvre le présent accord.

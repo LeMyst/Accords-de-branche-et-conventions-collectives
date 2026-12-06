@@ -1,5 +1,7 @@
 # Article 6
 
+## Autres ressources
+
 En complément des fonds collectés pour le financement du dialogue social, les ressources de l'association pourront aussi être complétées par les éléments suivants :
 
 - subventions, dotations et aides publiques ;

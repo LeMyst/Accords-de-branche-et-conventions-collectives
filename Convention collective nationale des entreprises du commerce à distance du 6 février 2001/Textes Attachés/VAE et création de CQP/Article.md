@@ -1,5 +1,7 @@
 # Article
 
+## VAE et création de CQP
+
 Les parties signataires s'accordent sur l'importance de valoriser l'expérience professionnelle des salariés de la branche pour accompagner leur évolution et favoriser le développement d'une gestion prévisionnelle des emplois et des compétences dans les entreprises de la vente à distance.
 
 Considérant :

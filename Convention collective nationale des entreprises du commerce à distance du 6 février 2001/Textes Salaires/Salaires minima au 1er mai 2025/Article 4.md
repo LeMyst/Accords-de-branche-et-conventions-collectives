@@ -1,5 +1,7 @@
 # Article 4
 
+## Notification et validité de l'accord
+
 L'union professionnelle des entreprises du commerce à distance notifiera le texte à l'ensemble des organisations représentatives.
 
 La validité de l'accord de branche est subordonnée à l'absence d'opposition de la majorité des organisations syndicales de salariés représentatives dans le champ d'application de l'accord.

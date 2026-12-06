@@ -1,5 +1,7 @@
 # Article 1er
 
+## Modification du champ d'application
+
 En application de l'article L. 132-16 du code du travail, l'article 1er « Champ d'application » de la convention collective nationale des entreprises de vente par catalogue est modifié comme suit :
 
 Article 1er\

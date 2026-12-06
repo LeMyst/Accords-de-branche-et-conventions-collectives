@@ -1,5 +1,7 @@
 # Article 12
 
+## Dispositions financières
+
 Conformément aux dispositions légales, les entreprises sont tenues de participer au financement de la formation professionnelle continue, à raison :\
 Entreprises de moins de 10 salariés :
 

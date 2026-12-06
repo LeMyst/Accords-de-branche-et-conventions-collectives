@@ -1,5 +1,7 @@
 # Article 3
 
+## Durée
+
 Le présent accord est conclu pour une durée déterminée de 1 an.\
 Sauf opposition de l'un des signataires 3 mois au moins avant la fin de l'année civile, l'accord se renouvellera par tacite reconduction pour une nouvelle durée de 1 an, dans la limite maximale de deux renouvellements.\
 Cette décision de non renouvellement sera notifiée par lettre recommandée avec accusé de réception aux autres organisations en précisant les motifs de la décision.\

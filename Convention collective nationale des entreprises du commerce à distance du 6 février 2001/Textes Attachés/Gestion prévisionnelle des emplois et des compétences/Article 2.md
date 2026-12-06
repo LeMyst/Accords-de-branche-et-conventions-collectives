@@ -1,5 +1,7 @@
 # Article 2
 
+## Métiers de la VAD et construction des parcours professionnels
+
 Les parties signataires soulignent que la GPEC comporte un enjeu majeur qui relève de l'appropriation par chaque salarié de la démarche.
 
 Cela implique pour chaque salarié, à partir des données qui lui sont accessibles, de pouvoir mettre en relation, individuellement ou de concert avec sa hiérarchie, les compétences et connaissances qu'il a développées tout au long de sa vie professionnelle et les évolutions prévisibles qui découlent de la stratégie de son entreprise ou plus globalement des mutations qui s'opèrent au niveau de la branche.

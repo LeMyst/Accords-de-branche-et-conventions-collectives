@@ -1,5 +1,7 @@
 # Article 5
 
+## Situation du salarié pendant le congé
+
 Activité professionnelle
 
 Le salarié ne peut exercer aucune autre activité professionnelle pendant la durée du congé. Toutefois, il peut être employé par la personne aidée lorsque celle-ci perçoit l'allocation personnalisée d'autonomie (APA) ou la prestation de compensation du handicap (PCH).

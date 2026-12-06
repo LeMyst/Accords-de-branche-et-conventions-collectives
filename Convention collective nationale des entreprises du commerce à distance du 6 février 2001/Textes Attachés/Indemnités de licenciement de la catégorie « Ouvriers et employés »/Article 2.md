@@ -1,5 +1,7 @@
 # Article 2
 
+## Indemnités de licenciement
+
 L'article 16 de l'avenant « Ouvriers et employés » du 6 février 2001 est modifié pour être rédigé comme suit :
 
 « Le salarié titulaire d'un contrat de travail à durée indéterminée, licencié alors qu'il compte 8 mois d'ancienneté ininterrompus au service du même employeur, a droit, sauf en cas de faute grave ou faute lourde, à une indemnité de licenciement.

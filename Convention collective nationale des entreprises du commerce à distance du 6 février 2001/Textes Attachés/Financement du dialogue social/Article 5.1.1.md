@@ -1,5 +1,7 @@
 # Article 5.1.1
 
+## Prise en charge des frais annexes
+
 Le budget de l'association paritaire de gestion devra aussi permettre la prise en charge des frais suivant :
 
 - des frais de déplacement, de restauration et d'hébergement tels que prévus à l'article 14 de la convention collective nationale du commerce à distance ;

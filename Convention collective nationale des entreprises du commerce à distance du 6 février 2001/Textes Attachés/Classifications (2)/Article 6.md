@@ -1,5 +1,7 @@
 # Article 6
 
+## Application de l'accord
+
 Caractère obligatoire
 
 Il est expressément convenu par les parties que les entreprises ne peuvent déroger à la présente classification conformément à l'article L. 2253-3 du code du travail. »

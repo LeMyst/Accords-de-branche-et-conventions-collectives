@@ -1,5 +1,7 @@
 # Article 3
 
+## Synthèse des classifications
+
 Conformément aux principes retenus, les entreprises attribuent à chaque salarié, selon les modalités définies à l'article 5, une qualification qui résulte à la fois :
 
 - de la catégorie de l'emploi qu'il occupe ;

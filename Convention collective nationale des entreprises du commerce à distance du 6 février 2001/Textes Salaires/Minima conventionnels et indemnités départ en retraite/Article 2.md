@@ -1,5 +1,7 @@
 # Article 2
 
+## Indemnités de départ à la retraite de la catégorie « Ouvriers et employés »
+
 L'article 17 de l'avenant « Ouvriers et employés » du 6 février 2001 est modifié pour être rédigé comme suit :
 
 « La mise à la retraite d'un salarié qui remplit les conditions de retraite à taux plein, et le départ à la retraite ne constituent ni une démission ni un licenciement.

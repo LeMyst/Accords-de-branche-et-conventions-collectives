@@ -1,5 +1,7 @@
 # Article 7.2
 
+## Heures effectuées entre 35 heures et 40 heures par semaine
+
 Les heures effectuées au-delà des 35 heures hebdomadaires, dans la limite de 40 heures par semaine, ne sont pas considérées comme des heures supplémentaires.
 
 Ces heures sont compensées avec celles effectuées durant les semaines à basse activité.

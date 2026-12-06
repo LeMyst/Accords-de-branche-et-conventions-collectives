@@ -1,5 +1,7 @@
 # Article 1er
 
+## Barèmes
+
 1.1. Barème des rémunérations mensuelles brutes minimales
 
 Ce barème fixe, pour chaque coefficient des catégories techniciens/agents de maîtrise et ingénieurs/cadres, les rémunérations mensuelles brutes minimales, base 151,67 heures, qui comprennent l'ensemble des éléments à caractère de salaires, à l'exclusion des sommes relatives aux remboursements de frais et heures supplémentaires payées.

@@ -1,5 +1,7 @@
 # Article
 
+## Préambule
+
 Les parties signataires s'accordent sur la nécessité de réviser le dispositif de classification établi en 1992, dans le but :
 
 - de permettre aux entreprises de la vente à distance de s'adapter aux évolutions technologiques ainsi qu'à un univers de consommation en mutation ;

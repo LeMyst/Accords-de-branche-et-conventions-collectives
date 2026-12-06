@@ -1,5 +1,7 @@
 # Article 6
 
+## Entrée dans le dispositif « Pro-A »
+
 Conformément à l'article L. 6324-6 du code du travail, le contrat de travail du salarié devra faire l'objet d'un avenant qui précisera la durée de l'action et l'objet de la reconversion ou de la promotion par alternance qu'il obtiendra dans l'entreprise à l'issue de sa formation, une fois la certification obtenue.
 
 L'avenant au contrat sera déposé selon les modalités prévues à l'article L. 6224-1 du code du travail (transmission à l'opérateur de compétences), sous réserve d'adaptations précisées par décret.

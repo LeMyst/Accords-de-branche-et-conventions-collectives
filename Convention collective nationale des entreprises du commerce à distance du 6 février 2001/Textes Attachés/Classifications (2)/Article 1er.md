@@ -1,5 +1,7 @@
 # Article 1er
 
+## Principes de classification
+
 La classification regroupe l'ensemble des catégories de personnel en une échelle unique comportant des catégories et des niveaux.
 
 La classification comporte 2 étapes successives :

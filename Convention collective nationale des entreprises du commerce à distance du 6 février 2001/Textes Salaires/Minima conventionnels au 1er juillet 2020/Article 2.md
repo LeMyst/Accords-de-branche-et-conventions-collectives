@@ -1,5 +1,7 @@
 # Article 2
 
+## Modalités d'application
+
 Le minimum conventionnel de la catégorie A débutants est porté à 1 539,42 €.
 
 L'ensemble des minima conventionnels (niveau débutants) des autres catégories sont revalorisés de 0,5 %.

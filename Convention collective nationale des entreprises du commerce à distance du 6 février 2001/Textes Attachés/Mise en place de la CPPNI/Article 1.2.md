@@ -1,5 +1,7 @@
 # Article 1.2
 
+## Secrétariat et transmission des accords d'entreprise
+
 Les noms et coordonnées des membres de la commission paritaire sont communiqués au secrétariat de la commission.
 
 Le secrétariat de la commission se chargera de l'envoi des convocations par courrier recommandé avec accusé de réception ou par courriel quand ce dernier a été communiqué.

@@ -1,5 +1,7 @@
 # Article 1er
 
+## Métiers et la prospective
+
 Par les travaux conduits au niveau de la branche dans le cadre de sa CPNEFP et l'impulsion que les parties signataires considèrent devoir donner à ces travaux, le présent article a pour objectif d'apporter un niveau d'information auquel tous les salariés et les entreprises de la branche, quelle que soit leur taille, doivent pouvoir accéder.
 
 Pour les salariés couverts par l'obligation faite à leur entreprise d'informer et de consulter le comité d'entreprise sur la stratégie et ses effets prévisibles sur l'évolution des emplois et des compétences et par ailleurs de mettre en place un dispositif de gestion prévisionnelle des emplois et des compétences, ce dispositif de branche, sans se substituer à cette obligation, s'inscrit dans une démarche complémentaire de celui engagé par les entreprises.

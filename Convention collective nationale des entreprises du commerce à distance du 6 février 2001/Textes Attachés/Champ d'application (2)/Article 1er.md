@@ -1,5 +1,7 @@
 # Article 1er
 
+## Modification du champ d'application de la convention collective nationale
+
 L'article 1er de la convention collective nationale du commerce à distance et du e-commerce est modifié pour être rédigé comme suit :
 
 « La présente convention collective nationale ainsi que ses avenants et annexes sont conclus afin de régler les rapports de travail entre les employeurs et les salariés des entreprises dont l'activité principale est :

@@ -1,5 +1,7 @@
 # Article 2
 
+## Mise en place d'un fond de financement du dialogue social
+
 Le financement du dialogue social dans la branche est assuré par une contribution annuelle conventionnelle et obligatoire à la charge des entreprises entrant dans le champ d'application de la convention collective nationale des entreprises du commerce à distance.
 
 Cette contribution forfaitaire annuelle est entièrement à la charge de l'employeur.

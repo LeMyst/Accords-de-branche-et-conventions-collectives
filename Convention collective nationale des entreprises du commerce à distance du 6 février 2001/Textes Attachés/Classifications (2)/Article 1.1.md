@@ -1,5 +1,7 @@
 # Article 1.1.
 
+## Classement des emplois
+
 1.1.1. Les emplois sont classés sur une échelle comportant 8 catégories conventionnelles :
 
 - les catégories A à C se rapportent aux ouvriers et employés ;

@@ -1,5 +1,7 @@
 # Article 1er
 
+## Barèmes
+
 1.1. Barème des rémunérations mensuelles brutes minimales d'embauche
 
 Ce barème fixe, pour chaque coefficient, les rémunérations mensuelles brutes minimales d'embauche, base 151 h 67, qui comprennent l'ensemble des éléments à caractère de salaires, à l'exclusion des sommes relatives aux remboursements de frais et heures supplémentaires payées.

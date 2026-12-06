@@ -1,5 +1,7 @@
 # Article 1er
 
+## Modification du champ d'application de la convention collective
+
 L'article 1er de la convention collective du commerce à distance est modifié pour être rédigé comme suit :
 
 « La présente convention collective ainsi que ses avenants et annexes sont conclus afin de régler les rapports de travail entre les employeurs et les salariés des entreprises dont l'activité principale est :

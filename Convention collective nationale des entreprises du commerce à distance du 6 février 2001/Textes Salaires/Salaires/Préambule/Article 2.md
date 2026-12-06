@@ -1,5 +1,7 @@
 # Article 2
 
+## Notification et validité de l'accord
+
 Les dispositions légales relatives aux accords s'appliquent :
 
 Le syndicat national social des entreprises de vente à distance notifie le présent accord à l'ensemble des organisations représentatives.

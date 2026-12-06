@@ -1,5 +1,7 @@
 # Article 7
 
+## Durée de la « Pro-A »
+
 Les parties signataires rappellent que la durée du dispositif de reconversion ou promotion par alternance est déterminée en fonction des exigences des référentiels de formations des diplômes, titres ou certificats de qualification professionnels visés.
 
 En application des dispositions légales et réglementaires, la reconversion ou la promotion par alternance a une durée comprise entre 6 et 12 mois. *Conformément à l'article L. 6325-12 du code du travail, les parties signataires décident que cette durée peut être allongée jusqu'à 24 mois lorsque la nature des qualifications prévues l'exige.* (1)

@@ -1,5 +1,7 @@
 # Article 10
 
+## Démarches
+
 Salariés souhaitant faire un don
 
 Le salarié souhaitant faire un don à un autre salarié en fait la demande à l'employeur. L'accord de l'employeur est indispensable.
