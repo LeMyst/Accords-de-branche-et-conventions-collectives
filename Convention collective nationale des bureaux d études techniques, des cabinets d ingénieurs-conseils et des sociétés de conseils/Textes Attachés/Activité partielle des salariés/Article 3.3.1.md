@@ -1,5 +1,7 @@
 # Article 3.3.1
 
+## Assiette de l'indemnisation conventionnelle complémentaire d'activité partielle et garantie de rémunération
+
 L'assiette de l'indemnisation horaire conventionnelle complémentaire est la rémunération brute servant d'assiette au calcul de l'indemnité de congés payés, sur la base de la durée légale du travail applicable dans l'entreprise ou, lorsqu'elle est inférieure, la durée collective du travail ou la durée stipulée au contrat de travail.\
 Sous réserve des dispositions légales et réglementaires prévoyant un taux de maintien de salaire supérieur, notamment quand il y a une action de formation, la garantie de salaire est déterminée comme suit :
 

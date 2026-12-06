@@ -1,5 +1,7 @@
 # Article 3
 
+## Stipulations juridiques et administratives
+
 Le présent accord s'applique aux entreprises de la branche des bureaux d'études techniques, des cabinets d'ingénieurs-conseils et des sociétés de conseils (IDCC 1486).
 
 Le présent accord est conclu pour une durée indéterminée. Il entrera en vigueur à compter du 1er janvier 2025, et ne pourra prendre effet avant le lendemain de la publication de l'arrêté d'extension au Journal officiel.

@@ -1,5 +1,7 @@
 # Article 4.4
 
+## Modification de l'article 4 de l'accord du 29 juillet 2020
+
 1. Le 5e alinéa de l'article 4 de l'accord du 29 juillet 2020 est remplacé par les paragraphes suivants :
 
 « Les membres de la commission sont mandatés par chacune des organisations représentatives pour y siéger. Seuls les membres mandatés par une organisation signataire ou adhérente du présent accord disposent d'une voix délibérative.

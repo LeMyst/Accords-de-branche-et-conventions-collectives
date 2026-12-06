@@ -1,5 +1,7 @@
 # Article 3
 
+## Compétences de la CP-TPME
+
 La CP-TPME est compétente pour :
 
 a) Étudier, pour avis consultatif, l'impact sur les petites et moyennes entreprises :

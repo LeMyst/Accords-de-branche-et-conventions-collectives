@@ -1,5 +1,7 @@
 # Article 6
 
+## Favoriser l'égalité des carrières
+
 L'égalité professionnelle suppose un accès équitable des femmes et des hommes aux opportunités d'évolution : postes à responsabilités, formation, promotion ou gouvernance. Cela implique une vigilance particulière sur les parcours des salariés à temps partiel et les critères de reconnaissance des compétences.
 
 6.1. Accroître la présence des femmes au sein des postes et instances de direction et de gouvernance

@@ -1,5 +1,7 @@
 # Article 5
 
+## Former les salariés
+
 Le développement des compétences environnementales constitue, pour les entreprises de la branche, tout à la fois une condition de leur capacité d'adaptation et un levier de performance collective. À ce titre, son déploiement doit être rendu accessible à l'ensemble des salariés, par la mobilisation des dispositifs de la branche et de l'opérateur de compétences Atlas, ainsi que des financements publics et conventionnels qui leur sont ouverts.
 
 5.1. Premier niveau : sensibilisation

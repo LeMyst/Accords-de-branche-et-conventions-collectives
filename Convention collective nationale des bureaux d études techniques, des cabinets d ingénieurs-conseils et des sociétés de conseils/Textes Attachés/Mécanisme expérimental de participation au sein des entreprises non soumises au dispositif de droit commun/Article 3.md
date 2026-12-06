@@ -1,5 +1,7 @@
 # Article 3
 
+## Mise en œuvre de l'accord
+
 En vertu de l'article 4, I, 1° de la loi n° 2023-1107 du 29 novembre 2023, l'employeur qui souhaite mettre en œuvre un accord de branche agréé portant une formule de calcul de la réserve spéciale de participation dérogatoire respecte les modalités prévues par l'article L. 3322-9 du code du travail.
 
 Les entreprises d'au moins 50 salariés doivent, à cette fin, conclure un accord dans les conditions définies à l'article L. 3322-6 du code du travail. Conformément au texte, les accords de participation peuvent ainsi être conclus :

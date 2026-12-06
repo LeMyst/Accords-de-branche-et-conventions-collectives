@@ -1,5 +1,7 @@
 # Article 2.5
 
+## Entretien individuel
+
 L'article 4.8.3 du chapitre II de l'accord de branche du 22 juin 1999 relatif à la durée du travail est rédigé comme suit :
 
 « 4.8.3. Entretien individuel

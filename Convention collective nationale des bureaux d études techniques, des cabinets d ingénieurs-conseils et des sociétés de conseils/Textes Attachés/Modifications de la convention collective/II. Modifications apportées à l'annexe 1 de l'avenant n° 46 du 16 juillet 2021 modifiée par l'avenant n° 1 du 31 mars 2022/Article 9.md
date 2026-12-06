@@ -1,5 +1,7 @@
 # Article 9
 
+## Modification de l'article 3.5 « Modification du contrat de travail »
+
 L'article 3.5 est modifié comme suit :
 
 - le troisième paragraphe est rédigé comme suit :

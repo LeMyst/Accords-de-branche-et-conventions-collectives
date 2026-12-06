@@ -1,5 +1,7 @@
 # Article 23
 
+## L'accompagnement des entreprises de moins de 50 salariés
+
 Conformément à la loi, les signataires du présent accord veilleront à ce que l'opérateur de compétences ATLAS assure un service de proximité au bénéfice des TPME pour :
 
 - améliorer l'information et l'accès à la formation professionnelle ;

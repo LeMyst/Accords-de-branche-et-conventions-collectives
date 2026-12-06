@@ -1,5 +1,7 @@
 # Article 1er
 
+## Le cadre réglementaire
+
 Responsabilités en matière de santé et de sécurité au travail
 
 La notion de risque psychosocial n'est pas juridiquement définie. Elle est apparue à la suite du constat établi par des médecins et des psychologues que l'organisation du travail, indépendamment du comportement de la personne, peut nuire à la santé mentale du salarié.

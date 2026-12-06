@@ -1,5 +1,7 @@
 # Article 2
 
+## Salaires minimaux hiérarchiques « ingénieurs et cadres »
+
 Les salaires minimaux hiérarchiques mensuels bruts applicables aux emplois de la catégorie « ingénieurs et cadres » sont déterminés selon la formule suivante :\
 Coefficient de la position × valeur du point
 

@@ -1,5 +1,7 @@
 # Article 3
 
+## Stipulations juridiques et administratives
+
 Champ d'application
 
 Le présent accord s'applique aux entreprises de la branche des bureaux d'études techniques, des cabinets d'ingénieurs-conseils et des sociétés de conseils (IDCC 1486).

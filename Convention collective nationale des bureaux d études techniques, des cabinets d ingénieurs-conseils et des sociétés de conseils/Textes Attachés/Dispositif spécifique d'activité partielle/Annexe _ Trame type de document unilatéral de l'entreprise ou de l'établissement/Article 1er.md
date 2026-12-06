@@ -1,5 +1,7 @@
 # Article 1er
 
+## Champ d'application : activités et salariés concernés
+
 Option n° 1
 
 Tous les salariés de l'entreprise ont vocation à bénéficier du dispositif spécifique d'activité partielle (DSAP) quelle que soit la nature de leur contrat (CDI, CDD, contrat d'apprentissage, contrat de professionnalisation).

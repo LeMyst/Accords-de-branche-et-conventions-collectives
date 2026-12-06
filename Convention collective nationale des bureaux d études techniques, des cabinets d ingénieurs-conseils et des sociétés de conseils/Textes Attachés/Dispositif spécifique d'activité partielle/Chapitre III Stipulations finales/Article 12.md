@@ -1,5 +1,7 @@
 # Article 12
 
+## Conditions de suivi
+
 Les parties signataires confient à la CPPNI de la branche la charge de procéder au suivi et au bilan de l'exécution de l'accord sur la base des accords d'entreprise ayant le même objet que le présent accord de branche ainsi que des documents élaborés par l'employeur transmis à la CPPNI conformément à l'article 9 du présent accord.
 
 La CPPNI appréciera l'opportunité d'ajuster des mesures spécifiques aux entreprises de moins de cinquante (50) salariés. La CPPNI examine ce point au moins deux fois par an jusqu'au terme de l'application du présent accord.

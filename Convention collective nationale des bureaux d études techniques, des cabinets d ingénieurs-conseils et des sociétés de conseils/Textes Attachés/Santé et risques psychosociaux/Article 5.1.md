@@ -1,5 +1,7 @@
 # Article 5.1
 
+## Mission du (de la) salarié(e) chez le client
+
 Dans le cadre des dispositions de la convention collective nationale, avant l'envoi d'un(e) salarié(e) en déplacement, l'employeur doit informer le (la) salarié(e) des conditions de réalisation de sa prestation de travail en établissant un ordre de mission.
 
 L'ordre de mission peut être permanent ou ponctuel, mono-site ou multi-sites, pour les salariés dont les fonctions, telles que précisées dans le contrat de travail, les conduisent à effectuer des déplacements multiples pour des interventions ponctuelles ou récurrentes.

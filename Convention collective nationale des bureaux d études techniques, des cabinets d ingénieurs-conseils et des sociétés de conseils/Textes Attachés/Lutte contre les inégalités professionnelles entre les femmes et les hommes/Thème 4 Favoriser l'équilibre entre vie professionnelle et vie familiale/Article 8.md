@@ -1,5 +1,7 @@
 # Article 8
 
+## Accompagner les salariés aidants
+
 Accompagner un proche en perte d'autonomie ou en situation de handicap peut peser sur la vie professionnelle, en particulier pour les femmes, majoritairement concernées. Adapter les conditions de travail et proposer des soutiens ciblés est essentiel pour prévenir les ruptures de carrière et faciliter le maintien dans l'emploi.
 
 8.1. Adapter l'organisation du travail

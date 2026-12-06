@@ -1,5 +1,7 @@
 # Article 4
 
+## Modification de l'article 7.1 de l'annexe 1 de l'avenant n° 46 du 16 juillet 2021
+
 L'article 7.1 « Généralités » est rédigé comme suit :
 
 « Le salaire est basé sur la durée légale ou conventionnelle du travail.

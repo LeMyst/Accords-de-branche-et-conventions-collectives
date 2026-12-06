@@ -1,5 +1,7 @@
 # Article 8.1
 
+## Inventions des salariés dans le cadre des activités professionnelles
+
 1. Règles générales
 
 Les règles relatives aux inventions des salariés sont fixées par l'article L. 611-7 du code de la propriété intellectuelle.

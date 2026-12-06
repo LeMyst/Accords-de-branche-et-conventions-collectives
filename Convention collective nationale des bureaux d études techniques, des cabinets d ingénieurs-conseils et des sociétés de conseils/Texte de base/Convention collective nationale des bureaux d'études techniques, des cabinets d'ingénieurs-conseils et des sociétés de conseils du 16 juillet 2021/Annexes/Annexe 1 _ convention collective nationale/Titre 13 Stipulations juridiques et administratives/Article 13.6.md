@@ -1,5 +1,7 @@
 # Article 13.6
 
+## Procédure de conciliation
+
 a) En cas de réclamation individuelle ou collective relative à l'application des stipulations prévues par la présente convention collective, l'employeur dispose d'un délai de 8 jours pour répondre à cette réclamation.
 
 b) Passé ce délai, ou en cas de réponse négative dans ledit délai, une tentative de conciliation du litige sera effectuée par une commission restreinte composée de l'employeur et du ou des intéressés assistés de part et d'autre d'un représentant des organisations syndicales signataires de la présente convention collective.

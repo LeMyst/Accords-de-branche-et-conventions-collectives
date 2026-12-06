@@ -1,5 +1,7 @@
 # Article 7
 
+## Maîtriser l'empreinte du numérique et gérer les ressources et les déchets
+
 Les usages numériques et la gestion des ressources et des déchets relèvent d'une même exigence de sobriété qui privilégie la réduction à la source et la prolongation des usages avant le recours au recyclage et au traitement.
 
 7.1. Sobriété numérique

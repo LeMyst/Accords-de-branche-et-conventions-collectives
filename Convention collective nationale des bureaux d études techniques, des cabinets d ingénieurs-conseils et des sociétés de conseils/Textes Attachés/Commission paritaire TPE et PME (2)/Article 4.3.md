@@ -1,5 +1,7 @@
 # Article 4.3
 
+## Modification de l'article 3 de l'accord du 29 juillet 2020
+
 1. Dans l'article 3 de l'accord du 29 juillet 2020, il est ajouté, après le paragraphe d), un paragraphe e) ainsi rédigé :
 
 « e) Réaliser la mise en œuvre et le suivi général du dispositif d'activités sociales et culturelles de branche. »

@@ -1,5 +1,7 @@
 # Article 4
 
+## Moyens du comité
+
 Le présent article précise les ressources financières dont dispose le comité pour l'exercice de ses missions : le fonds d'action sociale et la ligne budgétaire dédiée aux frais de suivi du régime.
 
 4.1. Fonds d'action sociale

@@ -1,5 +1,7 @@
 # Article 1er
 
+## Choix des organismes assureurs recommandés et de la société apéritrice
+
 Les dispositions de l'annexe II de l'accord de branche du 7 octobre 2015 relatif à la complémentaire santé sont abrogées et remplacées par les stipulations suivantes :
 
 « Annexe II\

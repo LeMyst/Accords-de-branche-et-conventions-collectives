@@ -1,5 +1,7 @@
 # Article 2.2
 
+## Temps consacré au mandat
+
 Dans les entreprises de moins de 50 salariés, les mandats dits « lourds » sont les mandats auxquels le salarié consacre, avant la mise en place du comité social et économique, au moins 25 % de la durée de travail fixée dans son contrat de travail ou, à défaut, de la durée applicable dans l'établissement qui l'emploie, en tenant compte exclusivement du crédit légal ou conventionnel d'heures de délégation attaché aux mandats.
 
 Dans les entreprises de 50 salariés et plus, les mandats dits « lourds » sont les mandats auxquels le salarié consacre, avant la mise en place du comité social et économique, au moins 30 % de la durée de travail fixée dans son contrat de travail ou, à défaut, de la durée applicable dans l'établissement qui l'emploie, en tenant compte exclusivement du crédit légal ou conventionnel d'heures de délégation attaché aux mandats.

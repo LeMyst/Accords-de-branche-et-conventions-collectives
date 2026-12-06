@@ -1,5 +1,7 @@
 # Article 2
 
+## Mise à jour de la grille ETAM et des références au code du travail
+
 À compter de l'entrée en vigueur du présent avenant, au sein de l'accord du 16 décembre 1991, toute référence à « coefficient 230 ETAM » ou à « coefficient hiérarchique 230 » est remplacée par « coefficient correspondant au premier niveau de la grille ETAM ».
 
 À compter de l'entrée en vigueur du présent avenant, les références aux articles du code du travail figurant à l'accord du 16 décembre 1991 sont modifiées comme suit :

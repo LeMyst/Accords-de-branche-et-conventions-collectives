@@ -1,5 +1,7 @@
 # Article 6
 
+## Relations avec les autres instances paritaires
+
 La CP-TPME est saisie pour avis consultatif, par les instances paritaires de la branche compétentes, des projets de travaux qu'elles souhaitent réaliser, ou des projets d'accords qu'elles souhaitent négocier, au minimum 1 mois avant la date de leur engagement ou discussion.
 
 Selon l'instance concernée, l'avis sollicité porte :

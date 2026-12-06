@@ -1,5 +1,7 @@
 # Article 3.3
 
+## Conditions d'octroi
+
 Pour percevoir le “versement santé”, le salarié doit avoir souscrit un contrat “responsable” au sens des articles L. 871-1, R. 871-1 et R. 871-2 du code de la sécurité sociale.\
 Le “versement santé” ne peut en outre être cumulé avec le bénéficie d'une couverture :
 

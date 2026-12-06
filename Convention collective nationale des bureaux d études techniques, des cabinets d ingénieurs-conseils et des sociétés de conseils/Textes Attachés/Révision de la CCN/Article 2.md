@@ -1,5 +1,7 @@
 # Article 2
 
+## Adaptation des délais de prévenance à observer en cas de rupture de la période d'essai
+
 L'article 3.4 de l'annexe 1 de l'avenant n° 46 à la convention collective nationale des bureaux d'études techniques, des cabinets d'ingénieurs-conseils et des sociétés de conseils relatif à la période d'essai est rédigé de la manière suivante :
 
 « La période d'essai et la possibilité de la renouveler ne se présument pas. Elles sont expressément stipulées dans la proposition d'embauche ou le contrat de travail.

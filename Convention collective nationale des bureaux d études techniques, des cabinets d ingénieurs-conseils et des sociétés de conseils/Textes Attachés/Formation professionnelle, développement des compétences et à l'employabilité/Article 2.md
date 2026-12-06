@@ -1,5 +1,7 @@
 # Article 2
 
+## Révision de l'article 26 de l'accord de branche du 31 octobre 2019 « La mutualisation de la contribution conventionnelle au développement des compétences dans les entreprises de la branche »
+
 L'article 26 de l'accord de branche du 31 octobre 2019 est intégralement révisé et remplacé par les stipulations suivantes :
 
 « Article 26

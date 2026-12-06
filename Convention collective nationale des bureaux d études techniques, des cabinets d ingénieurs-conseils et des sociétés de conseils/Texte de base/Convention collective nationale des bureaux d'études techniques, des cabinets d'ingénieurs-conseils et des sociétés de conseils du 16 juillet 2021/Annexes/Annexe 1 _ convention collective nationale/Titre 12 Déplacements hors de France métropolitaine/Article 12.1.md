@@ -1,5 +1,7 @@
 # Article 12.1
 
+## Conditions générales
+
 Les entreprises qui exercent habituellement ou occasionnellement une activité hors de France métropolitaine et qui, de ce fait, sont amenées à y envoyer certains salariés en déplacement doivent, à défaut de l'avoir précisé dans le contrat de travail, obtenir l'accord des salariés par un avenant à ce contrat, à condition que la durée du déplacement soit au moins égale à 3 mois continus.
 
 Les missions hors de France d'une durée inférieure à 3 mois donnent lieu, préalablement au départ du salarié, à l'établissement, par l'employeur, d'un ordre de mission écrit qu'il remet au salarié.

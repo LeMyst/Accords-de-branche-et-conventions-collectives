@@ -1,5 +1,7 @@
 # Article 2
 
+## Moyens du CHSCT
+
 Les partenaires sociaux rappellent que les institutions représentatives du personnel compétentes doivent, par l'analyse des risques professionnels et des conditions de travail, concourir à l'amélioration de la politique de prévention des risques menée dans l'entreprise dans le cadre des dispositions légales et réglementaires.
 
 *En l'absence de CHSCT, les délégués du personnel exercent les missions dévolues aux membres du CHSCT, mais dans le cadre de leurs seuls moyens (sauf dispositions conventionnelles d'entreprise plus favorables).* (1)

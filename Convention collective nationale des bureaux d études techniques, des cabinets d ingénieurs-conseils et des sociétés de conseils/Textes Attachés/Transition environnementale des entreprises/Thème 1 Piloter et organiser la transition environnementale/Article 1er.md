@@ -1,5 +1,7 @@
 # Article 1er
 
+## Inscrire les enjeux environnementaux dans le dialogue social
+
 Le dialogue social constitue, à tous les niveaux où il s'exerce, le cadre privilégié d'élaboration et de mise en œuvre des engagements des entreprises. Les partenaires sociaux affirment la nécessité d'y inscrire pleinement les enjeux environnementaux et climatiques, dans le respect des prérogatives de chaque acteur et selon des modalités proportionnées à la taille et à la configuration de chaque entreprise.
 
 1.1. Au niveau des entreprises

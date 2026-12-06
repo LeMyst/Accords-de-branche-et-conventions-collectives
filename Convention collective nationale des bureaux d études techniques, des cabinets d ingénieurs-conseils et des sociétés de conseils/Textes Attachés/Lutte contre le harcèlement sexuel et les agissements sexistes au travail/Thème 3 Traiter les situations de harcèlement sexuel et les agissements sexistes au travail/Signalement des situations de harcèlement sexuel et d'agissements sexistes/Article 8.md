@@ -1,5 +1,7 @@
 # Article 8
 
+## La procédure d'alerte interne
+
 Ne pas signaler le harcèlement sexuel dont on est victime conduit, le plus souvent, à une détérioration de la situation ainsi que de son état de santé physique et mentale. Signaler les faits de harcèlement sexuel reste le seul moyen efficace pour y mettre un terme.
 
 Cependant, la victime présumée d'un harcèlement sexuel peut être dans l'incapacité de dénoncer les faits dont elle est l'objet notamment par crainte d'être isolée ou de subir des représailles de la part de son harceleur. Il est donc recommandé aux témoins directs de faits de harcèlement sexuel ou aux personnes à la connaissance desquelles ces faits ont été portés, de les relater auprès des responsables de l'entreprise chargés de leur traitement et/ou des représentants du personnel et des syndicats (DS, RSS, RS ou élus au CSE).

@@ -1,5 +1,7 @@
 # Article 12.3
 
+## Conditions suspensives et durée des séjours
+
 Au cours de la mission, la durée de chaque séjour ne peut, en principe, excéder 20 mois, les délais de route étant non compris.
 
 Toutefois, dans le cas où l'ordre de mission se référerait, pour fixer la durée du séjour, à la durée du marché pour lequel le salarié a été engagé ou affecté, la durée de ce séjour pourrait être prolongée.

@@ -1,5 +1,7 @@
 # Article 5
 
+## Rappel des cas de déblocage anticipé
+
 Les droits affectés au plan d'épargne salariale peuvent faire l'objet d'un déblocage anticipé, lors de la survenance de l'un des cas suivants :
 
 - mariage de l'intéressé ou conclusion d'un Pacs ;

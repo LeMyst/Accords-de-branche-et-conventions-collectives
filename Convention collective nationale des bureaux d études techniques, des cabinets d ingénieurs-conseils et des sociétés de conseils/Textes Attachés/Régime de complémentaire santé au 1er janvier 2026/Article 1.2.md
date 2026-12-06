@@ -1,5 +1,7 @@
 # Article 1.2
 
+## Adhésion optionnelle du salarié
+
 L'article 1.1.7 de l'accord de branche modifié du 7 octobre 2015 est remplacé par les stipulations suivantes :
 
 « Article 1.1.7.1\

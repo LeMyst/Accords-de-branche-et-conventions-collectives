@@ -1,5 +1,7 @@
 # Article 7
 
+## Le contrat de professionnalisation
+
 Davantage mobilisé au sein de la branche dans le cadre de sa politique de formation continue, le contrat de professionnalisation vise une certification inscrite au RNCP et les certificats de qualification professionnelle de branche. Toutefois et à titre expérimental, avec l'accord du salarié, il peut tendre à acquérir des compétences définies par l'employeur et ATLAS. Cette adaptation permet aux entreprises de répondre à des besoins d'emplois et de formation sur des métiers émergeants ou en profonde transformation.
 
 Les parties signataires conviennent d'allonger la durée de l'action de professionnalisation jusqu'à 24 mois pour certaines qualifications et des bénéficiaires prioritaires, identifiés par les partenaires sociaux.

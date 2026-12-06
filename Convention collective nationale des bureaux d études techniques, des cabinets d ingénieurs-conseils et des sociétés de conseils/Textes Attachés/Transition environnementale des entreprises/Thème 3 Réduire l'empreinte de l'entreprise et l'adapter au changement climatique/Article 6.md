@@ -1,5 +1,7 @@
 # Article 6
 
+## Adapter l'organisation du travail et la politique de déplacements
+
 La politique de déplacements et l'organisation du travail constituent les premiers leviers d'action environnementale dans les entreprises de la branche, en raison du poids des trajets professionnels et domicile-travail dans leur empreinte directe.
 
 6.1. Encourager la mobilité durable

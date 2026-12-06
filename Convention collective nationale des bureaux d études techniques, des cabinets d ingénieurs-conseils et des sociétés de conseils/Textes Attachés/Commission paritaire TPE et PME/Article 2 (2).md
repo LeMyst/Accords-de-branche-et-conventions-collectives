@@ -1,5 +1,7 @@
 # Article 2
 
+## Objet de la commission paritaire des TPE et PME
+
 Il est créé une commission paritaire dite CP-TPME ayant pour objet de proposer par ses travaux et avis consultatifs à l'ensemble des instances paritaires de la branche des orientations dédiées aux TPE-PME au sens de l'article 3 du décret n° 2008-1354 du 18 décembre 2008 et de réaliser la mise en œuvre et le suivi général du dispositif d'activités sociales et culturelles de branche.
 
 Ces orientations concernent notamment la politique sociale, emploi-formation, de protection sociale complémentaire et d'activités sociales et culturelles de la branche.

@@ -1,5 +1,7 @@
 # Article 1.1.3
 
+## Maintien de la couverture minimum de branche en cas de suspension du contrat de travail
+
 a) Cas de maintien du bénéfice du régime\
 Les garanties sont maintenues aux salariés dont le contrat de travail est suspendu dans les conditions légales et réglementaires suivantes :
 

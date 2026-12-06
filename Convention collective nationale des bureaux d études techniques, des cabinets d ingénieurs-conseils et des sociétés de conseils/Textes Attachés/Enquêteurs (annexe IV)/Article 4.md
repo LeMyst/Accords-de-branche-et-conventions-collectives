@@ -1,5 +1,7 @@
 # Article 4
 
+## Dispositions communes aux chargés d'enquêtes intermittents à garantie annuelle (CEIGA) et aux enquêteurs vacataires (EV)
+
 L'article « Dispositions communes aux chargés d'enquêtes intermittents à garantie annuelle (CEIGA) et aux enquêteurs vacataires (EV) » de l'annexe IV « Enquêteurs » à la convention collective des bureaux d'études techniques, des cabinets d'ingénieurs-conseils et des sociétés de conseils du 15 décembre 1987 (IDCC 1486) est modifié et rédigé comme suit :
 
 « Les parties signataires conviennent qu'un certain nombre d'articles de la convention collective nationale du 15 décembre 1987, applicable aux bureaux d'études techniques, cabinets d'ingénieurs-conseils, sociétés de conseils, s'applique de plein droit, à l'exception de l'article 3.3, aux enquêteurs vacataires (EV) et aux chargés d'enquêtes intermittents à garantie annuelle (CEIGA) :

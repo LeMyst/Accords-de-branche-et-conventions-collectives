@@ -1,5 +1,7 @@
 # Article 4
 
+## Fonctionnement du comité paritaire de surveillance
+
 Après l'article 10 de l'accord du 27 mars 1997 ci-avant créé, il est inséré un nouveau titre, comportant un article 11 ainsi rédigé :
 
 « Article 11\

@@ -1,5 +1,7 @@
 # Article 1.3
 
+## Niveau minimal de garanties
+
 Afin de procéder à la mise en conformité des stipulations conventionnelles avec le 3e alinéa de l'article 1er du présent avenant, l'article 2 de l'accord de branche du 7 octobre 2015 modifié est remplacé par les stipulations suivantes :
 
 « La couverture minimum de branche a pour objet d'assurer le remboursement de tout ou partie des frais de santé considérés par les partenaires sociaux de la branche comme devant obligatoirement être couverts pour l'ensemble des salariés travaillant dans les entreprises relevant du champ d'application de la convention collective et, le cas échéant, pour leurs enfants à charge et/ ou leur conjoint.

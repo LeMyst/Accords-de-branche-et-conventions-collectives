@@ -1,5 +1,7 @@
 # Article 10
 
+## Le plan de développement des compétences
+
 Le plan de développement des compétences vise à :
 
 - préparer les compétences nécessaires à l'entreprise pour faire face aux évolutions en cours ;

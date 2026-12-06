@@ -1,5 +1,7 @@
 # Article 1er
 
+## Modifications apportées à l'article 1er de l'avenant n° 1 du 25 juin 1998 à l'accord de prévoyance
+
 Afin de tenir compte de la fusion intervenue entre l'URRPIMMEC et Médéric Prévoyance, la dénomination de l'organisme désigné mentionnée au premier alinéa de l'article 1er de l'avenant n° 1 du 25 juin 1998 à l'accord du 27 mars 1997 est modifié comme suit :\
 Ancienne dénomination : « Médéric Prévoyance et l'URRPIMMEC (institutions de prévoyance du groupe Malakoff Médéric) ».\
 Nouvelle dénomination : « Malakoff Médéric Prévoyance (institution de prévoyance du groupe Malakoff Médéric) ».\

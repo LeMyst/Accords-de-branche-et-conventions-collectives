@@ -1,5 +1,7 @@
 # Article 4
 
+## Option facultative « renfort hospitalisation »
+
 Une option facultative « renfort hospitalisation » est proposée :
 
 (Tableau non reproduit, consultable en ligne sur le site Légifrance, rubrique Bulletins officiels des conventions collectives.)

@@ -1,5 +1,7 @@
 # Article 1er
 
+## Droit à la déconnexion
+
 Après le chapitre IX « Temps partiel » est créé un nouveau chapitre X « Droit à la déconnexion et obligation de déconnexion » rédigé comme suit :
 
 « Chapitre X Droit à la déconnexion et obligation de déconnexion

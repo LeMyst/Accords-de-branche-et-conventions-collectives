@@ -1,5 +1,7 @@
 # Article 5.1
 
+## Durée des congés payés
+
 1. Congés payés
 
 Tout salarié ayant au moins 1 an de présence continue dans l'entreprise à la fin de la période ouvrant droit aux congés payés a droit à 25 jours ouvrés de congés payés (correspondant à 30 jours ouvrables).

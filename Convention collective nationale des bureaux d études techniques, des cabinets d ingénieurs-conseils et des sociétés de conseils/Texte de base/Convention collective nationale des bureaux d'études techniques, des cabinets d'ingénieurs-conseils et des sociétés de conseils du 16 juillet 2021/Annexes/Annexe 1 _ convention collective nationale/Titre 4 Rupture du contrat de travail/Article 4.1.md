@@ -1,5 +1,7 @@
 # Article 4.1
 
+## Procédures applicables
+
 Toute rupture du contrat de travail implique de part et d'autre le respect d'un préavis, sauf cas de faute lourde, de faute grave, de rupture conventionnelle, ou en raison d'une impossibilité de reclassement suite à une déclaration d'inaptitude sans origine professionnelle.
 
 1. Rupture à l'initiative de l'employeur (licenciement)

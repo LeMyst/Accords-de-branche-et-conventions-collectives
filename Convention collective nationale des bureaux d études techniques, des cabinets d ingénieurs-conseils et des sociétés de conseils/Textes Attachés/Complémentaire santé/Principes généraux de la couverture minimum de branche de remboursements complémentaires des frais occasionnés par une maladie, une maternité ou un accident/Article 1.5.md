@@ -1,5 +1,7 @@
 # Article 1.5
 
+## Obligation d'information
+
 Les parties considèrent qu'un niveau adapté d'information permanente des bénéficiaires est essentiel à la bonne compréhension de leurs droits et obligations et à la réalisation des objectifs du présent accord.\
 Dans ce cadre, les organismes assureurs devront prendre l'engagement :
 

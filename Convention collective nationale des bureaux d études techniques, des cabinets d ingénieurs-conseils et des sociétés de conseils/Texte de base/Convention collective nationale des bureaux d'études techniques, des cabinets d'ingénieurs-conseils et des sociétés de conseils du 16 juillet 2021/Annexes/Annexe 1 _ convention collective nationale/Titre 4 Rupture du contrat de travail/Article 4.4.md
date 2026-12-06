@@ -1,5 +1,7 @@
 # Article 4.4
 
+## Indemnité compensatrice de préavis
+
 La partie qui n'observe pas le préavis doit à l'autre une indemnité égale à la rémunération correspondant à la durée du préavis restant à courir, sauf accord entre les parties. Cette indemnité comprend tous les éléments contractuels du salaire.
 
 En cas de licenciement, tout salarié peut quitter son emploi dès l'obtention d'un nouvel emploi. Dans ce cas, la rémunération correspondant à la durée de la période de préavis effectivement travaillée est due.

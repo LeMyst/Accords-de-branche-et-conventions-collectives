@@ -1,5 +1,7 @@
 # Article 3
 
+## Révision du titre IX de l'accord de branche du 31 octobre 2019 « La note politique de formation »
+
 Le titre IX de l'accord de branche du 31 octobre 2019 est intégralement révisé et remplacé par les stipulations suivantes :
 
 « La note politique de formation permet, une fois les priorités d'affectation des fonds conventionnels définies, à l'Opco Atlas de déterminer chaque année, et au plus tard le 31 décembre, les critères de prise en charge des demandes des entreprises.

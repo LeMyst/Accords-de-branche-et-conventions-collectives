@@ -1,5 +1,7 @@
 # Article 1er
 
+## Indicateurs à suivre dans les entreprises
+
 Dans les entreprises d'au moins 50 salariés, l'employeur publie chaque année l'ensemble des indicateurs relatifs aux écarts de rémunération entre les femmes et les hommes et aux actions mises en œuvre pour les supprimer, selon des modalités et une méthodologie réglementaire *(1)* . Ces indicateurs peuvent être enrichis par les entreprises après accord avec les représentants des organisations syndicales représentatives dans l'entreprise.
 
 L'employeur de 50 salariés et plus doit mettre à disposition du CSE *(2)* , des représentants syndicaux au CSE et des délégués syndicaux, une base de données économiques, sociales et environnementales (BDESE). La BDESE rassemble les informations sur les grandes orientations économiques et sociales de l'entreprise. Elle comprend des mentions obligatoires qui varient selon l'effectif de l'entreprise.

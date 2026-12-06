@@ -1,5 +1,7 @@
 # Article 5.2
 
+## Mission à l'étranger
+
 Les dispositions relatives à l'ordre de mission de l'article 5.1 doivent être respectées.
 
 L'employeur doit aussi se conformer aux dispositions et arrêtés du ministère de l'intérieur et des affaires étrangères, aux circulaires pour les salariés à l'étranger.

@@ -1,5 +1,7 @@
 # Article 14
 
+## Participation à un jury d'examen ou de VAE
+
 Lorsqu'un salarié est désigné pour participer à un jury d'examen ou de validation des acquis de l'expérience, l'employeur lui accorde une autorisation d'absence rémunérée pour participer à ce jury.
 
 Les dépenses afférentes à ces participations, qui peuvent être prises en charge par l'opérateur de compétences sur production de justificatifs, couvrent :

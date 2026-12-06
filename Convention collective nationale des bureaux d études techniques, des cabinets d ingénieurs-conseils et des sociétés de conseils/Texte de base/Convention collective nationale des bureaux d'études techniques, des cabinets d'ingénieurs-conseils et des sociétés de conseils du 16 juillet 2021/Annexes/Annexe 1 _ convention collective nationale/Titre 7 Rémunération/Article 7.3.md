@@ -1,5 +1,7 @@
 # Article 7.3
 
+## Prime de vacances
+
 *L'employeur réserve chaque année l'équivalent d'au moins 10 % de la masse globale des indemnités de congés payés acquis prévus par la convention collective, au paiement d'une prime de vacances à tous les salariés de l'entreprise.* (1)
 
 Dans le respect du principe d'égalité de traitement, et à titre indicatif, la répartition du montant global de la prime entre les salariés peut se faire, au choix de l'entreprise ou par accord d'entreprise :

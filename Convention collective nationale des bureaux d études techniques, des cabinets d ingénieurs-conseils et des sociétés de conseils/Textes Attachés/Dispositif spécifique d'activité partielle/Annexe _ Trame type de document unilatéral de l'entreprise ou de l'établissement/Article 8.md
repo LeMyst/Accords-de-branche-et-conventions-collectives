@@ -1,5 +1,7 @@
 # Article 8
 
+## Modalités d'information des salariés, du comité social et économique et de l'administration
+
 Les salariés susceptibles de bénéficier du dispositif spécifique d'activité partielle (DSAP) sont informés individuellement par tout moyen (courrier, e-mail…) de toutes les mesures d'activité partielle les concernant : organisation du temps de travail, indemnisation par l'entreprise…
 
 [En présence d'un CSE.]

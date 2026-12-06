@@ -1,5 +1,7 @@
 # Article 9
 
+## Valoriser le rôle d'accélérateur de la transition environnementale des clients
+
 Les compétences environnementales développées au sein du présent accord trouvent leur traduction concrète dans l'exercice des métiers de la branche. À ce titre, dans le respect de l'autonomie de chaque entreprise, les partenaires sociaux soulignent que l'intégration de la dimension environnementale dans les missions et livrables, lorsque leur nature le permet et sous réserve des impératifs techniques, économiques et réglementaires, constitue un levier d'engagement et de sens au travail pour les salariés, ainsi qu'un facteur d'attractivité pour les entreprises. Les orientations suivantes sont formulées à titre de recommandation, sans préjudice de la liberté de chaque entreprise dans ses choix de prestation.
 
 9.1. Intégration dans les missions

@@ -1,5 +1,7 @@
 # Article 9
 
+## Anticiper et accompagner les congés liés à la parentalité
+
 Les congés liés à la parentalité permettent de concilier vie familiale et vie professionnelle. Leur mise en œuvre constitue un levier important pour prévenir les inégalités de carrière entre les femmes et les hommes, limite les discriminations parentales et sécurise les parcours. Pour en garantir l'effectivité, les entreprises sont invitées, dans la mesure de leurs moyens, à anticiper les départs et retours de congé, à outiller leurs équipes RH lorsqu'elles existent, à maintenir un dialogue avec les salariés concernés et à veiller à s'assurer que l'absence n'entraîne pas de rupture injustifiée dans le parcours professionnel.
 
 La loi du 30 juin 2025 visant à protéger les personnes engagées dans un projet parental des discriminations au travail étend l'ensemble des mesures protectrices du code du travail dont bénéficient les salariées enceintes, aux salariées engagées dans un parcours de procréation médicalement assistée (PMA), aux hommes recevant des traitements médicaux dans le cadre d'une PMA, et aux salariées et salariés engagés dans un parcours d'adoption. Cela concerne notamment la protection contre les discriminations concernant la rémunération, la formation, l'affectation ou encore les promotions.

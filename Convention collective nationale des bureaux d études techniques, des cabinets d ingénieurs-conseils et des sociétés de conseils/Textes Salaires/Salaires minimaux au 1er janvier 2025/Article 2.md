@@ -1,5 +1,7 @@
 # Article 2
 
+## Égalité salariale entre les femmes et les hommes
+
 2.1. Égalité salariale et mesures permettant de l'atteindre
 
 Les entreprises doivent garantir l'égalité professionnelle entre les femmes et les hommes. Ainsi, les partenaires sociaux rappellent la nécessité pour les entreprises de vérifier l'existence d'éventuelles disparités de salaire entre les femmes et les hommes non justifiées par des critères objectifs.

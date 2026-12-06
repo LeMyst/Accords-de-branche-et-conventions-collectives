@@ -1,5 +1,7 @@
 # Article 1.1.4
 
+## Maintien des garanties en cas de rupture du contrat de travail
+
 La cessation de l'affiliation obligatoire des salariés et le maintien de la couverture minimum de branche mise en place par le présent accord de branche dans le cadre de la portabilité sont régis par les dispositions légales et réglementaires en vigueur, et en particulier par l'article L. 911-8 du code de la sécurité sociale.\
 L'affiliation du salarié et le droit aux garanties cessent de produire ses effets :\
 a) En cas de décès du salarié, dans le respect des dispositions légales et réglementaires ;\

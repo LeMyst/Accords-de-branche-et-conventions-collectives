@@ -1,5 +1,7 @@
 # Article 7.2
 
+## Classifications
+
 ETAM
 
 Les classifications des employés, techniciens et agents de maîtrise (ETAM) figurent en annexe 1 de la convention collective. Les agents de maîtrise sont classés dans le groupe 3 de cette grille.

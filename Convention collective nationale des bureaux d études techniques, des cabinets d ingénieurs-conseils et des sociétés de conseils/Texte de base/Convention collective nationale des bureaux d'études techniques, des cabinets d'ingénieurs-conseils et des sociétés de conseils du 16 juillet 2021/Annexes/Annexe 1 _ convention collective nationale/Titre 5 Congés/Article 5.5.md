@@ -1,5 +1,7 @@
 # Article 5.5
 
+## Périodes d'absence entrant dans le calcul de la durée des congés payés
+
 Sont considérées comme temps de travail effectif pour la détermination de la durée des congés payés :
 
 - les périodes de congés payés ;

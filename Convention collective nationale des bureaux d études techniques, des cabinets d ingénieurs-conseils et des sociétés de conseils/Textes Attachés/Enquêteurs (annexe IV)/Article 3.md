@@ -1,5 +1,7 @@
 # Article 3
 
+## Préambule de l'annexe IV « Enquêteurs »
+
 Le titre « Définition du statut de deux types d'enquêteurs » précédant le titre 1er « Chargé d'enquête intermittents à garantie annuelle » de l'annexe IV est supprimé.
 
 Le préambule de l'annexe IV « Enquêteurs » à la convention collective des bureaux d'études techniques, des cabinets d'ingénieurs-conseils et des sociétés de conseils du 15 décembre 1987 (IDCC 1486) est modifié et rédigé comme suit :

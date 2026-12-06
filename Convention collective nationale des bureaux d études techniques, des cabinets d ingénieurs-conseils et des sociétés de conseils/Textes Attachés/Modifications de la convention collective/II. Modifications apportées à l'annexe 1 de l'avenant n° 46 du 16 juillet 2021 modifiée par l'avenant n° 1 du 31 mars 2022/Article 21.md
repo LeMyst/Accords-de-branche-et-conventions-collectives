@@ -1,5 +1,7 @@
 # Article 21
 
+## Modification de l'article 5.5 « Périodes d'absence entrant dans le calcul de la durée des congés payés »
+
 *L'article 5.5 est rédigé comme suit* (1) :
 
 « Article 5.5\

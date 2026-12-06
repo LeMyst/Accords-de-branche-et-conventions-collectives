@@ -1,5 +1,7 @@
 # Article 5
 
+## Cessation anticipée d'activité
+
 L'entreprise fournira aux salariés remplissant les conditions définies à l'article 4 et auxquels elle envisage de proposer la cessation d'activité :
 
 - l'offre d'entrée dans le dispositif, accompagnée d'une copie du présent accord et de l'accord d'entreprise ; le salarié dispose d'un délai d'un mois pour faire connaître par écrit sa décision d'accepter cette proposition et d'adhérer au dispositif ;

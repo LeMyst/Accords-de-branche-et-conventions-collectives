@@ -1,5 +1,7 @@
 # Article 7
 
+## Nouveau titre IV de l'annexe IV « Enquêteurs »
+
 Après l'article 76 de l'annexe IV « Enquêteurs » à la convention collective des bureaux d'études techniques, des cabinets d'ingénieurs-conseils et des sociétés de conseils du 15 décembre 1987 est ajouté un « Titre IV » rédigé comme suit :
 
 « Titre IV\

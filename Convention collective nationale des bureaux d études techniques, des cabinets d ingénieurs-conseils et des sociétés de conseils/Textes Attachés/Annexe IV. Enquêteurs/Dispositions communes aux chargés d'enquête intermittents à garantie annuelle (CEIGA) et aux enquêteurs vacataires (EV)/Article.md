@@ -1,5 +1,7 @@
 # Article
 
+## Dispositions communes
+
 Les parties signataires conviennent qu'un certain nombre d'articles de la convention collective nationale du 15 décembre 1987, applicable aux bureaux d'études techniques, cabinets d'ingénieurs-conseils, sociétés de conseils, s'applique de plein droit, à l'exception de l'article 3.3, aux enquêteurs vacataires (EV) et aux chargés d'enquêtes intermittents à garantie annuelle (CEIGA) :
 
 - article 2.1 ” Droit syndical et liberté d'opinion “ sous réserve, pour l'avant-dernier paragraphe du 1. ” Liberté d'opinion “, que le droit du licenciement soit applicable ;

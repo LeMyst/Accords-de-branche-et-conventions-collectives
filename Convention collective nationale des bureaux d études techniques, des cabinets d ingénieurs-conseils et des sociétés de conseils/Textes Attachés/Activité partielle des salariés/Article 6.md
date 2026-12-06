@@ -1,5 +1,7 @@
 # Article 6
 
+## Conséquences de l'activité partielle
+
 Les heures d'activité partielle ouvrent des droits au titre de l'assurance vieillesse et permettent l'acquisition de points gratuits de retraite complémentaire.\
 Il est en outre rappelé que, dans le cadre de l'acquisition des droits à congés payés, les périodes d'activité partielle sont intégralement prises en compte pour le calcul de la durée des congés payés.\
 Un(e) salarié(e) en arrêt maladie ne peut être mis(e) en activité partielle. Un(e) salarié(e) mis(e) en arrêt maladie dans sa période d'activité partielle relève du régime d'indemnisation d'assurance maladie.\

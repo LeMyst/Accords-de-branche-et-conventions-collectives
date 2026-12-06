@@ -1,5 +1,7 @@
 # Article 37
 
+## Modification de l'article 11.6 « Mobilité géographique »
+
 Le 1. « Modification du lieu de travail » de l'article 11.6 est modifié comme suit :
 
 - le sous-titre « En l'absence de clause mobilité dans le contrat de travail » est rédigé comme suit :

@@ -1,5 +1,7 @@
 # Article 21
 
+## Communication syndicale
+
 Conformément aux dispositions légales, un accord d'entreprise peut définir les conditions et les modalités de diffusion des informations syndicales au moyen des outils numériques disponibles dans l'entreprise (site syndical sur l'intranet de l'entreprise, diffusion sur la messagerie électronique de l'entreprise).
 
 À défaut d'accord d'entreprise, les organisations syndicales présentes dans l'entreprise et satisfaisant aux critères de respect des valeurs républicaines et d'indépendance, légalement constituées depuis au moins 2 ans peuvent mettre à disposition des publications et tracts sur un site syndical accessible à partir de l'intranet de l'entreprise, lorsqu'il existe.

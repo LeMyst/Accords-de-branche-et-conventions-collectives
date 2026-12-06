@@ -1,5 +1,7 @@
 # Article 4
 
+## Composition de la CP-TPME
+
 La CP-TPME est composée paritairement de deux collèges :
 
 - un collège « salariés » comprenant un représentant titulaire, et un suppléant, de chacune des organisations syndicales de salariés représentatives dans la branche (chaque organisation syndicale est encouragée à mandater au moins un représentant employé dans une entreprise de moins de 250 salariés) ;

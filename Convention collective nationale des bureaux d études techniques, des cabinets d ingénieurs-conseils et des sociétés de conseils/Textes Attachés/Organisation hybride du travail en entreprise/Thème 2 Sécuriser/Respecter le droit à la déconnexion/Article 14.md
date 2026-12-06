@@ -1,5 +1,7 @@
 # Article 14
 
+## Effectivité du droit à la déconnexion
+
 Introduit, par les partenaires sociaux de la branche, par l'avenant du 1er avril 2014 à l'accord de branche du 22 juin 1999 relatif à la durée du travail et consacré par la loi « Travail » (loi n° 2016-1088 du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels), le droit à la déconnexion est une composante essentielle d'une mise en place réussie du travail hybride.
 
 Le droit à la déconnexion doit permettre aux salariés, quelle que soit leur organisation de travail, de bénéficier pleinement des temps de repos et de congés ainsi que de préserver la santé et un équilibre entre leur vie privée et leur vie professionnelle, via un usage raisonné des outils numériques et au respect des temps de repos.

@@ -1,5 +1,7 @@
 # Article 10
 
+## Modification de l'article 3.7 « Ancienneté »
+
 L'article 3.7 est rédigé comme suit :
 
 « Article 3.7\

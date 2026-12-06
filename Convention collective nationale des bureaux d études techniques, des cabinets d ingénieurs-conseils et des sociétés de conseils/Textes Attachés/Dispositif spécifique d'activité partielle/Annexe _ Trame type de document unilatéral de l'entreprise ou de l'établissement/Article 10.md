@@ -1,5 +1,7 @@
 # Article 10
 
+## Demande d'homologation
+
 Le présent document unilatéral est adressé par l'entreprise à l'autorité administrative pour homologation par voie dématérialisée dans les conditions réglementaires en vigueur (art. R. 5122-26 du code du travail).
 
 [À compléter en cas de présence d'un CSE dans l'entreprise.]

@@ -1,5 +1,7 @@
 # Article 1er
 
+## Valeur du point IC
+
 A compter de la date prévue au deuxième article du présent avenant, la valeur du point des ingénieurs et cadres classés dans la grille cadres de la convention collective nationale est fixée :
 
 - pour les positions 1.1, 1.2, 2.1 (coefficient 105), 2.1 (coefficient 115), 2.2, 2.3, à 20,21 € bruts pour les ingénieurs et cadres classés dans la grille cadres de la convention collective nationale ;

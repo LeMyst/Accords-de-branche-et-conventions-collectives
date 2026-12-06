@@ -1,5 +1,7 @@
 # Article 6
 
+## Fréquence du télétravail dans le cadre d'une organisation hybride du travail
+
 Le travail hybride est un mode d'organisation du travail comprenant une alternance régulière ou occasionnelle de télétravail et de travail sur le site de l'employeur ou des entreprises clientes de l'employeur.
 
 Les organisations signataires attirent l'attention des employeurs et des salariés sur l'importance d'équilibrer le temps de télétravail et le temps de travail sur site, afin de garantir la préservation du lien social au sein de l'entreprise et la cohésion de la communauté de travail.

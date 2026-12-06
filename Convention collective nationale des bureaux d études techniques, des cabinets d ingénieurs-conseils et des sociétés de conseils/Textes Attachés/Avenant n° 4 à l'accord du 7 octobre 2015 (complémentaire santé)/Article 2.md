@@ -1,5 +1,7 @@
 # Article 2
 
+## Tableaux des garanties
+
 Les partenaires sociaux ont souhaité améliorer les garanties, en prévoyant une option 3, en intégrant, dès la base conventionnelle, des garanties de type « médecine douce » et en créant une option destinée à couvrir le risque hospitalisation.
 
 L'annexe I de l'accord du 7 octobre 2015 modifié relatif à la complémentaire santé est complété par l'ajout d'une colonne « base optionnelle + option 3 » et modifié en ce qui concerne le poste « médecine douce » de la manière suivante (les modifications et insertions figurent en italique gras, le reste du tableau est inchangé mais reproduit ci-après afin d'en faciliter la lisibilité) :

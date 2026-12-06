@@ -1,5 +1,7 @@
 # Article 8
 
+## Calendrier des négociations
+
 Les partenaires sociaux s'engagent à ouvrir les négociations dont les objectifs sont décrits aux articles précédents selon le calendrier suivant :
 
 Négociation relative à la qualité de vie au travail

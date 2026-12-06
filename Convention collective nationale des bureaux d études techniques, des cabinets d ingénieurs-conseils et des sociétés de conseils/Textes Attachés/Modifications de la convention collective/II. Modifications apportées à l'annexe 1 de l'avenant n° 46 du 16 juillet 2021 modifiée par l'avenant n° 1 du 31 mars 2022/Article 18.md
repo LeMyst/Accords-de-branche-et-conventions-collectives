@@ -1,5 +1,7 @@
 # Article 18
 
+## Modification de l'article 5.1 « Durée des congés payés »
+
 L'article 5.1 est modifié comme suit :
 
 - à la fin du 3. « Congés de fractionnement », sont ajoutés trois paragraphes rédigés comme suit :

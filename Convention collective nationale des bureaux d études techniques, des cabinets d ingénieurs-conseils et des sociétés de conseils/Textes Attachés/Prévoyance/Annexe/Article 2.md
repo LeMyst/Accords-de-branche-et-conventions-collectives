@@ -1,5 +1,7 @@
 # Article 2
 
+## Cotisations
+
 1. Assiette
 
 Les cotisations de prévoyance sont calculées sur le salaire brut plafonné à la tranche C servant de base au calcul des cotisations de sécurité sociale.

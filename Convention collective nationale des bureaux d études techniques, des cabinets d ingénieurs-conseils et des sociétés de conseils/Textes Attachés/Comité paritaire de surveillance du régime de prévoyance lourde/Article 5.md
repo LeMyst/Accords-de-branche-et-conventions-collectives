@@ -1,5 +1,7 @@
 # Article 5
 
+## Stipulations juridiques et administratives
+
 Date d'effet. Durée de l'accord
 
 Le présent accord est conclu pour une durée indéterminée. Il prend effet au 1er juillet 2026.

@@ -1,5 +1,7 @@
 # Article 2
 
+## Composition
+
 La CPREFP est constituée de :
 
 - 1 titulaire et de 1 suppléant pour chaque organisation syndicale de salariés représentative au niveau national dans la branche ;

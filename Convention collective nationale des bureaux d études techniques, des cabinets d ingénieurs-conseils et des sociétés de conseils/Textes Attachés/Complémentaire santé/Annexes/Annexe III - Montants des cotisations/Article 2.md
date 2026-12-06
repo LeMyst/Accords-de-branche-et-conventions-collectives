@@ -1,5 +1,7 @@
 # Article 2
 
+## Structure “Isolé/Famille obligatoire”
+
 (Tableaux non reproduits, consultables en ligne sur le site Légifrance, rubrique Bulletins officiels des conventions collectives, **page 35**.)
 
 https://www.legifrance.gouv.fr/download/file/pdf/boc_20250049_0000_0007.pdf/BOCC

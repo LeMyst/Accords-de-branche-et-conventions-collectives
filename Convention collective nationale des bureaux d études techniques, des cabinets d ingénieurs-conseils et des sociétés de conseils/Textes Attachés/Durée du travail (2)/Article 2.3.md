@@ -1,5 +1,7 @@
 # Article 2.3
 
+## Temps de repos
+
 L'article 4.8.1 du chapitre II de l'accord de branche du 22 juin 1999 relatif à la durée du travail est rédigé comme suit :
 
 « 4.8.1. Temps de repos

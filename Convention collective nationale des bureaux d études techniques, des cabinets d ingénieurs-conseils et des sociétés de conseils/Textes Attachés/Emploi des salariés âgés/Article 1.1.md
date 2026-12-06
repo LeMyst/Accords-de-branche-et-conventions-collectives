@@ -1,5 +1,7 @@
 # Article 1.1
 
+## Position des organisations patronales
+
 L'accord comprend deux parties : la première concerne la branche et la deuxième porte sur les entreprises de 50 à 299 salariés.\
 Le texte proposé à la signature comprend un objectif de progression du taux moyen d'emploi des salariés de 55 ans et plus fixé à 2 points en valeur absolue pour la branche.\
 Des objectifs et des indicateurs de suivi appliqués aux entreprises de 50 à 299 salariés ont été par ailleurs prévus. Ces indicateurs de suivi sont les mêmes que ceux appliqués à la branche et font l'objet d'un suivi annuel.\

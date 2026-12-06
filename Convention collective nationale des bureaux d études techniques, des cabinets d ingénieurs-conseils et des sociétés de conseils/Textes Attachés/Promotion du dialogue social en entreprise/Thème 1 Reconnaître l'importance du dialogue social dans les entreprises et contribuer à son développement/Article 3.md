@@ -1,5 +1,7 @@
 # Article 3
 
+## Outils de promotion, de développement et d'accompagnement du dialogue social dans les entreprises
+
 Les partenaires sociaux s'engagent à mettre à disposition des entreprises et des salariés, les outils adaptés au développement et à la promotion du dialogue social au sein des entreprises de la branche.
 
 Ainsi, des outils à l'usage des directions d'entreprises, des managers et des services ressources humaines pour la gestion des représentants du personnel et syndicaux seront créés (ex : guides pratiques).

@@ -1,5 +1,7 @@
 # Article 11.3
 
+## Moyens de transport
+
 Les déplacements professionnels peuvent être effectués par :
 
 1. Tous les moyens de transport en commun selon les modalités suivantes, sauf stipulation contraire :

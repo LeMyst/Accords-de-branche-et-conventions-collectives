@@ -1,5 +1,7 @@
 # Article 20
 
+## Les entretiens professionnels
+
 L'entretien professionnel obligatoire réalisé en principe tous les 2 ans à l'initiative de l'entreprise est un temps d'échange et de réflexion conjointe qui peut permettre particulièrement de mieux cerner les aspirations des salariés en matière d'évolution professionnelle.
 
 Pour autant, la périodicité de cet entretien peut être adaptée par accord d'entreprise afin qu'elle soit en cohérence avec les réalités de l'entreprise : projet d'entreprise, spécificités des salariés, services qui se mobilisent pour le mettre en place, etc.

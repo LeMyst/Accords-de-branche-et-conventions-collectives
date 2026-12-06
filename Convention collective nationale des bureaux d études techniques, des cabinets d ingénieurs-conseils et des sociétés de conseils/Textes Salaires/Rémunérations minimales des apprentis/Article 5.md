@@ -1,5 +1,7 @@
 # Article 5
 
+## Révision et dénonciation
+
 Le présent accord est conclu pour une durée indéterminée.\
 Il est susceptible d'être modifié, par avenant, notamment en cas d'évolution des dispositions législatives, réglementaires ou conventionnelles qui nécessiteraient l'adaptation de l'une ou de plusieurs de ses dispositions.\
 Les conditions de dénonciation et révision sont respectivement régies par les articles 81 et 82 de la convention collective nationale.\

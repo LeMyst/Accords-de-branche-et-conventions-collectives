@@ -1,5 +1,7 @@
 # Article
 
+## ANNEXE I
+
 | type<br>de<br>fonctions | fonctions | Aspects fondamentaux |  |  |  | Caractéristiques communes |  |  |
 | -- | -- | -- | -- | -- | -- | -- | -- | -- |
 |  |  | type d'activité |  | Etendue de la<br>compétence | Démarche intellectuelle | AUTONOMIE<br>instructions et contrôles hiérarchiques | RESPONSABILITÉS<br>à l'égard d'autrui | CONNAISSANCES<br>requises<br>théoriques de l'environnement |

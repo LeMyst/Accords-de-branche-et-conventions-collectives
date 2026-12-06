@@ -1,5 +1,7 @@
 # Article 1er
 
+## Missions du comité
+
 Le comité exerce cinq catégories de missions, définies ci-après : le suivi opérationnel du régime et de l'action sociale, le lien avec la CPPNI, la veille réglementaire et les procédures applicables entre organismes assureurs. Pour l'exercice de l'ensemble de ces missions, le comité peut se faire assister par un expert indépendant consulté pour avis.
 
 1.1. Suivi du régime

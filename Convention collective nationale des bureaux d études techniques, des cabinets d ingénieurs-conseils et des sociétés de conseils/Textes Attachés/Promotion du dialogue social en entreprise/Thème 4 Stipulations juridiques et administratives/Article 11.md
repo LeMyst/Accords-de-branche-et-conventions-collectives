@@ -1,5 +1,7 @@
 # Article 11
 
+## Stipulations juridiques et administratives
+
 11.1. Champ d'application territorial et professionnel
 
 Le champ d'application du présent accord est celui défini à l'article 1.1 de la convention collective nationale des bureaux d'études techniques, des cabinets d'ingénieurs-conseils et des sociétés de conseils du 15 décembre 1987 (IDCC 1486).

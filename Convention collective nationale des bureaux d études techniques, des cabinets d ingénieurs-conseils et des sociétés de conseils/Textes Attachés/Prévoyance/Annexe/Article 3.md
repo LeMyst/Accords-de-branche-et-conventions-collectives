@@ -1,5 +1,7 @@
 # Article 3
 
+## Organisation du régime de prévoyance de branche
+
 3.1. Régime de prévoyance de branche
 
 Le régime de prévoyance est confié aux organismes assureurs désignés à l'article 1er du présent avenant à l'accord du 27 mars 1997.

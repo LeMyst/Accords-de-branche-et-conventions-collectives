@@ -1,5 +1,7 @@
 # Article 19
 
+## Modification de l'article 5.2 « Conditions d'attribution des congés payés »
+
 L'article 5.2 est rédigé comme suit :
 
 « Article 5.2\

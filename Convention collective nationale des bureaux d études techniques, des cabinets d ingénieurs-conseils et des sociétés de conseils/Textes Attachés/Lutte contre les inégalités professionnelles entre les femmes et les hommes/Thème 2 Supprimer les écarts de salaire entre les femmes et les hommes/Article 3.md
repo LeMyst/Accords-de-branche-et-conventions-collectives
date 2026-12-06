@@ -1,5 +1,7 @@
 # Article 3
 
+## Garantir le respect des principes relatifs à l'égalité de rémunération
+
 Les partenaires sociaux rappellent *(1)* que tout employeur assure, pour un même travail ou pour un travail de valeur égale, l'égalité de rémunération entre les femmes et les hommes. Ce principe interdit toute discrimination de salaire fondée sur le sexe.
 
 Sont considérés comme ayant une valeur égale, les travaux qui exigent des salariés un ensemble comparable de connaissances professionnelles consacrées par un titre, un diplôme ou une pratique professionnelle, de capacités découlant de l'expérience acquise, de responsabilités et de charge physique ou nerveuse.

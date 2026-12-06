@@ -1,5 +1,7 @@
 # Article 3.1
 
+## Garanties de l'action sociale
+
 L'article 1.3.2 de l'accord de branche modifié du 7 octobre 2015 relatif à la mise en place d'un régime de complémentaire santé est ainsi rédigé :
 
 « Article 1.3.2\

@@ -1,5 +1,7 @@
 # Article 4
 
+## Durée de l'action, durée de la formation et prise en charge par l'opérateur de compétences ATLAS.
+
 Afin de promouvoir la professionnalisation des salariés par l'alternance, les actions de formation mises en œuvre dans le cadre de la Pro-A et conduisant aux CQP de la branche, pourront faire l'objet, pour l'ensemble des salariés de la branche éligibles à ce dispositif, d'une durée de l'action qui peut aller au-delà des 12 mois et d'un temps de formation dérogatoires qui peut aller jusqu'à 25 %, identiques à la pratique existante pour les contrats de professionnalisation.
 
 Les parties signataires précisent que sur proposition de la branche, l'opérateur de compétences peut prendre en charge les coûts pédagogiques et la rémunération du salarié bénéficiant d'une reconversion ou d'une promotion, dans le cadre d'une enveloppe financière et selon les critères annuellement définis.

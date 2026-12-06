@@ -1,5 +1,7 @@
 # Article 1er
 
+## Prévention des risques dans le cadre de l'obligation générale de santé et de sécurité
+
 L'employeur se fixe l'objectif d'identifier, au préalable, les facteurs de risques au moyen des indicateurs inscrits dans le document unique des risques professionnels qu'il établit (par exemple : absentéisme, arrêts maladie, enquêtes internes, taux des accidents du travail et maladies professionnelles, analyse des plaintes individuelles ou collectives, etc.).
 
 La démarche étant nécessairement pluridisciplinaire : l'employeur y associe tous les acteurs de prévention de la santé et de la sécurité, y compris les salariés et la médecine du travail dont les avis sont par principe obligatoires.

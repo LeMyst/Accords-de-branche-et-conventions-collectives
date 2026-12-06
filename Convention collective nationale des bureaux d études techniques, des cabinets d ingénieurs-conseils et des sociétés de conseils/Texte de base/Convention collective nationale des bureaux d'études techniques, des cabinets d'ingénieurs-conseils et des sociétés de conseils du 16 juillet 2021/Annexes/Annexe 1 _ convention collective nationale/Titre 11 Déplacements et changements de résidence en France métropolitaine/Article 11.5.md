@@ -1,5 +1,7 @@
 # Article 11.5
 
+## Évènements en cours de déplacement
+
 1. Élections
 
 À la demande du salarié, sauf s'il y a possibilité de vote par correspondance ou de vote électronique pour les élections professionnelles, ou de vote par procuration pour les élections extérieures à l'entreprise, une autorisation d'absence est accordée pour participer à ces élections.

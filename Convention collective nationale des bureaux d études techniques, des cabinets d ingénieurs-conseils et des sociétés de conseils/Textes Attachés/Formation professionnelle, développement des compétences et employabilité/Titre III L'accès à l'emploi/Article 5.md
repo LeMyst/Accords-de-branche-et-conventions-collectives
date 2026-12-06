@@ -1,5 +1,7 @@
 # Article 5
 
+## La formation en alternance
+
 Consciente que les métiers qu'elle représente figurent parmi les métiers d'avenir ayant de forts besoins en recrutement, la branche souhaite prendre appui sur les leviers de l'alternance – quels que soient les publics visés et contrats utilisés – afin de développer les compétences et les connaissances concourant à l'employabilité des salariés qui les exercent.
 
 La formation professionnelle en alternance associe :

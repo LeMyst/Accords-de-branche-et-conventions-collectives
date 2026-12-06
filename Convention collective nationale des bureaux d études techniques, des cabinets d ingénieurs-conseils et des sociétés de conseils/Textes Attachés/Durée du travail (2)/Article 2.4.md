@@ -1,5 +1,7 @@
 # Article 2.4
 
+## Charge de travail, amplitude des journées de travail et équilibre entre vie privée et vie professionnelle
+
 L'article 4.8.2 du chapitre II de l'accord de branche du 22 juin 1999 relatif à la durée du travail est rédigé comme suit :
 
 « 4.8.2. Suivi de la charge de travail et de l'amplitude des journées de travail, équilibre entre vie privée et vie professionnelle

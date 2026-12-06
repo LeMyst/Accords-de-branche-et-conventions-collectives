@@ -1,5 +1,7 @@
 # Article 6
 
+## Inclusion des personnes nécessitant un accompagnement spécifique
+
 Les mesures adoptées par les partenaires sociaux relatives à l'inclusion et aux publics spécifiques devront contribuer à l'atteinte des objectifs suivants :
 
 - accompagner les entreprises, en considérant leurs spécificités (effectif, secteurs), à impulser des politiques de ressources humaines tenant compte des diversités sociales en respectant l'égalité, à tous les niveaux, sans discrimination et en assurant une plus large inclusion ;

@@ -1,5 +1,7 @@
 # Article 1
 
+## Mise en conformité
+
 Les dispositions relatives aux salariés relevant de l' accord du 27 mars 1997 sont modifiées comme suit :
 
 L' article 3. 1 de l'accord du 27 mars 1997 prévoit :\

@@ -1,5 +1,7 @@
 # Article 1er
 
+## Rémunération des apprentis
+
 Dans le but de développer l'accès à l'emploi par l'alternance, en complément des contrats de professionnalisation, les partenaires sociaux s'engagent à promouvoir l'apprentissage en fixant des rémunérations spécifiques aux salariés en apprentissage qui soient en rapport avec les rémunérations des jeunes de moins de 26 ans sous contrat de professionnalisation.\
 Le tableau ci-dessous indique la rémunération minimale des apprentis en pourcentage du Smic ou du Smc (salaire minimum conventionnel) s'il est supérieur.
 

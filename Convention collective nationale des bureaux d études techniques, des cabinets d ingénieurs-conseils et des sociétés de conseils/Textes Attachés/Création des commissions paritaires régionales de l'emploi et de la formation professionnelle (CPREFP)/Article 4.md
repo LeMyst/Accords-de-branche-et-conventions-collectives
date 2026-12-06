@@ -1,5 +1,7 @@
 # Article 4
 
+## Missions
+
 La CPREFP a pour missions de :
 
 - mettre en œuvre en régions les orientations de la CPNEFP ;

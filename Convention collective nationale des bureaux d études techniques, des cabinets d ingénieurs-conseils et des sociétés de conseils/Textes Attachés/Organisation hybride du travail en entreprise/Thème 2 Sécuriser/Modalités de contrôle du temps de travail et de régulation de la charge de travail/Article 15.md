@@ -1,5 +1,7 @@
 # Article 15
 
+## Suivi du temps et de la charge de travail
+
 Le travail hybride s'exerce dans le respect des dispositions légales et conventionnelles applicables en matière de temps de travail.
 
 Les dispositions du code du travail imposent à l'employeur de contrôler la durée du travail du salarié.

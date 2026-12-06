@@ -1,5 +1,7 @@
 # Article
 
+## Annexe 2
+
 Guide de bonnes pratiques
 
 **Étape 1** Sensibiliser et former les équipes

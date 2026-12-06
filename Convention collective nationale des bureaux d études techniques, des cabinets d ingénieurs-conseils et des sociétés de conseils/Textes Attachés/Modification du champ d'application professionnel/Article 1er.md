@@ -1,5 +1,7 @@
 # Article 1er
 
+## Mise à jour du champ d'application professionnel
+
 Le sous-titre « Champ d'application professionnel » au sein de l'article 1.1 du texte de base de la convention collective est modifié de la manière suivante :
 
 « La présente convention collective s'applique aux entreprises dont l'activité principale exercée (APE) relève des secteurs du numérique, de l'ingénierie, du conseil et de l'évènementiel.

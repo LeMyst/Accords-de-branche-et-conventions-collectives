@@ -1,5 +1,7 @@
 # Article 1er
 
+## Bénéficiaires
+
 Les salariés bénéficiaires du présent accord doivent exercer un ou plusieurs mandats cités ci-dessous.
 
 1.1. Représentants des salariés et des syndicats

@@ -1,5 +1,7 @@
 # Article 3
 
+## Mesurer et piloter l'empreinte environnementale de l'entreprise
+
 La capacité des entreprises à mesurer, restituer et piloter leur empreinte environnementale conditionne la sincérité des engagements pris et la portée des trajectoires définies. Les partenaires sociaux soulignent la valeur des instruments existants qui constitue le socle d'un pilotage exigeant.
 
 3.1. La base de données économique, sociale et environnementale (BDESE)

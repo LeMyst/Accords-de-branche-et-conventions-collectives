@@ -1,5 +1,7 @@
 # Article 1er
 
+## Valeur du point IC
+
 A compter de la date prévue à l'article 2 du présent avenant, la valeur du point des ingénieurs et cadres est fixée à 19,42 € bruts pour les ingénieurs et cadres classés dans la grille Cadres de la convention collective nationale.\
 Cette révision ainsi définie de la valeur du point des ingénieurs et cadres porte le montant des nouveaux salaires minimaux conventionnels aux sommes indiquées dans le tableau ci-dessous, par position et coefficient de la grille Cadres de la convention collective nationale.
 

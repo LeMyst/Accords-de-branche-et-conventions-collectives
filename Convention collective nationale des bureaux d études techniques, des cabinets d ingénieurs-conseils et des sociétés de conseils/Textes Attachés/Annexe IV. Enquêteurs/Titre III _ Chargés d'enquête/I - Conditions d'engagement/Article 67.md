@@ -1,5 +1,7 @@
 # Article 67
 
+## Ancienneté
+
 Pour la détermination de l'ancienneté des chargés d'enquête (CE), sont pris en compte :
 
 - le temps d'activité exclusive et régulière exercée pour le compte de l'institut, auquel peut s'ajouter le temps de la période de référence de 2 ans définie à l'article 65 de la présente annexe ;

@@ -1,5 +1,7 @@
 # Article 2
 
+## Liste des activités selon la NAF 2025
+
 Le texte suivant est ajouté en annexe à la convention collective :
 
 « Annexe V *(a) (c)*

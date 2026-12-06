@@ -1,5 +1,7 @@
 # Article 19
 
+## Droit à la formation et formation à l'organisation hybride du travail
+
 Les salariés exerçant leur activité dans le cadre d'une organisation hybride du travail ont le même accès à la formation et aux possibilités de déroulement de carrière que les autres salariés de l'entreprise. Il revient à l'employeur de décider des modalités de suivi des formations (en présentiel ou à distance).
 
 Les salariés soumis à une organisation hybride du travail, ainsi que leurs responsables hiérarchiques et collègues directs peuvent bénéficier d'une formation à cette forme de travail et à sa gestion.

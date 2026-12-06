@@ -1,5 +1,7 @@
 # Article 1er
 
+## Fixation des minima conventionnels ETAM
+
 Les salaires minimaux conventionnels des ETAM sont déterminés selon la formule suivante :\
 Salaire minimum conventionnel = partie fixe + (valeur du point ETAM × coefficient de la position).\
 Pour les positions 1.3.1, 1.3.2, 1.4.1 et 1.4.2, la valeur du point est fixée à 2,83 € bruts et la partie fixe à 802,20 € bruts.\

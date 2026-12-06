@@ -1,5 +1,7 @@
 # Article 1.1
 
+## Champ d'application
+
 La présente convention collective s'applique aux entreprises dont l'activité principale exercée (APE) relève des secteurs du numérique, de l'ingénierie, du conseil et de l'évènementiel.
 
 Chaque entreprise et, le cas échéant, chacun de ses établissements, se voit attribuer un code APE correspondant à la nomenclature d'activités française (NAF) par l'Institut national de la statistique et des études économiques (Insee) lors de son inscription au système national d'identification et du répertoire des entreprises et de leurs établissements (Sirene).

@@ -1,5 +1,7 @@
 # Article 29
 
+## Champ d'application, durée, entrée en vigueur et formalités
+
 Le présent accord est conclu pour une durée indéterminée.
 
 Il prend effet le premier jour du mois civil suivant la date de publication de l'arrêté d'extension au Journal officiel. À compter de son extension, il se substitue en totalité à l'accord sur la formation professionnelle et l'apprentissage du 25 juin 2015.

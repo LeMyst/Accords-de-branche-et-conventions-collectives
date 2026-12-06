@@ -1,5 +1,7 @@
 # Article 4
 
+## Collecte
+
 *Le FAFIEC a pour objet de percevoir et de gérer les contributions financières des entreprises ou établissements au titre* (1) :
 
 1. Des contributions visées au 2° de l'article L. 6333-1.

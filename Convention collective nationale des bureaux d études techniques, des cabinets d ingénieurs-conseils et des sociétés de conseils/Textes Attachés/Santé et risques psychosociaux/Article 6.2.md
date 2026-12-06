@@ -1,5 +1,7 @@
 # Article 6.2
 
+## Information, sensibilisation et formation des représentants du personnel
+
 Une démarche complète et durable tendant à développer une culture santé et sécurité dans l'entreprise, une prise de conscience de la nécessité d'une action sur les facteurs organisationnels et psychosociaux et/ou relationnels, une information et la participation du personnel sont recherchées par l'employeur en collaboration avec ses partenaires (notamment le CHSCT).
 
 L'employeur s'assure que les signataires du plan de prévention ont les compétences adéquates pour ce faire. Si nécessaire, il met en œuvre des actions de formation.

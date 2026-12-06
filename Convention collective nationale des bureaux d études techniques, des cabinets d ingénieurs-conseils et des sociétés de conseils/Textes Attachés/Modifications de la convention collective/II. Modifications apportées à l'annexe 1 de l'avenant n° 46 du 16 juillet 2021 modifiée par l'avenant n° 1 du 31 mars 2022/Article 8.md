@@ -1,5 +1,7 @@
 # Article 8
 
+## Modification de l'article 3.4 « Période d'essai »
+
 L'article 3.4 est modifié comme suit :
 
 - au premier tiret du deuxième paragraphe, « 355 » est remplacé par « 250 » ;

@@ -1,5 +1,7 @@
 # Article 7
 
+## Partage de la valeur
+
 Les mesures adoptées par les partenaires sociaux relatives au partage de la valeur devront contribuer à l'atteinte des objectifs suivants :
 
 - motiver davantage les salariés et les impliquer dans le partage des bénéfices et du profit intéressement, participation, épargne salariale… ;

@@ -1,5 +1,7 @@
 # Article 6
 
+## Champ d'application, durée, entrée en vigueur et formalités
+
 Le présent avenant est conclu pour une durée indéterminée.
 
 Il prend effet dans les mêmes conditions que l'accord de branche du 31 octobre 2019 qu'il vise à réviser et à compléter, le premier jour du mois civil suivant la date de publication de l'arrêté d'extension au Journal officiel. À compter de son extension, à l'instar de l'accord de branche du 31 octobre 2019 qu'il vise à réviser et à compléter, il se substitue en totalité à l'accord sur la formation professionnelle et l'apprentissage du 25 juin 2015.

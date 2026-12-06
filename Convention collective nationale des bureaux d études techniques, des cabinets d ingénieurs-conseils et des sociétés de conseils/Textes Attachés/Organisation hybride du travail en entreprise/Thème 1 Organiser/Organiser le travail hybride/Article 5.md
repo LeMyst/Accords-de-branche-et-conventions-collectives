@@ -1,5 +1,7 @@
 # Article 5
 
+## Double volontariat
+
 Le travail en mode hybride, puisqu'il comprend une part d'organisation en télétravail, revêt un caractère volontaire pour le salarié et l'employeur concernés.
 
 Dès lors qu'un salarié informe l'employeur de sa volonté d'organiser son travail en mode hybride, l'employeur peut, après examen, accepter ou refuser sa demande.

@@ -1,5 +1,7 @@
 # Article 1er
 
+## Objet de l'avenant
+
 À compter de leur entrée en vigueur, les stipulations des articles 1.1 à 13.6 de l'annexe 1 au présent avenant se substituent aux articles 1 à 84 (déclarations liminaires comprises) de la convention collective des bureaux d'études techniques, cabinets d'ingénieurs-conseils et sociétés de conseils du 15 décembre 1987.
 
 Un tableau de concordance entre les articles du texte de base de la convention collective et ceux de l'annexe 1 se trouve à l'annexe 2.

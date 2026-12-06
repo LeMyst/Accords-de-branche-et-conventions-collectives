@@ -1,5 +1,7 @@
 # Article 2.2
 
+## Représentation des salariés
+
 La représentation des salariés est définie par les dispositions légales en vigueur.
 
 À titre indicatif, en vue de la composition des collèges électoraux élisant la délégation du personnel au comité social et économique (CSE) conformément aux dispositions légales, les salariés employés, techniciens et agents de maîtrise (ETAM) peuvent être définis comme suit :

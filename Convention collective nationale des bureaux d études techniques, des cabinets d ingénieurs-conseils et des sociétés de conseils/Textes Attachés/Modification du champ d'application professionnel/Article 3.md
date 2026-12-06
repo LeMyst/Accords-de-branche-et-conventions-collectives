@@ -1,5 +1,7 @@
 # Article 3
 
+## Stipulations juridiques et administratives
+
 Champ d'application territorial et professionnel
 
 Le présent accord s'applique sur l'ensemble du territoire national aux entreprises visées par la convention collective des bureaux d'études techniques, des cabinets d'ingénieurs-conseils et des sociétés de conseils du 15 décembre 1987 (IDCC 1486).

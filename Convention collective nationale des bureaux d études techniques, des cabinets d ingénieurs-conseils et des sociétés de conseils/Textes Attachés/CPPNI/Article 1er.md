@@ -1,5 +1,7 @@
 # Article 1er
 
+## Modification de l'article 1er de l'accord du 14 décembre 2017 relatif à la CPPNI
+
 À la fin du 2/ de l'article 1er de l'accord de branche du 14 décembre 2017 relatif à la CPPNI, intitulé « Composition de la CPPNI », sont ajoutés les paragraphes suivants :
 
 « Chaque organisation syndicale de salariés représentative au niveau de la branche dispose de la faculté d'inviter une personne supplémentaire au sein de sa délégation.

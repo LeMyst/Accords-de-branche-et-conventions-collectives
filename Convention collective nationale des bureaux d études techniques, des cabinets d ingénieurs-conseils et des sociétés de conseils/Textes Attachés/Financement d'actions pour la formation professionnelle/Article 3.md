@@ -1,5 +1,7 @@
 # Article 3
 
+## Mise en œuvre de la politique de formation
+
 Parallèlement à la création de la contribution additionnelle, les partenaires sociaux s'engagent à améliorer la gouvernance du FAFIEC et la mise en œuvre dès le 1er janvier 2011 de la note de politique de formation présentée lors de la CPNE du 9 décembre 2010.
 
 Les partenaires sociaux veilleront à ce que le FAFIEC mette en place les enveloppes et les critères de prise en charge de la formation continue correspondant à la note de politique avec pour objectif de communiquer ces éléments aux entreprises avant le 30 janvier 2011.\

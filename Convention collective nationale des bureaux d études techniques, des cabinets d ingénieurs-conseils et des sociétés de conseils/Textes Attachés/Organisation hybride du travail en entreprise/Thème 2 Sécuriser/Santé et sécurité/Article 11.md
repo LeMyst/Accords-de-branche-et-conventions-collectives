@@ -1,5 +1,7 @@
 # Article 11
 
+## Principes
+
 Les dispositions légales et conventionnelles relatives à la santé et la sécurité au travail sont applicables à une organisation de travail hybride. Ces règles s'appliquent sur l'ensemble des temps, aussi bien ceux passés par le salarié dans les locaux de l'entreprise que ceux passés en télétravail.
 
 Ainsi, le travailleur hybride bénéficie notamment :

@@ -1,5 +1,7 @@
 # Article 3.2
 
+## Engagement et contrat de travail
+
 Il est remis à tout salarié au moment de son engagement un contrat de travail, comportant notamment les indications suivantes :
 
 - la durée du contrat ;

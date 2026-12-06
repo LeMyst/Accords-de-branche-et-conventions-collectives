@@ -1,5 +1,7 @@
 # Article 2
 
+## Formule de calcul dérogatoire de la réserve spéciale de participation
+
 En application de l'article 4, I de la loi n° 2023-1107 du 29 novembre 2023, les partenaires sociaux conviennent de proposer une formule de calcul de la réserve spéciale de participation (RSP) dérogeant à la règle de l'équivalence des avantages consentis aux bénéficiaires portée par l'article L. 3324-2 du code du travail.
 
 Ladite formule est ainsi définie :

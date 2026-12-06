@@ -1,5 +1,7 @@
 # Article 2
 
+## Mise en place du télétravail
+
 Le travail hybride comprend une alternance régulière ou occasionnelle de travail sur site de l'entreprise ou des clients et de télétravail. Sa pratique nécessite donc la mise en place du télétravail dans l'entreprise.
 
 Les employeurs peuvent mettre en place le télétravail selon les modalités suivantes.

@@ -1,5 +1,7 @@
 # Article 2
 
+## Associer les salariés et le comité social et économique (CSE) à la transition environnementale
+
 L'association des salariés et, lorsqu'il existe, du comité social et économique (CSE) aux décisions ayant des incidences environnementales constitue une condition de réussite et de légitimité de la transition écologique de l'entreprise. Les partenaires sociaux entendent rendre pleinement effectives les attributions environnementales reconnues par le code du travail au CSE et aux représentants du personnel.
 
 2.1. Les attributions du CSE en matière environnementale

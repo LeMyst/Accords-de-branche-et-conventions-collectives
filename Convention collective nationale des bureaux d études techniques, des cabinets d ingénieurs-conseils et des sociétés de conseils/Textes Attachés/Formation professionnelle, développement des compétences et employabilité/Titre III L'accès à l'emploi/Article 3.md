@@ -1,5 +1,7 @@
 # Article 3
 
+## L'orientation professionnelle et la promotion des métiers, partenariats stratégiques
+
 La branche souhaite poursuivre et renforcer sa politique volontariste en matière de promotion des métiers :
 
 - au niveau national et régional ;

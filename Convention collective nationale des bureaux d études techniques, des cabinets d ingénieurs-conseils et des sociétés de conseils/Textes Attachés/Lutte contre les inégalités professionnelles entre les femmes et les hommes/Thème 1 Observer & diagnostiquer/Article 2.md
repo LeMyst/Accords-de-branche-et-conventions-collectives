@@ -1,5 +1,7 @@
 # Article 2
 
+## Outils de suivi à disposition des partenaires sociaux de la branche
+
 Bilan de la négociation collective d'entreprise
 
 La CPPNI *(1)* établit un rapport annuel d'activité qu'elle verse dans une base de données nationale.

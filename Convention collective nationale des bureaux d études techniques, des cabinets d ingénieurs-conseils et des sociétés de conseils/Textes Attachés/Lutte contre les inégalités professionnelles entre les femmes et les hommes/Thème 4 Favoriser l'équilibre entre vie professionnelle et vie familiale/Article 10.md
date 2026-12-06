@@ -1,5 +1,7 @@
 # Article 10
 
+## Favoriser la conciliation des vies professionnelles et familiales
+
 L'articulation entre le temps de vie personnelle et le temps de vie professionnelle constitue un levier essentiel pour garantir l'égalité professionnelle entre les femmes et les hommes en entreprise. Cette problématique concerne tous les salariés, femmes et hommes.
 
 Les partenaires sociaux tiennent à souligner la nécessité de prendre en compte les familles monoparentales et les familles d'enfant en situation de handicap, dans la mise en place de dispositifs de facilitation de la conciliation des vies professionnelles et personnelles.

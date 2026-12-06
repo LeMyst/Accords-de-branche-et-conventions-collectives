@@ -1,5 +1,7 @@
 # Article 6
 
+## Efforts proportionnés des instances dirigeantes
+
 Les partenaires sociaux de la branche appellent les entreprises à avoir le sens des responsabilités et à faire preuve de justice en prenant part à l'effort de solidarité dans le contexte actuel. Ainsi, aucune augmentation ne peut être appliquée aux rémunérations fixes des dirigeants salariés de droit français ayant le statut de mandataires sociaux, pendant les périodes de mise en œuvre du dispositif spécifique d'activité partielle (DSAP) au sein de l'entreprise.
 
 Cette stipulation s'applique ainsi aux salariés :

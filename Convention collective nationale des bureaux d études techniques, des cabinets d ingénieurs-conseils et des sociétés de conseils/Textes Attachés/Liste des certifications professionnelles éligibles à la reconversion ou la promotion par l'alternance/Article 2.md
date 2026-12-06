@@ -1,5 +1,7 @@
 # Article 2
 
+## Mutation de l'activité et risque d'obsolescence des compétences
+
 Dans le cadre des études prospectives et des enquêtes, menées depuis plusieurs années par l'observatoire paritaire des métiers du numérique, de l'ingénierie, des études et du conseil et des métiers de l'événement, l'OPIIEC, les parties signataires ont observé que les secteurs de la branche sont confrontés à des mutations sensibles des métiers et de l'activité professionnelle des salariés :
 
 - le devenir des métiers et des emplois dans la branche du numérique, de l'ingénierie, des études et du conseil face à la transformation numérique de l'industrie ;

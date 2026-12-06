@@ -1,5 +1,7 @@
 # Article 6
 
+## Indemnisation des salariés et conséquences de l'entrée dans le dispositif
+
 Le salarié placé en activité partielle dans le cadre du dispositif spécifique reçoit une indemnité horaire, versée par l'entreprise, déterminée comme suit :
 
 | Rémunération totale brute mensuelle | Indemnisation garantie (pourcentage de la rémunération horaire brute servant d'assiette à l'indemnité de congés payés) |

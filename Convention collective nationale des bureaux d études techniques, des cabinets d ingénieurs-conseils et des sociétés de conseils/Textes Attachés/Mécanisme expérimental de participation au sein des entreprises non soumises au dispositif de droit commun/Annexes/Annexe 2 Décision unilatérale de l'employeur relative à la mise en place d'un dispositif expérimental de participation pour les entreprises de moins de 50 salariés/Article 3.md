@@ -1,5 +1,7 @@
 # Article 3
 
+## Répartition de la réserve spéciale de participation
+
 En application de l'article L. 3324-5 du code du travail, la répartition de la réserve spéciale de participation est : (à remplir par l'entreprise).
 
 □ Option 1 : proportionnelle à la rémunération perçue par le bénéficiaire, au sens de l'article L. 3324-10 du code du travail.

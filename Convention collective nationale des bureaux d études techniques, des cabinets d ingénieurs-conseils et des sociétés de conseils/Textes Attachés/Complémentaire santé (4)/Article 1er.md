@@ -1,5 +1,7 @@
 # Article 1er
 
+## Modification de l'article 1.1.7. « Adhésion optionnelle du salarié » de l'accord modifié du 7 octobre 2015
+
 Au 1er alinéa de l'article 1.1.7, les termes de « à charge, au sens de la sécurité sociale, » sont supprimés.
 
 Il est inséré un 2e alinéa à l'article 1.1.7. rédigé comme suit :

@@ -1,5 +1,7 @@
 # Article 38
 
+## Modification de l'article 12.2 « Ordre de mission »
+
 L'article 12.2 est modifié comme suit :
 
 - le point 20 est rédigé comme suit :

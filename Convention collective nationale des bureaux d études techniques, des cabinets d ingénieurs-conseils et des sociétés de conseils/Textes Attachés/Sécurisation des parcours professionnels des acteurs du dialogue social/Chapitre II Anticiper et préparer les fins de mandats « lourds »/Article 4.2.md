@@ -1,5 +1,7 @@
 # Article 4.2
 
+## Projet de reconversion professionnelle
+
 Considérant l'évolution constante et rapide des métiers de la branche, et certaines situations en fin de mandat pouvant rendre difficile un retour à l'activité professionnelle initiale, les partenaires sociaux s'engagent à mettre en œuvre un dispositif adapté aux personnes souhaitant s'engager dans une démarche volontaire de reconversion professionnelle.
 
 À l'occasion ou à la suite de l'entretien de repositionnement dans l'emploi visé à l'article 3.1 du présent accord, un projet de reconversion professionnelle pourra être exposé par le salarié et/ou proposé par l'entreprise.

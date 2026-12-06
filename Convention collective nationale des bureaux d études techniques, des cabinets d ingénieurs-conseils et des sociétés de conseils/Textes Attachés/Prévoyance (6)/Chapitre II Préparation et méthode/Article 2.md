@@ -1,5 +1,7 @@
 # Article 2
 
+## Cadre de négociation de l'accord de branche
+
 Pour permettre à la CPCCN de préparer au mieux les éléments du futur accord, les parties signataires conviennent, sur la base des dispositions légales, réglementaires et interprofessionnelles applicables, d'un cadre qui servira de base aux futures négociations.\
 L'accord de branche s'articule notamment autour des éléments suivants :
 

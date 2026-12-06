@@ -1,5 +1,7 @@
 # Article 5
 
+## L'action de l'employeur en matière de prévention des risques psycho-sociaux
+
 Comme indiqué à l'article 4 ci-dessus, les éventuels facteurs susceptibles de favoriser la survenance de harcèlement sexuel et d'agissements sexistes doivent être évalués et pris en compte au sein du DUERP.
 
 Une fiche-outil relative à la méthodologie permettant d'intégrer les agissements sexistes et le harcèlement sexuel dans le DUERP est annexée au présent accord (annexe 2).

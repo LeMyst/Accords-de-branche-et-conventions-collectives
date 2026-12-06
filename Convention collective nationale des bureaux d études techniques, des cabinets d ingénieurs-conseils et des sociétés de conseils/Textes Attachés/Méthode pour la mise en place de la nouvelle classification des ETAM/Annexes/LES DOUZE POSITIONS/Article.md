@@ -1,5 +1,7 @@
 # Article
 
+## ANNEXE II
+
 | Type<br>de<br>fonctions | Critères<br>(position) | Innovation | Rôle à l'égard<br>de l'objectif | Autonomie |
 | -- | -- | -- | -- | -- |
 | III | 3 | Faculté d'adaptation à des problèmes présentant un caractère de nouveauté sur le plan technique. | Etudes et propositions destinées à compléter l'objectif initialement défini. | Même que III.2. Son supérieur est un cadre. |

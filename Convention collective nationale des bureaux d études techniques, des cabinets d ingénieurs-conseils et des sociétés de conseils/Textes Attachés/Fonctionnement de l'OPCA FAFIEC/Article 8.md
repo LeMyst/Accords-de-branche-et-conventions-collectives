@@ -1,5 +1,7 @@
 # Article 8
 
+## Administration
+
 A. – Attributions du conseil d'administration
 
 Le conseil d'administration règle par ses délibérations les affaires entrant dans la mission du FAFIEC telle que décrite à l'article 5 du présent accord :

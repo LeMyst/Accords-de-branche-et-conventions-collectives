@@ -1,5 +1,7 @@
 # Article 7
 
+## Suivi de l'accord
+
 Les partenaires sociaux décident la mise en place d'un suivi de l'accord organisé dans le cadre de l'OPNC et de l'ADESATT.
 
 Les partenaires sociaux conviennent, dans le cadre de la commission paritaire de la convention collective nationale, de recueillir auprès de l'OPNC les accords d'entreprises relatifs à la santé et aux risques psychosociaux au travail.

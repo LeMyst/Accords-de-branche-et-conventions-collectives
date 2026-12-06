@@ -1,5 +1,7 @@
 # Article 3
 
+## Indemnisation des salariés
+
 Le dispositif spécifique d'activité partielle (DSAP) au bénéfice des employeurs faisant face à une baisse durable d'activité ne peut être cumulé, sur une même période et pour chaque salarié, avec le dispositif d'activité partielle prévu à l'article L. 5122-1 du code du travail.
 
 Sauf cas exceptionnel et sur décision de l'autorité administrative, la réduction de l'horaire de travail au titre du DSAP ne peut être supérieure à 40 % de la durée légale du travail. Cette réduction s'apprécie par salarié sur la durée d'application du DSAP prévue par le document unilatéral élaboré par l'employeur visé à l'article 8, dans la limite d'une durée de 24 mois consécutifs ou non jusqu'au 31 décembre 2022. La réduction d'horaire peut conduire à la suspension temporaire de l'activité.

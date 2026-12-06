@@ -1,5 +1,7 @@
 # Article 2
 
+## Modification de l'article 7 de l'accord de branche du 31 octobre 2019 « Le contrat de professionnalisation »
+
 L'article 7 de l'accord de branche du 31 octobre 2019 est complété par un article 7.3 comme suit :
 
 « Article 7.3\

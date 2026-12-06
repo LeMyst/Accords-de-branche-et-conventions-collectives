@@ -1,5 +1,7 @@
 # Article 2.1
 
+## Catégories de mandats concernés
+
 2.1.1. Les salariés exerçant un mandat électif ou désignatif au sein des instances de dialogue social d'entreprises, prenant fin au plus tard le 31 décembre 2019, sont visés par les stipulations du présent accord dans les conditions définies par les dispositions légales et réglementaires suivantes :
 
 - délégué syndical (art. L. 2143-1 et suivants du code du travail) ;

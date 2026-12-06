@@ -1,5 +1,7 @@
 # Article 6
 
+## Nouveau titre III de l'annexe IV « Enquêteurs »
+
 Après l'article 64 de l'annexe IV « Enquêteurs » à la convention collective des bureaux d'études techniques, des cabinets d'ingénieurs-conseils et des sociétés de conseils du 15 décembre 1987 est ajouté un « Titre III » rédigé comme suit :
 
 « Titre III\

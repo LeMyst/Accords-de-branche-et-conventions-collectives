@@ -1,5 +1,7 @@
 # Article 9
 
+## Définition et mise en œuvre du projet professionnel
+
 Dans les conditions décrites ci-dessous, les salariés visés par le présent accord ont la qualité de public prioritaire de la branche pour l'accès aux dispositifs de formation et de certification en lien avec leur activité professionnelle.
 
 Modalités de financement par la branche

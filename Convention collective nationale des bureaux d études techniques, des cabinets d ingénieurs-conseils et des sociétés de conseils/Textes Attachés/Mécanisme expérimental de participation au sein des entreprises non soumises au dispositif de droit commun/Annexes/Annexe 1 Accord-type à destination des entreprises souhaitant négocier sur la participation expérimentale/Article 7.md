@@ -1,5 +1,7 @@
 # Article 7
 
+## Information des salariés
+
 Tout salarié reçoit lors de son embauche un livret d'épargne salariale, qui présente notamment les dispositifs d'épargne salariale mis en place au sein de l'entreprise. Lorsqu'ils existent, le livret d'épargne salariale est également porté à la connaissance des représentants du personnel, le cas échéant en tant qu'élément de la base de données économiques sociales et environnementales (BDESE).
 
 Le contenu du présent accord est également porté à la connaissance des salariés par voie d'affichage.

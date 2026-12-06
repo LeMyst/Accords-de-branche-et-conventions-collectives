@@ -1,5 +1,7 @@
 # Article 2
 
+## Impact de la réforme des retraites
+
 L'article 2.4 « Clause de révision » de l'annexe à l'accord du 27 mars 1997 est supprimé. Il est remplacé par un article 2 libellé comme suit :
 
 « 2.4. Impact de la réforme des retraites

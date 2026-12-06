@@ -1,5 +1,7 @@
 # Article 9
 
+## L'enquête interne
+
 Comme indiqué précédemment, dès lors que des faits de harcèlement sexuel ou des agissements sexistes, signalés dans l'entreprise, peuvent porter atteinte à la santé et la sécurité des salariés, l'employeur doit prendre des mesures immédiates pour les faire cesser.
 
 En cas de signalement de faits de harcèlement par un membre de la délégation du personnel au CSE, l'employeur mène donc, dans les meilleurs délais, une enquête interne permettant de connaître :

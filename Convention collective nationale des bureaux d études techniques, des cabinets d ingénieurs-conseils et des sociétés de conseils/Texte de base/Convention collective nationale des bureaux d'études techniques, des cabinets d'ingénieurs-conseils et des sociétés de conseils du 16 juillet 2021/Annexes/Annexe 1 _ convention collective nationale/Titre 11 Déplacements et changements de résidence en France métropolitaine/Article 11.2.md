@@ -1,5 +1,7 @@
 # Article 11.2
 
+## Frais de déplacement
+
 Les déplacements hors du lieu de travail habituel (chez un client, sur un site de l'entreprise…) nécessités par le service ne doivent pas être pour le salarié l'occasion d'une charge financière supplémentaire ou d'une réduction de la rémunération.
 
 Les frais de déplacement sont remboursés de manière à couvrir les frais de transport, d'hébergement et de restauration.

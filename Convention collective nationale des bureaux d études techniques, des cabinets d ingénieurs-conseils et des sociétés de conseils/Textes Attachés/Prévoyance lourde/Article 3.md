@@ -1,5 +1,7 @@
 # Article 3
 
+## Intégration d'une garantie d'assistance aux proches aidants
+
 Après l'article 9 de l'accord du 27 mars 1997, il est inséré un nouveau titre, comportant un article 10 ainsi rédigé :
 
 « Article 10\

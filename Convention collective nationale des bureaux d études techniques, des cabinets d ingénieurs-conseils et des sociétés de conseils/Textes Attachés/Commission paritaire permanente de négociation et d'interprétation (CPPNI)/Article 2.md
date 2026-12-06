@@ -1,5 +1,7 @@
 # Article 2
 
+## Durée de l'accord, entrée en vigueur, clause de rendez-vous
+
 Le présent accord est annexé à la convention collective nationale des bureaux d'études techniques, des cabinets d'ingénieurs-conseils et des sociétés de conseils.
 
 Le présent accord est conclu pour une durée indéterminée.

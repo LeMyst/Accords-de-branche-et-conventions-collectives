@@ -1,5 +1,7 @@
 # Article 5.1
 
+## Modalités de calcul
+
 L'article 3.4 de l'accord de branche modifié du 7 octobre 2015 est ainsi rédigé :
 
 « Le montant du “ versement santé ” est calculé selon les modalités prévues à l'article D. 911-8 du code de la sécurité sociale *(1)* .

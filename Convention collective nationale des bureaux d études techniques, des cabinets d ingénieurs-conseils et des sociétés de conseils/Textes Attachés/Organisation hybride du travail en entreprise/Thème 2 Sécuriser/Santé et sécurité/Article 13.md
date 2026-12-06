@@ -1,5 +1,7 @@
 # Article 13
 
+## Maintien du lien social et prise en compte des risques liés au télétravail
+
 Il est rappelé que les dispositions légales et conventionnelles relatives à la santé et à la sécurité au travail sont applicables à tous les salariés, quelle que soit l'organisation du travail à laquelle ils sont soumis.
 
 Les partenaires sociaux reconnaissent que le travail hybride peut favoriser un meilleur équilibre entre la vie professionnelle et la vie privée (réduction des temps de déplacement…). Néanmoins, les partenaires sociaux reconnaissent qu'il peut augmenter la criticité de certains risques, notamment psychosociaux, liés à la porosité de la frontière entre vies professionnelle et privée, à l'éventuel affaiblissement des relations interpersonnelles, au stress du management à distance, à l'isolement des salariés, ou à la sédentarité, et portent une attention particulière aux situations de télétravail permanent.

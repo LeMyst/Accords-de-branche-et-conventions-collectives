@@ -1,5 +1,7 @@
 # Article 4
 
+## Identifier les compétences environnementales et anticiper l'évolution des métiers
+
 La transition écologique transforme en profondeur les métiers exercés au sein de la branche, et appelle un renouvellement des compétences attendues des salariés. Les partenaires sociaux confient à l'OPIIEC le soin d'éclairer cette transformation par ses travaux prospectifs, et invitent les entreprises à s'en saisir dans la conduite de leurs politiques de gestion des emplois et des parcours professionnels (GEPP).
 
 4.1. Typologie conventionnelle des compétences environnementales

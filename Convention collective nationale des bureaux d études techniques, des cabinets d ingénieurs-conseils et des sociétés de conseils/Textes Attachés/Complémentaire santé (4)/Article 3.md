@@ -1,5 +1,7 @@
 # Article 3
 
+## Modification de l'article 1.3.2. de l'accord modifié du 7 octobre 2015
+
 Il est inséré un 2e alinéa à l'article 1.3.2. « Garanties de l'action sociale » rédigé comme suit :
 
 « Les partenaires sociaux signataires du présent accord ont défini comme prioritaires les actions de prévention ci-après :

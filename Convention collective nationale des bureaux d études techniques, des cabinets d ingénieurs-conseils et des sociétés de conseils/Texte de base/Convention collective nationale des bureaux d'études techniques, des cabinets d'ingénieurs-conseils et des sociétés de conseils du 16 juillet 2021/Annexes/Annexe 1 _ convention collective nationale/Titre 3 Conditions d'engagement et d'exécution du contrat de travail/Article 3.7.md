@@ -1,5 +1,7 @@
 # Article 3.7
 
+## Ancienneté
+
 Est entendu par ancienneté le temps passé dans l'entreprise, c'est-à-dire le temps pendant lequel le salarié a été employé par le même employeur en une ou plusieurs fois, quels qu'aient été ses emplois successifs.
 
 Sauf décision contraire de l'employeur, en cas d'engagements successifs, la durée des contrats de travail dont la rupture fait suite à la démission du salarié ou à son licenciement pour faute grave est déduite de l'ancienneté.

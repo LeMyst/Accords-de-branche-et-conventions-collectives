@@ -1,5 +1,7 @@
 # Article 8
 
+## Durée de l'accord (choix de l'entreprise)
+
 □ Option 1 : application annuelle.
 
 Le présent accord est conclu pour une durée déterminée.

@@ -1,5 +1,7 @@
 # Article 6
 
+## L'information et la sensibilisation des salariés
+
 Pour lutter efficacement contre le harcèlement sexuel et les agissements sexistes, tout salarié doit avoir la capacité d'identifier les situations qui les caractérisent et dont il peut être la victime, le témoin ou l'auteur. Cette sensibilisation peut prendre de multiples formes : notes de service, mails, affichage dans les locaux, information sur le site intranet ou le livret d'accueil lorsqu'ils existent, points spécifiques à l'occasion de réunions de services, temps d'information et d'échanges…
 
 Les employeurs informent les salariés sur les outils de prévention et les procédures de signalement et d'enquête existants dans l'entreprise. Cette information peut être intégrée au sein du contrat de travail ou bien faire l'objet d'une note remise aux salariés. Pour les nouveaux embauchés, cette information est donnée au cours de la période d'essai.

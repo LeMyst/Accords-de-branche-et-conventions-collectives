@@ -1,5 +1,7 @@
 # Article 4.5
 
+## Indemnité de licenciement
+
 1. Condition d'attribution
 
 Il est attribué à tout salarié licencié justifiant d'au moins 8 mois d'ancienneté ininterrompue une indemnité de licenciement. Cette indemnité s'ajoute à l'indemnité compensatrice de préavis éventuellement versée.

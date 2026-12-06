@@ -1,5 +1,7 @@
 # Article 1.2
 
+## Choix des organismes assureurs
+
 Les partenaires sociaux souhaitent préserver la liberté de choix de l'employeur tout en permettant aux entreprises et aux salariés de bénéficier d'une couverture de remboursements complémentaires des frais médicaux, chirurgicaux ou d'hospitalisation, répondant à leurs besoins et aux conditions tarifaires définies par les partenaires sociaux.\
 A l'issue d'une procédure transparente de mise en concurrence prévue par les dispositions légales et réglementaires, plusieurs organismes assureurs seront recommandés par les partenaires sociaux dans le but de proposer un contrat de branche aux entreprises.\
 Ces recommandations n'ont aucune valeur contraignante ou pénalisante pour les entreprises.\

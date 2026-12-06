@@ -1,5 +1,7 @@
 # Article 7.1
 
+## Généralités
+
 Le salaire est basé sur la durée légale ou conventionnelle du travail.
 
 Les salaires minimaux hiérarchiques excluent :

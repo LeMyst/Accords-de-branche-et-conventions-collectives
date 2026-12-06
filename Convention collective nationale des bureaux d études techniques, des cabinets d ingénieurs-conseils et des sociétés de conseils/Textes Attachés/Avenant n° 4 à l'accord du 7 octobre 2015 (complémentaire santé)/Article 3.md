@@ -1,5 +1,7 @@
 # Article 3
 
+## Montant des cotisations
+
 Les dispositions de l'annexe II de l'accord de branche du 7 octobre 2015 relatif à la complémentaire santé sont abrogées et remplacées par les dispositions suivantes :
 
 L'annexe III de l'accord de branche du 7 octobre 2015 relatif à la complémentaire santé est modifiée de la manière suivante :

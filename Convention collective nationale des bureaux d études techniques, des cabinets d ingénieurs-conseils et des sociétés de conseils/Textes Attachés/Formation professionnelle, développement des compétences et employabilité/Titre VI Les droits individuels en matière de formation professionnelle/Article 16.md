@@ -1,5 +1,7 @@
 # Article 16
 
+## Le CPF de transition professionnelle
+
 Sous réserve notamment des conditions d'ancienneté et du respect des procédures prévues par le code du travail, chaque salarié peut entreprendre un projet de transition professionnelle afin de changer de métier ou de profession en mobilisant à cet effet les droits inscrits sur son compte personnel de formation (CPF).
 
 Il est rappelé que cette voie d'accès à la reconversion professionnelle nécessite une validation de la pertinence du projet de transition professionnelle par la commission paritaire interprofessionnelle régionale (CPIR) compétente pour que les formations ou parcours professionnels puissent être réalisés et pris en charge par celle-ci, ainsi qu'un positionnement préalable à l'action de formation au regard des compétences du salarié et de la durée de la formation.

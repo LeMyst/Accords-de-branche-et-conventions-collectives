@@ -1,5 +1,7 @@
 # Article 8
 
+## Entretiens professionnels au cours du mandat
+
 Conformément aux dispositions de l'article L. 2141-5 du code du travail, le représentant du personnel titulaire, le délégué syndical ou le titulaire d'un mandat syndical bénéficie au début de son mandat, à sa demande, et à la fin de son mandat d'un entretien.
 
 Entretien au début du mandat

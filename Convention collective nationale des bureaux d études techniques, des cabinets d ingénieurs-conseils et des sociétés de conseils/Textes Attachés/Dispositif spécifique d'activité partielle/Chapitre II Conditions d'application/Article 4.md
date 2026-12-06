@@ -1,5 +1,7 @@
 # Article 4
 
+## Conséquences de l'entrée dans le dispositif
+
 Sont maintenues au bénéfice des salariés placés dans le dispositif spécifique d'activité partielle (DSAP) selon les dispositions légales et réglementaires en vigueur :
 
 - l'acquisition des droits à congés payés ;

@@ -1,5 +1,7 @@
 # Article 8
 
+## Prévenir les risques climatiques et garantir la continuité de l'activité
+
 Le changement climatique fait peser sur les entreprises de la branche des risques nouveaux ou aggravés qui mettent en cause à la fois la santé et la sécurité des salariés et la continuité de l'activité.
 
 8.1. Intégration des risques climatiques au DUERP

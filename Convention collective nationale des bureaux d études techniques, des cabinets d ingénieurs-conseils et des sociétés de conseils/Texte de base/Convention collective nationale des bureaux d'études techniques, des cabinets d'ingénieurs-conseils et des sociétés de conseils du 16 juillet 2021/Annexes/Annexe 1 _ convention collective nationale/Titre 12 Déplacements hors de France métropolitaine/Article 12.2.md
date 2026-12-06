@@ -1,5 +1,7 @@
 # Article 12.2
 
+## Ordre de mission
+
 L'envoi en mission hors de France métropolitaine doit, selon les cas définis à l'article 12.1, donner lieu à l'établissement préalable d'un avenant au contrat de travail et/ou d'un ordre de mission.
 
 Dans certains cas, l'ordre de mission peut avoir un caractère permanent.

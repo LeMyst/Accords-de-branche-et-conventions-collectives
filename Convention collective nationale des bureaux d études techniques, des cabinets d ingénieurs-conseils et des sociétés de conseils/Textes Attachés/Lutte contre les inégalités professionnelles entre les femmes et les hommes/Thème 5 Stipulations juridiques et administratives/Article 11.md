@@ -1,5 +1,7 @@
 # Article 11
 
+## Stipulations juridiques et administratives
+
 Portée de l'accord
 
 Le présent accord annule et remplace l'accord du 27 octobre 2014 relatif à l'égalité professionnelle entre les femmes et les hommes.

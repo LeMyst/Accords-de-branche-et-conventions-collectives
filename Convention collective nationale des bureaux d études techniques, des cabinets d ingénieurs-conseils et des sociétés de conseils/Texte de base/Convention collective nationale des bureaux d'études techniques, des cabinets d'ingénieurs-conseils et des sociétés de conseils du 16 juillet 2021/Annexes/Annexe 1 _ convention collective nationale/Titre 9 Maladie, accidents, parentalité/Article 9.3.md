@@ -1,5 +1,7 @@
 # Article 9.3
 
+## Parentalité
+
 Principe de non-discrimination
 
 Aucune distinction ne peut être opérée à l'encontre d'un salarié ou d'un candidat à l'embauche en raison de son sexe, de sa situation de famille, de son état de grossesse ou de son engagement dans un projet parental, qu'il s'agisse d'un parcours de procréation médicalement assistée (PMA) ou d'une démarche d'adoption.

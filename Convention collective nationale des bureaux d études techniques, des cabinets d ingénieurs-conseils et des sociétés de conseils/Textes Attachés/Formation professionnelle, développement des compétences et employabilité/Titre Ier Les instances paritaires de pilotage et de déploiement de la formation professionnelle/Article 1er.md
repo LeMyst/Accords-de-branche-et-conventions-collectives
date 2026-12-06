@@ -1,5 +1,7 @@
 # Article 1er
 
+## La commission paritaire nationale de l'emploi et de la formation professionnelle (CPNEFP)
+
 Dans le cadre du développement de la GPEC au sein de la branche, les parties signataires ont créé par accord du 30 octobre 2008 une commission paritaire nationale de l'emploi et de la formation professionnelle (CPNEFP).
 
 Outre les missions qui lui ont été confiées par les parties signataires dans le cadre de l'accord du 30 octobre 2008, la CPNEFP exerce notamment les prérogatives suivantes :

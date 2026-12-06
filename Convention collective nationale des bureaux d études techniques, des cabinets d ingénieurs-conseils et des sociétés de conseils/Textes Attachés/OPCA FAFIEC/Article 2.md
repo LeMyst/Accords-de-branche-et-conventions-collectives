@@ -1,5 +1,7 @@
 # Article 2
 
+## Collecte
+
 L'article 4 de l'accord du 13 mars 2012 est modifié comme suit :\
 « Le FAFIEC a pour objet de percevoir et de gérer les contributions financières des entreprises ou établissements au titre :
 

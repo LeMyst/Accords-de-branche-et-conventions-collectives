@@ -1,5 +1,7 @@
 # Article 9.2
 
+## Incapacité temporaire de travail
+
 En cas de maladie ou d'accident, professionnel ou non, constaté par certificat médical, l'employeur verse au salarié, dans les conditions décrites au paragraphe 1 ci-dessous, les allocations maladie nécessaires pour compléter :
 
 - les indemnités journalières de sécurité sociale ;

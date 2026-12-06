@@ -1,5 +1,7 @@
 # Article 2
 
+## Tableaux des garanties
+
 L'annexe I de l'accord du 7 octobre 2015 modifié relatif à la complémentaire santé est remplacée de la manière suivante :
 
 « Les niveaux de garanties, présentés dans les tableaux ci-après, intègrent les remboursements opérés par l'assurance maladie obligatoire (sécurité sociale) lorsque celle-ci intervient (« Actes remboursés par la sécurité sociale »). À défaut, les remboursements sont uniquement opérés par l'organisme de complémentaire santé (« Actes non remboursés par la sécurité sociale »).

@@ -1,5 +1,7 @@
 # Article 4.8
 
+## Indemnité de départ et de mise à la retraite
+
 Une indemnité est accordée lorsque le contrat de travail prend fin dans les conditions prévues à l'article 4.6 de la convention collective.
 
 1. Départ à la retraite

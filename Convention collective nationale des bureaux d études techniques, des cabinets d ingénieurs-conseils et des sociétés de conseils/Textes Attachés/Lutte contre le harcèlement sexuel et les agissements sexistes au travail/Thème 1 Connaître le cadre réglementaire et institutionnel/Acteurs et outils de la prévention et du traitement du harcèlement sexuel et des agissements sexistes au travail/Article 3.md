@@ -1,5 +1,7 @@
 # Article 3
 
+## Les acteurs externes à l'entreprise
+
 Les entreprises clientes
 
 En cas d'intervention de salariés au sein des locaux d'une entreprise cliente, le chef de l'entreprise prestataire et le chef de l'entreprise cliente se transmettent toutes informations nécessaires à la prévention des risques. En matière de harcèlement sexuel et d'agissements sexistes, il peut s'agir par exemple du Document unique d'évaluation des risques professionnels (DUERP), des noms des référents en matière de lutte contre le harcèlement sexuel et les agissements sexistes s'ils existent et s'ils acceptent cette communication.

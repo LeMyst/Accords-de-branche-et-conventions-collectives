@@ -1,5 +1,7 @@
 # Article 9
 
+## Révision
+
 Chaque partie peut demander, par écrit, la révision de tout ou partie du présent accord, en indiquant les points de révision souhaités.
 
 Le texte révisé ne peut concerner l'exercice en cours que si l'acte de révision est signé avant le 1er jour du 7e mois de l'exercice. À défaut, il prend effet pour l'exercice suivant.

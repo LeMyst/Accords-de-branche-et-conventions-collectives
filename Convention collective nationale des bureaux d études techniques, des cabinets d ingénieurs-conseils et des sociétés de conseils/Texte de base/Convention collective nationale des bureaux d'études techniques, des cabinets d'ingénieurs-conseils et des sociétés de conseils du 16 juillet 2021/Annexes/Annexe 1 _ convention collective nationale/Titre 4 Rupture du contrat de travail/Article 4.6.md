@@ -1,5 +1,7 @@
 # Article 4.6
 
+## Départ et mise à la retraite
+
 1. Départ à la retraite
 
 Tout salarié peut quitter volontairement l'entreprise pour bénéficier de son droit à la retraite.

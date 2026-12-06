@@ -1,5 +1,7 @@
 # Article 11
 
+## Les sanctions en cas de harcèlement sexuel ou d'agissement sexiste en entreprise
+
 Comme indiqué précédemment, l'employeur est tenu de prendre les mesures nécessaires pour mettre fin aux faits de harcèlement sexuel et de les sanctionner. En effet, « Tout salarié ayant procédé à des agissements de harcèlement sexuel est passible d'une sanction disciplinaire. » *(1)*
 
 Par conséquent, dès lors qu'une enquête conclue à l'existence d'un harcèlement sexuel ou d'agissements sexistes, l'absence de sanction à l'encontre de son auteur, engage la responsabilité civile de l'employeur.

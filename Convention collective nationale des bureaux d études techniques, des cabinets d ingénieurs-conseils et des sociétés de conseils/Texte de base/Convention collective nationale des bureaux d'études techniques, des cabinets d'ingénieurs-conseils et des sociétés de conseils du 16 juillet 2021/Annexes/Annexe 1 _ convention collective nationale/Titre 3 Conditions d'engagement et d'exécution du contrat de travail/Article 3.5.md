@@ -1,5 +1,7 @@
 # Article 3.5
 
+## Modification du contrat de travail
+
 Toute modification apportée à un élément essentiel du contrat de travail doit faire l'objet d'une notification écrite de la part de l'employeur et doit recueillir l'accord écrit du salarié\*.\*
 
 Les modifications apportées à tout autre élément du contrat de travail font l'objet d'une information préalable auprès du salarié. L'information écrite est recommandée.

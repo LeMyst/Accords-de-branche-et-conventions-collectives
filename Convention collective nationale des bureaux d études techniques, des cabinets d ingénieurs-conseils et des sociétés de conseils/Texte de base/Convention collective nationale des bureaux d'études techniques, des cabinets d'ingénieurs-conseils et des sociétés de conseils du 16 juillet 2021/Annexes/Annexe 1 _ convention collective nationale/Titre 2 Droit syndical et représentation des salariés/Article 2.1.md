@@ -1,5 +1,7 @@
 # Article 2.1
 
+## Droit syndical et liberté d'opinion
+
 L'exercice du droit syndical est reconnu dans toutes les entreprises et s'effectue conformément aux dispositions légales en vigueur.
 
 1. Liberté d'opinion

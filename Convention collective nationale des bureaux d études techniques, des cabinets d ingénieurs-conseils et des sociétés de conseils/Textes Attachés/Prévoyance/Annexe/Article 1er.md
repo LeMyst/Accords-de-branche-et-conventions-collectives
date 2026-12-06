@@ -1,5 +1,7 @@
 # Article 1er
 
+## Organisme de prévoyance
+
 Organisme de prévoyance
 
 Les partenaires sociaux soussignés, membres de la commission paritaire de la convention collective nationale des bureaux d'études techniques, cabinets d'ingénieurs conseils et des sociétés de conseils, conviennent de confier la gestion du régime de prévoyance de la branche à Malakoff Médéric Prévoyance (institution de prévoyance du groupe Malakoff Médéric), aux conditions suivantes :

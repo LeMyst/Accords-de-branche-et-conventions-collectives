@@ -1,5 +1,7 @@
 # Article 9
 
+## L'accompagnement du tutorat et des maîtres d'apprentissage
+
 Une des clefs de réussite de la formation en alternance réside dans la qualité de l'accompagnement des jeunes en formation par un maître d'apprentissage ou par un tuteur.
 
 Afin de renforcer ces missions, les rendre plus efficaces pour les jeunes en formation et plus valorisantes pour ceux qui les exercent, les parties signataires s'engagent à mettre à disposition des entreprises et des accompagnants (tuteur, maître d'apprentissage) tous les outils facilitant l'exercice de cette mission.

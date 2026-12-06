@@ -1,5 +1,7 @@
 # Article 3
 
+## Gestion des ressources de l'ADESATT
+
 3. 1. Composition des ressources de l'ADESATT
 
 Les ressources de l'ADESATT se composent :\

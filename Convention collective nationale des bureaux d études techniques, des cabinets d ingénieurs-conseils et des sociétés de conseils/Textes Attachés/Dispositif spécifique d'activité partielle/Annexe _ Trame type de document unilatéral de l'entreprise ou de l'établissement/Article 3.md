@@ -1,5 +1,7 @@
 # Article 3
 
+## Engagements de l'entreprise en termes d'emploi et de formation professionnelle
+
 3.1. Engagements en termes d'emploi
 
 La préservation des emplois et des compétences au sein de l'entreprise/de l'établissement [choisir] est le facteur essentiel de la poursuite de l'activité et d'un retour à un niveau d'activité normale.

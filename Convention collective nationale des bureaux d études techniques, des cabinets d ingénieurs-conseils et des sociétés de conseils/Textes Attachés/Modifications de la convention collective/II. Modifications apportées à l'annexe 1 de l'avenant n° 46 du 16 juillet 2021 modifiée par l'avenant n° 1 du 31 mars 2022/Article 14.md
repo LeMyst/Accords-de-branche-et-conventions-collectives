@@ -1,5 +1,7 @@
 # Article 14
 
+## Modification de l'article 4.4 « Indemnité compensatrice de préavis »
+
 L'article 4.4 est rédigé comme suit :
 
 « Article 4.4\

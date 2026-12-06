@@ -1,5 +1,7 @@
 # Article 5.1
 
+## Secrétariat
+
 Le fonctionnement de la CP-TPME s'appuie sur un secrétariat comportant 2 missions :
 
 - veiller à la bonne organisation des réunions et travaux prévus par l'article 3 du présent accord ;

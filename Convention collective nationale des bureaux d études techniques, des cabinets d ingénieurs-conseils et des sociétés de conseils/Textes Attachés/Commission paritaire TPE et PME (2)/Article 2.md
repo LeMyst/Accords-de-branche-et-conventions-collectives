@@ -1,5 +1,7 @@
 # Article 2
 
+## Nature et objectif du dispositif d'activités sociales et culturelles de branche
+
 Les partenaires sociaux décident de mettre à la disposition des entreprises visées à l'article 1er du présent avenant un dispositif facultatif d'activités sociales et culturelles visant à l'amélioration des conditions de bien-être, de travail, de vie et de santé des salariés et de leur famille, désignés ci-après « les bénéficiaires ». Ce dispositif peut prendre la forme d'un catalogue de prestations d'offres de services et d'activités ayant notamment pour objet de faciliter pour les bénéficiaires :
 
 - l'accès à la culture ;

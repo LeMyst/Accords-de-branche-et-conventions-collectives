@@ -1,5 +1,7 @@
 # Article 7
 
+## Préserver la santé des salariées enceintes
+
 La protection de la santé des salariées enceintes et l'adaptation de leurs conditions de travail constituent des enjeux essentiels de prévention et d'égalité. L'objectif est de garantir un environnement de travail respectueux de leur situation, à travers une application des droits existants et une attention particulière portée à l'organisation du travail.
 
 7.1. Garantir les autorisations d'absences

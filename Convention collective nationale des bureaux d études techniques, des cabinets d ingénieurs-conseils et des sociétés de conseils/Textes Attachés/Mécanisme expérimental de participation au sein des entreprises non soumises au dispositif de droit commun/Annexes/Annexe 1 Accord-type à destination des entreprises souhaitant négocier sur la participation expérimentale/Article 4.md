@@ -1,5 +1,7 @@
 # Article 4
 
+## Affectation et versement de la réserve spéciale de participation
+
 Les sommes constituant la réserve spéciale de participation sont versées au plus tard le dernier jour du 5e mois suivant la clôture de l'exercice. Au-delà, les sommes génèrent un intérêt de retard égal à 1,33 fois le taux moyen de rendement des obligations des sociétés privées.
 
 Les bénéficiaires sont informés de leurs droits par envoi d'une lettre recommandée avec avis de réception ou par tout autre moyen conférant date certaine au plus tard 15 jours avant le versement prévisionnel mentionné à l'alinéa précédent.

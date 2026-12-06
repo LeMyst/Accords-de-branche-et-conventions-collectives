@@ -1,5 +1,7 @@
 # Article 4
 
+## Trajets et déplacements des salariés
+
 Afin de favoriser les déplacements en transport en commun, l'employeur pourra notamment mettre en place une incitation financière dans le cadre de la prise en charge des frais de transport individuel ou collectif.
 
 En cas d'utilisation de son véhicule personnel à la demande de l'employeur, les conditions d'utilisation et la prise en charge des frais engagés s'effectuera conformément aux dispositions légales, réglementaires, conventionnelles et à la politique de l'entreprise.

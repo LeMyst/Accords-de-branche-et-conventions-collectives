@@ -1,5 +1,7 @@
 # Article 7
 
+## Efforts proportionnés des instances dirigeantes de l'entreprise
+
 Aucune augmentation n'est appliquée aux rémunérations fixes des dirigeants salariés de droit français ayant le statut de mandataires sociaux, pendant les périodes de mise en œuvre du DSAP au sein de l'établissement.
 
 [À ajouter pour les SARL.]

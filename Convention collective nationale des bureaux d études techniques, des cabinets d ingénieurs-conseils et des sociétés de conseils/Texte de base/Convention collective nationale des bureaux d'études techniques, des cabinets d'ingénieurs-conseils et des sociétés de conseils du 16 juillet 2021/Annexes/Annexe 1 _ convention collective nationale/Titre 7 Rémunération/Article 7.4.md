@@ -1,5 +1,7 @@
 # Article 7.4
 
+## Bulletin de paie
+
 Le bulletin de paie doit comporter les mentions réglementaires et notamment :
 
 - le nom ou la raison sociale, et l'adresse de l'employeur ;

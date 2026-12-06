@@ -1,5 +1,7 @@
 # Article 16
 
+## Fourniture et utilisation des équipements de travail
+
 L'employeur fournit, entretient les équipements et installe les logiciels nécessaires au travail hybride. L'employeur prend en charge l'assurance de ces équipements.
 
 L'entreprise fournit également au salarié un service d'appui technique.

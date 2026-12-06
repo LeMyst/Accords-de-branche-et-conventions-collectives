@@ -1,5 +1,7 @@
 # Article 7
 
+## Engagement de la branche en matière de formation professionnelle et mobilisation individuelle du compte personnel formation
+
 Les partenaires sociaux de la branche conviennent de l'importance de recourir à la formation des salariés placés dans le dispositif spécifique d'activité partielle (DSAP). Ils souhaitent donc la mobilisation des moyens existants au sein des entreprises et de la branche permettant la prise en charge intégrale des formations certifiantes inscrites au répertoire nationale des certifications professionnelles (RNCP) ainsi qu'au répertoire spécifique des certifications et habilitation (RSCH), comme prévu à l'article L. 6323-6 du code du travail, suivies par les salariés durant ces périodes d'inactivité.
 
 Ainsi, préalablement ou au cours de cette période d'activité partielle, tout salarié placé dans le DSAP peut définir ses besoins en formation à l'occasion de tout entretien avec son responsable hiérarchique (entretien professionnel, entretien annuel d'évaluation, entretien managérial …).

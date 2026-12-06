@@ -1,5 +1,7 @@
 # Article 4.3
 
+## Instruction des projets de formation
+
 Les projets de formation entrant dans les cadres définis ci-dessus, seront instruits par une instance paritaire, en vue d'être validés et cofinancés par la branche, selon les dispositions définies par la politique de formation de la branche arrêtée par la CPNEFP. Les projets de formation devront respecter les critères suivants :
 
 - le salarié est visé par les stipulations du présent accord ;

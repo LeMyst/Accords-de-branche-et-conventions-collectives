@@ -1,5 +1,7 @@
 # Article 6.1
 
+## Information, sensibilisation et formation des salariés
+
 Les partenaires sociaux considèrent qu'une sensibilisation du management est essentielle.
 
 La prévention des risques des salariés doit être effectuée par l'employeur par tout moyen, comme l'affichage de messages dans l'entreprise ou la diffusion de notes de sensibilisation et pourra s'appuyer sur des outils tels que le plan de prévention, le règlement intérieur, le livret d'accueil ou les actions de formation.

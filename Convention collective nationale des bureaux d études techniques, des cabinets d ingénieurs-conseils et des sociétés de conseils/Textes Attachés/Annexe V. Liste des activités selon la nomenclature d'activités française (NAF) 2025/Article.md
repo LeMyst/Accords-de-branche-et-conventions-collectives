@@ -1,5 +1,7 @@
 # Article
 
+## Liste des activités selon la NAF 2025
+
 **Annexe V** (a) (c)\
 Liste des activités selon la nomenclature d'activités française (NAF) 2025
 

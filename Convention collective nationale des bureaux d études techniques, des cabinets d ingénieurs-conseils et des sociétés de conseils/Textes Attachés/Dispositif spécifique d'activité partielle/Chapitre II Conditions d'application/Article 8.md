@@ -1,5 +1,7 @@
 # Article 8
 
+## Adaptation des stipulations de l'accord de branche au sein de l'entreprise
+
 Conformément aux dispositions légales et réglementaires, les entreprises souhaitant bénéficier du régime spécifique d'activité partielle en application du présent accord élaborent un ­document ayant pour objet de préciser les conditions de mise en œuvre du présent accord à la situation de l'établissement ou de l'entreprise dans le respect des stipulations du présent accord.
 
 Lorsqu'il existe, le comité social et économique (CSE) est préalablement consulté sur ce document.

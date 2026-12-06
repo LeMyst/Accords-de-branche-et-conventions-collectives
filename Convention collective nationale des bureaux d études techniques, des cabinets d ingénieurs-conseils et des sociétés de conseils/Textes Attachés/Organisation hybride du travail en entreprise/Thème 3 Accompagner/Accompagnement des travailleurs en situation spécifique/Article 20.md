@@ -1,5 +1,7 @@
 # Article 20
 
+## Accompagnement des travailleurs en situation spécifique
+
 Le travail hybride peut être mobilisé pour accompagner certains événements de la vie du salarié.
 
 Il peut également être utilisé comme un outil de prévention de la désinsertion professionnelle pour des salariés confrontés à des situations spécifiques.

@@ -1,5 +1,7 @@
 # Article 4
 
+## Santé et qualité de vie au travail
+
 Les mesures adoptées par les partenaires sociaux relatives à la santé et à la qualité de vie au travail devront contribuer à l'atteinte des objectifs suivants :
 
 - prévenir les risques professionnels et ainsi éviter l'effet des coûts cachés de la santé dégradée ;

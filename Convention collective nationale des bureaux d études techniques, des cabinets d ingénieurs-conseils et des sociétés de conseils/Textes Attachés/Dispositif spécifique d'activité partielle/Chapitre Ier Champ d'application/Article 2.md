@@ -1,5 +1,7 @@
 # Article 2
 
+## Salariés et activités éligibles
+
 2.1. Principe général d'éligibilité
 
 Tous les salariés ont vocation à bénéficier du régime d'indemnisation du présent dispositif spécifique d'activité partielle (DSAP) quelle que soit la nature de leur contrat (CDI, CDD, contrat d'apprentissage, contrat de professionnalisation).

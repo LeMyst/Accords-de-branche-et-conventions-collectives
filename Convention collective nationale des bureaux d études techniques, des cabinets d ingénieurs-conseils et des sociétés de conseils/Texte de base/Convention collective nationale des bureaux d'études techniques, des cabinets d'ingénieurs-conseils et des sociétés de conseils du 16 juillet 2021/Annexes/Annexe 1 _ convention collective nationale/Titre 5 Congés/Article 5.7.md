@@ -1,5 +1,7 @@
 # Article 5.7
 
+## Congés pour événements familiaux
+
 Des autorisations d'absences exceptionnelles non déductibles des congés et sans réduction de salaire sont accordées pour :
 
 - mariage ou pacte civil de solidarité (Pacs) : 4 jours ouvrés ;

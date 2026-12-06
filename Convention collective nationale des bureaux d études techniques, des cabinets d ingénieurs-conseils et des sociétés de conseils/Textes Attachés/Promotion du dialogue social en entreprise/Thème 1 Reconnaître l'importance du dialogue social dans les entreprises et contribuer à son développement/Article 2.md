@@ -1,5 +1,7 @@
 # Article 2
 
+## Formations liées à l'exercice du dialogue social
+
 2.1. Droit à la formation économique, sociale, environnementale et syndicale
 
 Conformément aux dispositions du code du travail, tout salarié, notamment ceux appelés à exercer des fonctions syndicales, souhaitant participer à des stages ou sessions de formation économique, sociale, environnementale ou de formation syndicale a droit, à sa demande, à un ou plusieurs congés de formation économique, sociale et syndicale prévus à l'article L. 2145-5 du code du travail.

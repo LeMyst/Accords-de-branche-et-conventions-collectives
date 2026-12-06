@@ -1,5 +1,7 @@
 # Article 11.6
 
+## Mobilité géographique
+
 1. Modification du lieu de travail
 
 En l'absence de clause de mobilité dans le contrat de travail

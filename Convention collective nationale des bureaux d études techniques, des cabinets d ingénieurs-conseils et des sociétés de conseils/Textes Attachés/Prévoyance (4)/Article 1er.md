@@ -1,5 +1,7 @@
 # Article 1er
 
+## Taux des cotisations
+
 L'article 2.2 de l'avenant n° 1 du 25 janvier 1998 à l'accord du 27 mars 1997 est désormais libellé comme suit :\
 « Pour l'ensemble des risques garantis par l'accord « Prévoyance » du 27 mars 1997, les entreprises adhérentes du régime de branche auprès des organismes désignés acquitteront une cotisation calculée comme suit :
 

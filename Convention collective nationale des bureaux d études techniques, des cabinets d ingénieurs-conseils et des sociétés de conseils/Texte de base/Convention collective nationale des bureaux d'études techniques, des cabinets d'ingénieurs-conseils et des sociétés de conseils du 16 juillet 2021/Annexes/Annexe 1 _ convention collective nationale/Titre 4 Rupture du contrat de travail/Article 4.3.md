@@ -1,5 +1,7 @@
 # Article 4.3
 
+## Absence pour recherche d'emploi
+
 Les salariés ont le droit de s'absenter pour recherche d'emploi pendant 6 jours ouvrés par mois, pris chaque mois en une ou plusieurs fois, en principe par demi-journée.
 
 Les heures d'absence sont fixées pour moitié par l'employeur et pour moitié par le salarié, sous réserve d'une information préalable réciproque .

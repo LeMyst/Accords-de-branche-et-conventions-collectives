@@ -1,5 +1,7 @@
 # Article 7
 
+## Modification de l'article 3.2 « Engagement et contrat de travail »
+
 L'article 3.2 est modifié comme suit :
 
 - le troisième paragraphe, concernant les chargés d'enquête, est supprimé ;

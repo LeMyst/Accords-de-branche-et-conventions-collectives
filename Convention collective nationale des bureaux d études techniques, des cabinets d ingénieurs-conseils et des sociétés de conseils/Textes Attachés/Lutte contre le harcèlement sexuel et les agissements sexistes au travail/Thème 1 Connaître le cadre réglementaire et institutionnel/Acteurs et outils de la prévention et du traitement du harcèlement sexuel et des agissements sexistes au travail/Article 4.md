@@ -1,5 +1,7 @@
 # Article 4
 
+## Les outils internes à l'entreprise
+
 L'accord d'entreprise ou la charte
 
 Le présent accord offre un cadre pouvant servir de base à des adaptations au sein d'un accord d'entreprise ou d'une charte. En effet, chaque entreprise est encouragée à faire du harcèlement sexuel et des agissements sexistes des sujets de réflexion collective et de dialogue social. Elles pourront ainsi déterminer les outils de prévention et de formation, ainsi que les procédures de signalement et d'enquête adaptées à leurs contraintes, par le biais d'une négociation avec les organisations syndicales le cas échéant.

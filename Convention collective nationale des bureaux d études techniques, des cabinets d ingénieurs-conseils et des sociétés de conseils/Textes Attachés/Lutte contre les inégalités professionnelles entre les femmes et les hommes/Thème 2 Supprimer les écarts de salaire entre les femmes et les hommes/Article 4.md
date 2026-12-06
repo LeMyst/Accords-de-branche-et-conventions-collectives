@@ -1,5 +1,7 @@
 # Article 4
 
+## Mesurer et corriger les écarts de salaires
+
 Les partenaires sociaux rappellent la nécessité pour les entreprises de vérifier l'existence d'éventuelles disparités de salaire entre les femmes et les hommes non justifiées par des critères objectifs, par le biais des mesures suivantes *(1)* .
 
 4.1. Mesurer l'index de l'égalité professionnelle

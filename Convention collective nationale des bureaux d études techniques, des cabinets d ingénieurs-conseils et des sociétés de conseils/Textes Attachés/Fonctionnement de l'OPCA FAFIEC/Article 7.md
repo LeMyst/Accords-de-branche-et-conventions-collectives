@@ -1,5 +1,7 @@
 # Article 7
 
+## Utilisation des ressources
+
 Les fonds collectés par le FAFIEC sont gérés au sein des sections et des sous-sections financières suivantes :
 
 1. Professionnalisation.

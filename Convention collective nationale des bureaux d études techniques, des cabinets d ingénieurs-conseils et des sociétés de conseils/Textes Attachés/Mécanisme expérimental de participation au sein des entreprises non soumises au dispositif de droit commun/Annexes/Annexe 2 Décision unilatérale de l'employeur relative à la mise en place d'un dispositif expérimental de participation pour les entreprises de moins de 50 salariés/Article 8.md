@@ -1,5 +1,7 @@
 # Article 8
 
+## Durée du document (choix de l'entreprise)
+
 □ Option 1 : application annuelle.
 
 Le présent document est édicté pour une durée déterminée.

@@ -1,5 +1,7 @@
 # Article 1.3.3
 
+## Comité paritaire de surveillance
+
 La politique d'action sociale de branche est confiée au comité paritaire de surveillance, composé d'un titulaire et d'un suppléant pour chaque organisation syndicale de salariés et d'un nombre égal de représentants au titre des fédérations d'employeurs du présent accord.
 
 Les organisations syndicales de salariés et fédérations d'employeurs signataires du présent accord y siègent avec voix délibératives.

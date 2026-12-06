@@ -1,5 +1,7 @@
 # Article 6
 
+## Cessation anticipée d'activité
+
 6.1. Statut du salarié
 
 Les personnes ayant adhéré au dispositif de cessation d'activité conservent la qualité de salarié de l'entreprise, leur contrat de travail étant suspendu pendant les périodes de cessation d'activité.\

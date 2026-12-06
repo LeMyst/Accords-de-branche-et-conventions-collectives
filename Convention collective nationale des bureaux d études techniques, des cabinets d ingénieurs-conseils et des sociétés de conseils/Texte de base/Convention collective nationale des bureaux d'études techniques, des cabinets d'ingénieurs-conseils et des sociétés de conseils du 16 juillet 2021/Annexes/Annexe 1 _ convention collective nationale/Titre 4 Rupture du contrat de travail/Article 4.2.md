@@ -1,5 +1,7 @@
 # Article 4.2
 
+## Durée du préavis
+
 La durée du préavis varie selon l'ancienneté et la catégorie professionnelle du salarié.
 
 Il n'y a pas de préavis notamment en cas de faute grave, faute lourde ou en raison d'une impossibilité de reclassement suite à une déclaration d'inaptitude d'origine non professionnelle.

@@ -1,5 +1,7 @@
 # Article 2
 
+## Suppression des comités de suivi des actions collectives et CQP
+
 Souhaitant organiser différemment les travaux portant sur la création et le suivi des actions collectives et des certificats de qualification professionnelle, les partenaires sociaux décident de sup-primer :
 
 - l'article 3.1 « Comité de suivi des actions collectives » de l'accord du 30 octobre 2008, créé par l'avenant du 20 octobre 2010 ;

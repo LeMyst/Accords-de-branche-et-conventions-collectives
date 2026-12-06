@@ -1,5 +1,7 @@
 # Article 2
 
+## Les acteurs de l'entreprise
+
 L'employeur
 
 Il incombe à l'employeur une obligation générale de protection de la santé et de la sécurité des salariés *(1)* , ainsi qu'une obligation spécifique de prévention des faits de harcèlement *(2)* .

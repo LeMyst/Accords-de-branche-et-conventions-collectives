@@ -1,5 +1,7 @@
 # Article 20
 
+## Modification de l'article 5.3 « Période de congés payés »
+
 L'article 5.3 est rédigé comme suit :
 
 « Article 5.3\

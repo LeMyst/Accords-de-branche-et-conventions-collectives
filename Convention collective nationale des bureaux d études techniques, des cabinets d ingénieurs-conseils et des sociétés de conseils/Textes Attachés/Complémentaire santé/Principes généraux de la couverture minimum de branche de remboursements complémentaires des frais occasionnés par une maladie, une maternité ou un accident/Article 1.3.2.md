@@ -1,5 +1,7 @@
 # Article 1.3.2
 
+## Garanties de l'action sociale
+
 L'action sociale mise en place par le présent accord peut concerner des actions collectives de prévention ainsi que des actions individuelles en cas de difficultés d'ordre social ou économique, notamment sous forme d'aides exceptionnelles sous conditions de ressources.
 
 Les partenaires sociaux signataires du présent accord ont défini comme prioritaires les actions de prévention ci-après énumérées :

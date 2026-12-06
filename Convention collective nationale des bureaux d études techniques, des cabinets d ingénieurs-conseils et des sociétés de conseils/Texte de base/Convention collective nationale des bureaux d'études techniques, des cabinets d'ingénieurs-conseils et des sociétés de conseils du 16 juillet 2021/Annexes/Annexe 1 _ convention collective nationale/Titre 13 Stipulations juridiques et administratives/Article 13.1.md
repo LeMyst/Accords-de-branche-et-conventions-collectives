@@ -1,5 +1,7 @@
 # Article 13.1
 
+## Convention collective et accords d'entreprise antérieurs
+
 Les entreprises adaptent les clauses de leurs accords qui s'avéreraient moins favorables aux salariés que celles de la présente convention collective, dans les domaines énumérés à l'article L. 2253-1 du code du travail.
 
 Les avantages reconnus de la présente convention collective ne peuvent en aucun cas s'interpréter comme s'ajoutant aux avantages déjà accordés pour le même objet dans certaines entreprises à la suite d'usages ou d'accords.

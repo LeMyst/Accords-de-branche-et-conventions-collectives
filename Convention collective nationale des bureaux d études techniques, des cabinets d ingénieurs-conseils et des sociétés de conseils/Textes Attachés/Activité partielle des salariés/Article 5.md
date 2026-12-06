@@ -1,5 +1,7 @@
 # Article 5
 
+## Formation professionnelle
+
 En complément des dispositions légales et réglementaires relatives à la formation professionnelle et à la GPEC, en particulier celles issues de la loi n° 2013-504 du 14 juin 2013 sur la sécurisation de l'emploi, les partenaires sociaux décident des dispositions conventionnelles suivantes.\
 Les partenaires sociaux rappellent que, dans les entreprises de plus de 50 salariés, les dispositifs de formation envisagés dans le cadre de l'activité partielle sont soumis à la consultation préalable des institutions représentatives du personnel.\
 Les dispositions concernant la formation professionnelle ne s'appliquent qu'aux salariés admis au bénéfice de l'activité partielle.\

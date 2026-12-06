@@ -1,5 +1,7 @@
 # Article 2
 
+## Modification de l'article 2 à l'annexe III de l'accord modifié du 7 octobre 2015
+
 La ligne « Conjoint régime facultatif » insérée dans le tableau des cotisations mensuelles figurant à l'article 2 de l'annexe III est désormais rédigée comme suit :
 
 (En euros.)

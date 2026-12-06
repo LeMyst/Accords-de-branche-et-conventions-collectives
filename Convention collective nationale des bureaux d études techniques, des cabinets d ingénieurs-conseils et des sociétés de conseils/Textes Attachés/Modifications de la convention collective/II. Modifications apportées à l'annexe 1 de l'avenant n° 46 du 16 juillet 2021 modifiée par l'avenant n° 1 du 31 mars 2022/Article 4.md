@@ -1,5 +1,7 @@
 # Article 4
 
+## Modification de l'article 1.2 « Définition des ETAM, ingénieurs et cadres et chargés d'enquête »
+
 L'article 1.2 est rédigé comme suit :
 
 « Article 1.2\

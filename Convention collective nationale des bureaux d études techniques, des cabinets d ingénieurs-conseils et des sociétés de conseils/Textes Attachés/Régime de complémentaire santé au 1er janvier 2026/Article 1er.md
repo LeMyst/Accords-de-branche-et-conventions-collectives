@@ -1,5 +1,7 @@
 # Article 1er
 
+## Structure de cotisation additionnelle
+
 Une nouvelle structure de cotisation est ajoutée à la structure « salarié + enfants obligatoires/conjoint facultatif », prévue par l'accord de branche du 7 octobre 2015 modifié relatif à la mise en place d'un régime de complémentaire santé.
 
 Cette dernière correspond au montage « isolé/famille obligatoire » et permet de moduler le périmètre de couverture en fonction de la situation familiale objective du salarié.

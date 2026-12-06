@@ -1,5 +1,7 @@
 # Article 5
 
+## Accroître la présence des femmes au sein des métiers de la branche
+
 L'égalité professionnelle doit être intégrée à chaque étape de la gestion des ressources humaines. L'objectif d'une représentation équilibrée des femmes et des hommes dans les métiers de la branche relève de la gestion prévisionnelle des emplois et des compétences et de la responsabilité sociale de l'entreprise.
 
 5.1. Favoriser la mixité lors du recrutement

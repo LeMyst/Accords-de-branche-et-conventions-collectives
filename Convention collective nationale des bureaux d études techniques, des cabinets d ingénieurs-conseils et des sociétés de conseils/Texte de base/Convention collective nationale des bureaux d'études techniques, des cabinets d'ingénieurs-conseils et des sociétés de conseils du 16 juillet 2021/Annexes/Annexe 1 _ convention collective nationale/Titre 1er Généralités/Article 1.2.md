@@ -1,5 +1,7 @@
 # Article 1.2
 
+## Définition des ETAM, ingénieurs et cadres
+
 Sont considérés comme employés, techniciens ou agents de maîtrise (ETAM), les salariés dont les fonctions sont définies par la grille de classification des emplois correspondante, annexée à la convention collective (annexe 1).
 
 Figurent parmi eux :

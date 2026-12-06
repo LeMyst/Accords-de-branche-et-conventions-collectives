@@ -1,5 +1,7 @@
 # Article 1er
 
+## Définitions et application de l'accord
+
 1.1. Définition du télétravail
 
 Le télétravail désigne toute forme d'organisation du travail dans laquelle un travail qui aurait pu être exécuté dans les locaux de l'employeur ou du client de l'employeur est effectué par un salarié hors de ces locaux, de façon volontaire en utilisant les technologies de l'information et de la communication. Dans la pratique, il peut s'exercer au lieu d'habitation du salarié ou dans un tiers-lieu, comme un espace de travail partagé (coworking), différent des locaux de l'entreprise, de façon régulière, occasionnelle, ou en cas de circonstances exceptionnelles ou de force majeure. Ces « tiers-lieux » sont des espaces de travail partagés et collaboratifs où des personnes viennent travailler à distance.

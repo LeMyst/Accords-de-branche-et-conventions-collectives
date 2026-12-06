@@ -1,5 +1,7 @@
 # Article 12.5
 
+## Période d'essai
+
 Lorsqu'un salarié est engagé spécialement pour accomplir des missions hors de France métropolitaine, il peut être soumis à la période d'essai prévue par l'article 3.4 de la convention collective :
 
 - soit en France métropolitaine avant le départ en mission ;

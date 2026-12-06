@@ -1,5 +1,7 @@
 # Article 1er
 
+## Principes et généralités
+
 L'application des dispositions du présent accord, relatives au placement des salariés en activité partielle, s'effectue, suite à une demande préalable à l'administration, dans le cadre des dispositions légales et réglementaires en vigueur.\
 Les partenaires sociaux rappellent que :
 

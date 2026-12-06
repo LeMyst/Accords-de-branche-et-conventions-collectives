@@ -1,5 +1,7 @@
 # Article 2
 
+## Modalités de vote en comité paritaire de surveillance
+
 L'article 1.3.3 de l'accord de branche du 7 octobre 2015 relatif à la complémentaire santé est modifié de la manière suivante :
 
 « Article 1.3.3

@@ -1,5 +1,7 @@
 # Article 13.4
 
+## Révision
+
 Conformément aux dispositions du code du travail, sont à tout moment habilitées à engager une procédure de révision de la présente convention collective :
 
 - une ou plusieurs organisations syndicales de salariés représentatives dans son champ d'application ;

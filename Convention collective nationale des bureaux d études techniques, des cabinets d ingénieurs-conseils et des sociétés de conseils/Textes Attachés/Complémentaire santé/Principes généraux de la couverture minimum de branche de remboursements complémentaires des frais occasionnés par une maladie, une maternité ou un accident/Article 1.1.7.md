@@ -1,5 +1,7 @@
 # Article 1.1.7
 
+## Adhésion optionnelle du salarié
+
 1.1.7.1 Extension du périmètre de couverture
 
 Au-delà du périmètre de couverture obligatoire défini à l'article 1.1.1 du présent accord, les entreprises doivent proposer des dispositifs optionnels financés par les salariés pour permettre l'extension du bénéfice du régime au conjoint du salarié dans le cadre de la structure “ salarié + enfant(s) obligatoires/conjoint facultatif ”.

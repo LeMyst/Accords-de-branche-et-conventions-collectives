@@ -1,5 +1,7 @@
 # Article 2
 
+## L'opérateur de compétences ATLAS
+
 Les parties signataires de la branche ont participé à la création de l'opérateur de compétences ATLAS dont ils ont signé l'accord constitutif le 20 décembre 2018. Créé notamment à partir de l'organisme paritaire collecteur agréé FAFIEC, l'opérateur de compétences ATLAS a été agréé par arrêté ministériel du 29 mars 2019. Il réunit les métiers du conseil, du numérique, de l'ingénierie, de l'évènement, de la finance et de l'expertise, soit 15 branches professionnelles.
 
 L'opérateur de compétences exerce notamment les missions suivantes :

@@ -1,5 +1,7 @@
 # Article 8
 
+## Conditions de dénonciation de l'accord
+
 Le présent accord peut être dénoncé, partiellement ou en totalité, par l'un ou l'ensemble des signataires employeurs ou salariés après un préavis minimal de 3 mois. Ce préavis devra être donné à toutes les organisations signataires du présent accord par lettre recommandée avec avis de réception, sous peine de nullité.
 
 La partie qui dénonce l'accord peut accompagner sa notification d'un nouveau projet.

@@ -1,5 +1,7 @@
 # Article 6
 
+## Information des institutions de représentation du personnel (en présence d'un CSE)
+
 Conformément à l'article D. 3323-13 du code du travail, dans les 6 mois qui suivent la clôture de chaque exercice, l'employeur présente un rapport au comité social et économique.
 
 Ce rapport comporte notamment :

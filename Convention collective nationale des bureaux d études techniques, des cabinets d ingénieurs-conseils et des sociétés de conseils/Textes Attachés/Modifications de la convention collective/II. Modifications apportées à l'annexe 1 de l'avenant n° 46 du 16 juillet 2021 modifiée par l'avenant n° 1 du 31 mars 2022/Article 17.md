@@ -1,5 +1,7 @@
 # Article 17
 
+## Modification de l'article 4.8 « Indemnité de départ et de mise à la retraite »
+
 Le deuxième paragraphe du 1. « Départ à la retraite » de l'article 4.8 est rédigé comme suit :
 
 « Concernant le départ à la retraite :

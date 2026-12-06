@@ -1,5 +1,7 @@
 # Article 3
 
+## Salaires minimaux hiérarchiques « cadres »
+
 Les salaires minimaux de branche mensuels bruts des salariés relevant des emplois de la catégorie « Cadres » sont déterminés selon la formule suivante :
 
 Coefficient de la position × Valeur du point

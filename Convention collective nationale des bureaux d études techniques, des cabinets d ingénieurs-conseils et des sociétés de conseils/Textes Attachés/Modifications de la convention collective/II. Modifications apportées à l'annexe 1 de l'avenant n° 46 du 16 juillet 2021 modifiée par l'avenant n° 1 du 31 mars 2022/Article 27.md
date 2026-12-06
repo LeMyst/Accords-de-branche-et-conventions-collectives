@@ -1,5 +1,7 @@
 # Article 27
 
+## Modification de l'article 6.3 « Travail du dimanche et des jours fériés »
+
 L'article 6.3 est modifié comme suit :
 
 - le deuxième paragraphe du 3. « Travail exceptionnel du dimanche et des jours fériés » est supprimé ;

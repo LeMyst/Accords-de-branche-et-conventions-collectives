@@ -1,5 +1,7 @@
 # Article 6.3
 
+## Travail du dimanche et des jours fériés
+
 Le travail du dimanche et des jours fériés est subordonné aux dispositions de la législation du travail, et spécifiquement au respect du titre III du livre Ier du code du travail portant sur les repos et jours fériés.
 
 Dans les établissements bénéficiant d'une dérogation au repos dominical délivrée par le préfet, le travail le dimanche est basé sur le volontariat du salarié. À l'inverse, dans les établissements bénéficiant d'une dérogation permanente de plein droit au repos dominical pour certains travaux ou activités spécifiés au code du travail, le travail du dimanche est obligatoire pour le salarié s'il est prévu dans son contrat de travail.

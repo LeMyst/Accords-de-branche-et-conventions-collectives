@@ -1,5 +1,7 @@
 # Article 3
 
+## Gouvernance et fonctionnement du comité
+
 Le présent article fixe les règles relatives à la désignation des membres du bureau, à l'organisation du secrétariat, à la tenue des réunions et aux modalités de vote et de prise de décision.
 
 3.1. Présidence et vice-présidence

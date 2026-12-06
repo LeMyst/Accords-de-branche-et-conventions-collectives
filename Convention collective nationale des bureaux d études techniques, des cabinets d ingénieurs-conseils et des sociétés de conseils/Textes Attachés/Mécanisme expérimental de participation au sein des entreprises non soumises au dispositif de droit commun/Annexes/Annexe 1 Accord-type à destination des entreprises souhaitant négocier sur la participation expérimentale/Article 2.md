@@ -1,5 +1,7 @@
 # Article 2
 
+## Calcul de la réserve spéciale de participation
+
 La réserve spéciale de participation (RSP) est calculée sur la durée de l'exercice comptable en vigueur au sein de l'entreprise.
 
 Conformément à l'article 2, alinéa 2 de l'accord de branche du 30 avril 2025, ladite réserve est constituée de la manière suivante :

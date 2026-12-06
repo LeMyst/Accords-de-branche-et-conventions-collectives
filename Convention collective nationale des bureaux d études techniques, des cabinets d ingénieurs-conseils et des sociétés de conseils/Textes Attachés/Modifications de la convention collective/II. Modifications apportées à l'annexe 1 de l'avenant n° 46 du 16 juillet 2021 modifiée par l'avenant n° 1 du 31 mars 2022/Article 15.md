@@ -1,5 +1,7 @@
 # Article 15
 
+## Modification de l'article 4.5 « Indemnité de licenciement »
+
 L'article 4.5 est modifié comme suit :
 
 - Le premier paragraphe du 2. « Montant » est rédigé comme suit :

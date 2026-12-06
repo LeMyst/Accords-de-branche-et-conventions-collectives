@@ -1,5 +1,7 @@
 # Article
 
+## Définitions générales
+
 Préambule
 
 L'élaboration d'une grille de classification des emplois procède classiquement :

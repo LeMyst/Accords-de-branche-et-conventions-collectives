@@ -1,5 +1,7 @@
 # Article 3
 
+## Utilisation des ressources
+
 L'article 7 de l'accord du 13 mars 2012 est modifié comme suit :\
 « Les fonds collectés par le FAFIEC sont gérés au sein des sections et sous-sections financières suivantes selon les directives du plan comptable des OPCA :
 

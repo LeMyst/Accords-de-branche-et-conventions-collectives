@@ -1,5 +1,7 @@
 # Article 4
 
+## Chapitre XI « Application de l'accord »
+
 Le chapitre XI « Application de l'accord » est rédigé comme suit :
 
 « Chapitre XI Stipulations juridiques et administratives\

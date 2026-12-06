@@ -1,5 +1,7 @@
 # Article 69
 
+## Secret professionnel
+
 Les chargés d'enquête (CE) sont tenus au secret professionnel et à une obligation de discrétion à l'égard des tiers tant sur l'organisation de leur travail que sur la nature et les résultats des tâches qui leur sont confiées, et sur les frais et les informations qu'ils ont eu l'occasion de connaître au cours de l'accomplissement de leurs travaux.
 
 En particulier, sauf instructions écrites de l'employeur, les CE s'engagent formellement à ne divulguer à qui que ce soit :

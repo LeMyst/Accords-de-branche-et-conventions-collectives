@@ -1,5 +1,7 @@
 # Article 6.2
 
+## Heures supplémentaires
+
 1. Rémunération des heures supplémentaires
 
 Les heures supplémentaires sont les heures de travail accomplies au-delà de la durée légale ou conventionnelle du travail, compte tenu des modalités d'aménagement du temps de travail retenues. Les heures supplémentaires sont celles effectuées à la demande de l'employeur ou avec son accord, même implicite, ou lorsqu'il est établi que leur réalisation est rendue nécessaire par les tâches confiées au salarié.

@@ -1,5 +1,7 @@
 # Article 2
 
+## Modification de l'article 5.7 « Congés pour évènements familiaux »
+
 L'article 5.7 « Congés pour évènements familiaux » est rédigé comme suit :
 
 « Des autorisations d'absences exceptionnelles non déductibles des congés et sans réduction de salaire sont accordées pour :

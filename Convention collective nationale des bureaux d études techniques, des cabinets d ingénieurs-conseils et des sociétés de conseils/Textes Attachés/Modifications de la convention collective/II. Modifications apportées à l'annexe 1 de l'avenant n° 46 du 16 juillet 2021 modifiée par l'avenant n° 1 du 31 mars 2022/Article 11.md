@@ -1,5 +1,7 @@
 # Article 11
 
+## Modification de l'article 4.1 « Procédures applicables »
+
 L'article 4.1 est modifié comme suit :
 
 - le deuxième paragraphe du 1. « Rupture à l'initiative de l'employeur (licenciement) » est rédigé comme suit :

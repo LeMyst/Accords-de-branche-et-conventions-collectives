@@ -1,5 +1,7 @@
 # Article 1er
 
+## Montant des cotisations
+
 L'article 2 de l'annexe III « Montant des cotisations » de l'accord de branche du 7 octobre 2015 modifié relatif à la complémentaire santé est modifié de la manière suivante :
 
 « Article 2

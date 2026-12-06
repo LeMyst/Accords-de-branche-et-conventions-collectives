@@ -1,5 +1,7 @@
 # Article 10.2
 
+## Opérateur de compétences
+
 Un opérateur de compétences (OPCO) dénommé « Atlas, Soutenir les compétences » a été constitué par l'accord du 20 décembre 2018 relatif à l'OPCO Atlas.
 
 L'opérateur de compétences Atlas a pour mission :

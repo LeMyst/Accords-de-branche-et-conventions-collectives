@@ -1,5 +1,7 @@
 # Article 2
 
+## Travail le dimanche
+
 L'article 1er du chapitre 1er « Durée du travail » est modifié de la manière suivante :
 
 « 1. Travail du dimanche

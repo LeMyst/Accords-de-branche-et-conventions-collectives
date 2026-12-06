@@ -1,5 +1,7 @@
 # Article 3
 
+## Modification de l'assiette de calcul de l'indemnité de départ à la retraite et modification de l'indemnité de mise à la retraite
+
 L'article 4.8 de l'annexe 1 de l'avenant n° 46 à la convention collective nationale des bureaux d'études techniques, des cabinets d'ingénieurs-conseils et des sociétés de conseils relatif à l'indemnité de départ à la retraite et à l'indemnité de mise à la retraite est rédigé de la manière suivante :
 
 « Une indemnité est accordée lorsque le contrat de travail prend fin dans les conditions prévues à l'article 4.6 de la convention collective.

@@ -1,5 +1,7 @@
 # Article 2
 
+## Organisation du régime de prévoyance de branche
+
 L'avenant n° 1 du 25 juin 1998 à l'accord du 27 mars 1997 est modifié comme suit :
 
 - suppression de l'article 2.4 « Clause de révision ;

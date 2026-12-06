@@ -1,5 +1,7 @@
 # Article 3.2
 
+## Dispositions spécifiques aux salariés relevant des modalités de réalisation de missions avec autonomie complète (forfait annuel en jours)
+
 En application des dispositions de l'accord du 22 juin 1999, les salariés relevant d'un forfait annuel en jours ne peuvent pas travailler, hors dispositions spécifiques, plus de 217 jours sur l'année civile (hors journée de solidarité), compte non tenu des éventuels jours d'ancienneté.
 
 Les partenaires sociaux rappellent que la modalité des forfaits jours a été instaurée par l'accord de branche du 22 juin 1999 sur la réduction du temps de travail au regard des articles L. 3121-43 à L. 3121-48 du code du travail.

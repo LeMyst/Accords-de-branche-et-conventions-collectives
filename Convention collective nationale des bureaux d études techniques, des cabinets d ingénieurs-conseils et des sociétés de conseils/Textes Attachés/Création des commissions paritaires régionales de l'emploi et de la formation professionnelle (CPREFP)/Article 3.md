@@ -1,5 +1,7 @@
 # Article 3
 
+## Fonctionnement
+
 La CPREFP est présidée par le représentant du collège salariés ou par la fédération patronale présidant la CPNEFP. La même règle s'applique à la vice-présidence.\
 La CPREFP se réunit dans le cadre de trois réunions plénières et d'une réunion supplémentaire de cadrage la première année.\
 L'ordre du jour des réunions est arrêté paritairement.\

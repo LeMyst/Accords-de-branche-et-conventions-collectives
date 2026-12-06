@@ -1,5 +1,7 @@
 # Article 5
 
+## Modification de l'article 2.2 « Représentation des salariés »
+
 *L'article 2.2 est rédigé comme suit* (1) :
 
 « *La représentation des salariés est définie par les dispositions légales en vigueur.*

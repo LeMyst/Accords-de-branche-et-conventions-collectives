@@ -1,5 +1,7 @@
 # Article 3.4
 
+## Période d'essai
+
 La période d'essai et la possibilité de la renouveler ne se présument pas. Elles sont expressément stipulées dans la proposition d'embauche ou le contrat de travail.
 
 La durée de la période d'essai et de son renouvellement est la suivante :

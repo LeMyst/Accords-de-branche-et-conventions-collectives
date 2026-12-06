@@ -1,5 +1,7 @@
 # Article 15
 
+## Compte personnel de formation
+
 Les droits inscrits sur le compte personnel de formation (CPF) permettent à son titulaire de financer les actions de formation suivantes :
 
 - les actions de formation sanctionnées par les certifications professionnelles enregistrées au répertoire national ;

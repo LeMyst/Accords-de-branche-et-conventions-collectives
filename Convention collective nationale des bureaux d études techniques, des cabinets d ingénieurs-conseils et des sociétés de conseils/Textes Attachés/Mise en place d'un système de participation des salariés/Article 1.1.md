@@ -1,5 +1,7 @@
 # Article 1.1
 
+## Position des organisations patronales
+
 Les fédérations patronales ont formulé les principes directeurs suivants pour mettre en place la participation de branche :
 
 - la subsidiarité de l'accord de branche pour laisser un libre choix aux entreprises conformément aux dispositions de l'article L. 3322-9 du code du travail ;

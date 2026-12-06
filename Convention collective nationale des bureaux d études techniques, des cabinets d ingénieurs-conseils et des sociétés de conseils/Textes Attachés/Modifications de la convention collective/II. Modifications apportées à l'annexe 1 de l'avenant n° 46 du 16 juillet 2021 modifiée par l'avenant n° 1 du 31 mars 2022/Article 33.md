@@ -1,5 +1,7 @@
 # Article 33
 
+## Modification de l'article 9.2 « Incapacité temporaire de travail »
+
 *Le 1. « Conditions et durée d'indemnisation de l'incapacité temporaire de travail » de l'article 9.2 est rédigé comme suit* (1) :
 
 « 1. Conditions et durée d'indemnisation de l'incapacité temporaire de travail

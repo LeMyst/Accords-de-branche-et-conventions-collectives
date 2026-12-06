@@ -1,5 +1,7 @@
 # Article 26
 
+## Modification de l'article 6.2 « Heures supplémentaires »
+
 *Le 1. « Rémunération des heures supplémentaires » de l'article 6.2 est rédigé comme suit* (1) :
 
 *« Les heures supplémentaires sont les heures de travail accomplies au-delà de la durée légale ou conventionnelle du travail, compte tenu des modalités d'aménagement du temps de travail retenues. Les heures supplémentaires sont celles effectuées à la demande de l'employeur ou avec son accord, même implicite, ou lorsqu'il est établi que leur réalisation est rendue nécessaire par les tâches confiées au salarié.*

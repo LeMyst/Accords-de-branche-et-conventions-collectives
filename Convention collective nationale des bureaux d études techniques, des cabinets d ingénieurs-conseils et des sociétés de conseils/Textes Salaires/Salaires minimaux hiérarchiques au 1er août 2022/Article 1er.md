@@ -1,5 +1,7 @@
 # Article 1er
 
+## Salaires minimaux hiérarchiques « ETAM »
+
 Les salaires minimaux hiérarchiques mensuels bruts applicables aux emplois de la catégorie « ETAM » sont déterminés selon la formule suivante :\
 Base fixe + (Valeur du point ETAM × coefficient de la position)
 

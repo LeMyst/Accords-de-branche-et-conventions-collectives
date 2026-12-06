@@ -1,5 +1,7 @@
 # Article 5.4
 
+## Modalités de prise des congés payés
+
 L'employeur peut après consultation du comité social et économique (CSE) s'il existe :
 
 - soit procéder à la fermeture totale de l'entreprise ;

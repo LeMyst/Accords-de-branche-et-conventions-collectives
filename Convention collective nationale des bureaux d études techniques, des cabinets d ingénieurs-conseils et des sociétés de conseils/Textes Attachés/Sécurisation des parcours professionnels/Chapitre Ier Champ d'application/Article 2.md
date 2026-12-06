@@ -1,5 +1,7 @@
 # Article 2
 
+## Bénéficiaires
+
 Les bénéficiaires du présent accord de branche sont définis par un double critère lié à la nature du ou des mandat (s) qu'ils occupaient et au temps qu'ils consacraient à l'exercice de leur (s) mandat (s), avant la mise en place du comité social et économique.
 
 L'éligibilité au bénéfice du présent accord s'apprécie à la date de proclamation des résultats des élections du premier comité social et économique.

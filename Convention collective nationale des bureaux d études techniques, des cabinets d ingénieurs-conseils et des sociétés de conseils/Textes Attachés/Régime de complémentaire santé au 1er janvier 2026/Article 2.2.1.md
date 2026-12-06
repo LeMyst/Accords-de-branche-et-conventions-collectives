@@ -1,5 +1,7 @@
 # Article 2.2.1
 
+## Psychologie dans le cadre du dispositif « Mon parcours psy »
+
 À l'annexe I de l'accord de branche modifié du 7 octobre 2015, au sein du tableau « Soins courants », il est ajouté une ligne « Psychologie dans le cadre du dispositif Mon soutien psy » en dessous de la ligne « Médecines douces : acupuncteur, chiropracteur, diététicien, ostéopathe, pédicure-podologue, psychomotricien, tabacologue (sur présentation d'une facture originale) ».
 
 Cette ligne additionnelle est ainsi rédigée :

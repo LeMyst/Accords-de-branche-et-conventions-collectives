@@ -1,5 +1,7 @@
 # Article 7
 
+## Suspension et modification du télétravail
+
 7.1. Suspension ou modification liée à un projet réalisé chez une entreprise cliente
 
 Une forte proportion des entreprises de la branche a la particularité d'intervenir chez des clients en mode régie, en particulier pour de l'assistance technique, induisant la présence régulière des salariés au sein des locaux des entreprises clientes de l'entreprise qui les emploie.

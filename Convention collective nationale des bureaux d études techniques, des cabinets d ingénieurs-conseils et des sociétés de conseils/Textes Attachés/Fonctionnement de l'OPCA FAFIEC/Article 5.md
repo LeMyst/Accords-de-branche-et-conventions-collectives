@@ -1,5 +1,7 @@
 # Article 5
 
+## Missions
+
 Le FAFIEC assurera les missions définies par les dispositions légales et réglementaires.
 
 En outre, il mettra à la disposition des salariés les informations utiles à l'orientation et à l'élaboration de leur projet professionnel, conformément aux orientations définies par la CPNE. Sur le site web, la rubrique publique dédiée aux salariés et l'ergonomie de la navigation devront permettre aux salariés d'accéder facilement et en permanence à toute la documentation pratique qui leur est nécessaire.

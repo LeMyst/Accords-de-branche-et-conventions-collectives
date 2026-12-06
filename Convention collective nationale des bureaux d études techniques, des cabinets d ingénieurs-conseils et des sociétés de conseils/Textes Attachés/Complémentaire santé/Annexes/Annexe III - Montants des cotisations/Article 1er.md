@@ -1,5 +1,7 @@
 # Article 1er
 
+## Structure “Salarié + enfant(s)/Conjoint facultatif”
+
 (Tableaux non reproduits, consultables en ligne sur le site Légifrance, rubrique Bulletins officiels des conventions collectives, **page 34**.)
 
 https://www.legifrance.gouv.fr/download/file/pdf/boc_20250049_0000_0007.pdf/BOCC

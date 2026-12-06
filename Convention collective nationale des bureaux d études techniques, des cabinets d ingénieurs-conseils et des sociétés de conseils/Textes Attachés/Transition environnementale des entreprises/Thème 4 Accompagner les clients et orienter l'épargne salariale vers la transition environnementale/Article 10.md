@@ -1,5 +1,7 @@
 # Article 10
 
+## Orienter l'épargne salariale vers le financement de la transition environnementale
+
 Les dispositifs collectifs d'intéressement, de participation et d'épargne salariale constituent un levier d'engagement des entreprises et de leurs salariés en faveur de la transition écologique. Les partenaires sociaux entendent en encourager la mobilisation, dans le respect des choix individuels d'allocation, et conformément aux orientations fixées par la loi du 23 octobre 2023 relative à l'industrie verte.
 
 10.1. Critères environnementaux dans les accords d'intéressement

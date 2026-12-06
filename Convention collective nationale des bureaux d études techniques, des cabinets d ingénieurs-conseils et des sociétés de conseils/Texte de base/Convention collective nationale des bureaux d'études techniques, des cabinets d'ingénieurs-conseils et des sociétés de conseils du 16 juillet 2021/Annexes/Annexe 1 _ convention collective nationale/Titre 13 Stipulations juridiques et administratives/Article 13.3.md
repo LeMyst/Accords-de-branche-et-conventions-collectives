@@ -1,5 +1,7 @@
 # Article 13.3
 
+## Durée. Dénonciation
+
 La présente convention collective est conclue pour une durée indéterminée.
 
 1. Dénonciation par la totalité des signataires employeurs ou salariés

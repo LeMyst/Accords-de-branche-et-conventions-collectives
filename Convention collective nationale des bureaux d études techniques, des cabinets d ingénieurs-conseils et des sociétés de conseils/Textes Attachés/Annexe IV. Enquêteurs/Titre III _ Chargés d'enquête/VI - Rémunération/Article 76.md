@@ -1,5 +1,7 @@
 # Article 76
 
+## Rémunération
+
 Le calcul de la rémunération des chargés d'enquête (CE) est basé :
 
 - d'une part sur une grille prévoyant une rémunération minimale au questionnaire variable suivant le type d'enquête ou sur tout autre système donnant des résultats équivalents. Cette grille, établie en fonction de la valeur du point de rémunération, figure en annexe de la convention collective (annexe III) ;

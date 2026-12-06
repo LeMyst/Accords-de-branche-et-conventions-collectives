@@ -1,5 +1,7 @@
 # Article 2
 
+## Modification de l'article 6.3 de l'annexe 1 de l'avenant n° 46 du 16 juillet 2021
+
 L'article 6.3 « Travail du dimanche et des jours fériés » est rédigé de la manière suivante :
 
 « Le travail du dimanche et des jours fériés est subordonné aux dispositions de la législation du travail, et spécifiquement au respect du titre III du livre Ier du code du travail portant sur les repos et jours fériés.

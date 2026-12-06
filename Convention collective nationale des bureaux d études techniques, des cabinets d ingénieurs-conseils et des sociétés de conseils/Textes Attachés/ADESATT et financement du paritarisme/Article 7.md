@@ -1,5 +1,7 @@
 # Article 7
 
+## Conditions de révision de l'accord
+
 Le présent accord pourra faire l'objet d'une révision conformément aux articles L. 2261-7 et suivants du code du travail.
 
 Toute demande de révision sera obligatoirement accompagnée d'une proposition de rédaction nouvelle. Celle-ci sera notifiée par lettre recommandée avec avis de réception à chacune des autres parties signataires.

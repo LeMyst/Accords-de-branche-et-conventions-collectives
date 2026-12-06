@@ -1,5 +1,7 @@
 # Article 2
 
+## Cessation anticipée d'activité
+
 Le présent accord s'applique à une entreprise, dès lors :
 
 - qu'un accord d'entreprise au sens des articles 132-18 et suivants du code du travail décline les modalités de cessation d'activité de l'accord national de branche ;

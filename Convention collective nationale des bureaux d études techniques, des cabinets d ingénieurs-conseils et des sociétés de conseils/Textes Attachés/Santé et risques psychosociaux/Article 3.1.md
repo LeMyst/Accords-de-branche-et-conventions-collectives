@@ -1,5 +1,7 @@
 # Article 3.1
 
+## Dispositions communes
+
 Les présentes dispositions se situent dans le prolongement des dispositions de l'accord de branche du 22 juin 1999 sur la durée du travail qu'elles complètent.
 
 L'employeur est garant de la bonne information de l'ensemble des salariés en matière de durée et d'horaires de travail.

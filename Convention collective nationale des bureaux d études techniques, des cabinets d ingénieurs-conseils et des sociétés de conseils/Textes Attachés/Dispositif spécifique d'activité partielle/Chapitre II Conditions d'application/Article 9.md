@@ -1,5 +1,7 @@
 # Article 9
 
+## Modalités d'information des salariés et des instances représentatives du personnel
+
 L'employeur informe individuellement les salariés sur toutes les mesures d'activité partielle les concernant (temps de travail, indemnisation…) par tout écrit (e-mail ou courrier).
 
 L'employeur informe individuellement les salariés au moins 3 jours francs préalablement à son entrée dans le dispositif spécifique d'activité partielle (DSAP) par écrit (e-mail ou courrier).

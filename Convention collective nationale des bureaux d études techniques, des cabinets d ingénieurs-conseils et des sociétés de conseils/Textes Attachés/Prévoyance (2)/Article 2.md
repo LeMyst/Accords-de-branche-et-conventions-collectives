@@ -1,5 +1,7 @@
 # Article 2
 
+## Prestations
+
 L' article 3. 2 de l'accord du 27 mars 1997 prévoit :\
 « Le montant du capital décès versé est égal à 150 % du salaire de référence défini à l'article 8 du présent accord. Sur demande du ou des ayants droit désignés en 3. 3, ce capital décès pourra, en tout ou partie, être transformé en rente. »
 

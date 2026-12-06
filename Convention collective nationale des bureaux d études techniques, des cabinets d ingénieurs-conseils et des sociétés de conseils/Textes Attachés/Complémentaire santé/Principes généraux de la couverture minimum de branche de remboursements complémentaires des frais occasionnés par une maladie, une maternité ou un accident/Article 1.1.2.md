@@ -1,5 +1,7 @@
 # Article 1.1.2
 
+## Dispenses d'adhésion à l'initiative du salarié
+
 L'adhésion des salariés au régime de complémentaire santé est obligatoire.
 
 Sauf si un acte juridique de l'entreprise prévoit des dispositions différentes, les salariés ont la faculté de refuser leur adhésion au régime de branche dans les conditions prévues aux articles D. 911-2, D. 911-3 et R. 242-1-6 du code de la sécurité sociale et rappelées ci-dessous :

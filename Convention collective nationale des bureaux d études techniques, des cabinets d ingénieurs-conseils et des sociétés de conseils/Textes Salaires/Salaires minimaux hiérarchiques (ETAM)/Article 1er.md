@@ -1,5 +1,7 @@
 # Article 1er
 
+## Aménagements des fonctions d'exécution de la grille « ETAM »
+
 Il a été convenu de la suppression de la position « 1.1 » de la grille « ETAM » à laquelle est rattaché le coefficient « 230 ».
 
 En conséquence, les deux fonctions d'exécution restantes au sein du groupe fonctionnel 1 sont nouvellement numérotées :

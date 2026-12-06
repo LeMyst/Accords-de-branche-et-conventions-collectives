@@ -1,5 +1,7 @@
 # Article 4
 
+## Calendrier et signature
+
 A titre indicatif, le nombre des réunions (calendrier) défini par les partenaires sociaux signataires du présent accord de branche est le suivant :
 
 - quatre réunions seront consacrées :
