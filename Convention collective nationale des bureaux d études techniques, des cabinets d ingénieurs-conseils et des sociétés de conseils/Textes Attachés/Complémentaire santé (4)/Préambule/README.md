@@ -1,3 +1,0 @@
-# Préambule
-
-- [Article](Article.md)

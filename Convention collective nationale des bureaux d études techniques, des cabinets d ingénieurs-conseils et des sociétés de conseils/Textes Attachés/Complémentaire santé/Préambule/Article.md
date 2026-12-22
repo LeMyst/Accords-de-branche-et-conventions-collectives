@@ -1,13 +1,11 @@
 # Article
 
-La loi du 14 juin 2013 relative à la sécurisation de l'emploi transpose, en les aménageant, les principales dispositions de l'accord national interprofessionnel (ANI) du 11 janvier 2013.
+Les partenaires sociaux de la branche des bureaux d'études techniques, des cabinets d'ingénieurs-conseils et des sociétés de conseils conviennent de mettre en place un dispositif collectif de protection sociale complémentaire destiné à garantir aux salariés une couverture frais de santé. Ce dispositif vise notamment à définir un socle commun applicable à l'ensemble des entreprises de la branche, tout en assurant un niveau de protection homogène pour les salariés.
 
-L'article 1er de cette loi consacre la généralisation de la complémentaire santé pour tous les salariés du secteur privé, quelles que soient l'activité et la taille de l'entreprise, d'ici au 1er janvier 2016.
+Le régime de complémentaire santé de la branche repose sur un mécanisme de mutualisation entre les entreprises et assure un niveau de garanties adapté aux besoins et aux spécificités de la branche.
 
-Soucieuses d'améliorer le statut social des salariés qui ne disposent pas encore d'une couverture santé, tout en préservant les régimes de couverture préexistant dans les entreprises de la branche, les organisations professionnelles d'employeurs et les syndicats de salariés relevant de la convention collective nationale des bureaux d'études techniques, des cabinets d'ingénieurs-conseils, sociétés de conseils du 15 décembre 1987 instaurent, par le présent accord, une couverture minimum de branche, plus favorable que la couverture réglementaire, qui devra être assurée pour chaque salarié relevant de la convention collective, quels que soient le prestataire ou le régime qui le couvre.
+Le présent accord s'inscrit dans le cadre d'une révision rédactionnelle des stipulations existantes, et se substitue à l'accord du 7 octobre 2015 tel qu'il résulte des modifications portées par l'avenant n° 9 du 22 octobre 2025, dont il reprend le contenu.
 
-Les partenaires sociaux de la branche recommandent paritairement les prestataires qui proposeront un contrat de branche reprenant la couverture minimum de branche définie dans le présent accord, dans le respect de la procédure de mise en concurrence préalable imposée par la loi (art. L. 912-1, II, du code de la sécurité sociale) et selon les modalités prévues par le décret n° 2014-1498 du 11 décembre 2014 et le décret n° 2015-13 du 8 janvier 2015.
+Il permet la consolidation de l'ensemble des stipulations précédemment négociées au sein d'un cadre conventionnel unique, en vue d'en faciliter la lecture, l'appropriation et l'application par les entreprises et par les salariés de la branche.
 
-Les partenaires sociaux de la branche rappellent que l'adhésion des entreprises à l'un des organismes recommandés par la branche permet, d'une part, de mettre en œuvre une mutualisation entre tout ou partie des entreprises de la branche et, d'autre part, de bénéficier d'une meilleure prise en compte des spécificités de la branche ainsi que des services associés à cette mutualisation (action sociale, réseau de soins, actions de prévention santé …).
-
-Les partenaires sociaux de la branche invitent donc les entreprises à adhérer à l'un des organismes assureurs recommandés en rappelant, toutefois, que les entreprises de la branche sont libres d'adhérer à l'organisme de leur choix.
+Il définit, d'une part, le niveau minimal de garanties en matière de remboursement des frais de santé et, d'autre part, les modalités d'organisation du régime. Toutefois, les modalités de suivi du régime sont prévues par un accord distinct relatif au comité paritaire de surveillance.
