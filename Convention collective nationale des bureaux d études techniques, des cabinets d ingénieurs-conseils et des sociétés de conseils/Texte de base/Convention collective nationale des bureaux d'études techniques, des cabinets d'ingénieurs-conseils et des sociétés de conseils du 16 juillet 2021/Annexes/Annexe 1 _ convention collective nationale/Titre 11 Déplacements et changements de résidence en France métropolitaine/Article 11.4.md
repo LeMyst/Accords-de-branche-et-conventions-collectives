@@ -2,7 +2,7 @@
 
 ## Voyage de détente
 
-Pendant les déplacements occasionnels de longue durée d'au moins un mois consécutif, il est accordé, à titre de détente, au salarié éloigné de sa famille (conjoint[e], enfant[s]), un certain nombre de voyages aller et retour, dont les conditions de fréquence, de durée d'absence et de moyen de transport doivent être précisées dans l'ordre de mission ou fixées par un accord d'entreprise, une décision unilatérale de l'employeur ou un usage au sein l'entreprise.
+Pendant les déplacements occasionnels de longue durée d'au moins 1 mois consécutif, il est accordé, à titre de détente, au salarié éloigné de sa famille (conjoint[e], enfant[s]) un certain nombre de voyages aller et retour, dont les conditions de fréquence, de durée d'absence et de moyen de transport doivent être précisées dans l'ordre de mission ou fixées par un accord d'entreprise, une décision unilatérale de l'employeur ou un usage au sein de l'entreprise, dans le respect de l'article 11.3.
 
 Ces voyages sont effectués, en principe, pendant les jours non ouvrés.
 

@@ -41,18 +41,11 @@ En cas de démission, le salarié qui ne sollicite pas son rapatriement en fin d
 
 Le remboursement des frais de transport peut faire l'objet d'un forfait défini préalablement au départ, par accord d'entreprise, décision unilatérale de l'employeur ou par usage, ou d'un remboursement sur présentation de justificatifs.
 
-Sauf stipulation contraire, les conditions de voyages et de transports sont déterminées par le présent article.
+Sauf stipulation contraire, les conditions de voyage et de transport sont déterminées dans le respect de l'article 11.3.
 
 Le salarié qui choisit un moyen de transport plus coûteux que celui déterminé au sein de l'entreprise n'est remboursé qu'à concurrence des frais occasionnés par le moyen déterminé au sein de l'entreprise, sauf si le remboursement des frais de transport fait l'objet d'un forfait défini préalablement au départ.
 
 Si le salarié choisit un moyen de transport plus économique, il ne peut prétendre qu'au remboursement des frais engagés, sauf accord entre les parties ou si le remboursement des frais de transport fait l'objet d'un forfait défini préalablement au départ.
-
-Les classes de voyage du salarié et de sa famille sont fixées comme suit, sauf stipulation contraire :\
-a) en avion : classe économique ;\
-b) en bateau et train :
-
-- 2e classe ou confort équivalent pour les ETAM ;
-- 1re classe ou confort équivalent pour les ingénieurs et cadres.
 
 6. Bagages
 

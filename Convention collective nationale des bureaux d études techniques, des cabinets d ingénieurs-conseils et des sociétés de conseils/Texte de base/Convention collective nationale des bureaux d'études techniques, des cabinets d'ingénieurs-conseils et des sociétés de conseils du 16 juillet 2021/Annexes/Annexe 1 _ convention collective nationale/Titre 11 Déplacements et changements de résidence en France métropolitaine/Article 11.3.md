@@ -2,16 +2,15 @@
 
 ## Moyens de transport
 
-Les déplacements professionnels peuvent être effectués par :
+1. Déplacements en transport en commun
 
-1. Tous les moyens de transport en commun selon les modalités suivantes, sauf stipulation contraire :
+Les déplacements en transport en commun s'effectuent selon les modalités suivantes, sauf stipulation contraire.
 
-   - avion : classe économique ;
-   - train et bateau :
-   - 2e classe ou confort équivalent pour les ETAM ;
-   - 1re classe ou confort équivalent pour les ingénieurs et cadres.
+Lorsqu'un moyen de transport à faible empreinte carbone, notamment le train, permet d'effectuer le trajet en une durée inférieure ou égale à 3 heures, décomptée de gare à gare sur la base des horaires publiés, ce mode de transport doit être retenu, sauf impossibilité tenant à l'organisation, à la sécurité ou à la continuité de service. Cette impossibilité est appréciée lors de la validation du déplacement par l'employeur.
 
-1. Tous les moyens de transport personnels du salarié à la condition que leur usage à des fins professionnelles ait fait l'objet d'un accord écrit entre l'employeur et le salarié.
+Les titres de transport sont émis en seconde classe pour le train et en classe économique pour l'avion. Toutefois, pour les trajets effectués en train d'une durée supérieure à 3 heures, les ingénieurs et cadres voyagent en première classe ou dans des conditions de confort équivalentes.
+
+2. Tous les moyens de transport personnels du salarié à la condition que leur usage à des fins professionnelles ait fait l'objet d'un accord écrit entre l'employeur et le salarié.
 
 Utilisation du véhicule personnel
 
