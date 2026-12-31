@@ -27,7 +27,7 @@ Il est recommandé aux entreprises de 10 à 49 salariés de mettre en œuvre les
 
 Entreprises pourvues d'un CSE et/ou de délégués syndicaux
 
-En complément des recommandations qui précèdent, les entreprises pourvues de délégués syndicaux engagent les négociations périodiques sur la rémunération, l'égalité professionnelle et la qualité de vie et des conditions de travail. Les entreprises d'au moins trois cents (300) salariés négocient également sur la gestion des emplois et des parcours professionnels (GEPP) *(1)* .
+En complément des recommandations qui précèdent, les entreprises pourvues de délégués syndicaux engagent les négociations périodiques sur la rémunération, l'égalité professionnelle et la qualité de vie et des conditions de travail. Les entreprises d'au moins 300 salariés négocient également sur la gestion des emplois et des parcours professionnels (GEPP) *(1)* .
 
 Il est recommandé d'examiner les enjeux environnementaux à l'occasion de ces négociations obligatoires.
 
